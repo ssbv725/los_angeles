@@ -1,0 +1,959 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.149764,
+          33.868554
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Poppy Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4114 Poppy Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.147167,
+          33.868211
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Coke Avenue",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "9163 Coke Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.147166,
+          33.868109
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Coke Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1725 Coke Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.148525,
+          33.863547
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Hungerford Street",
+        "rules": "No Parking \u2014 Street Cleaning West side Wed or Thu 8am-10am",
+        "full_address": "1284 Hungerford Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.149548,
+          33.863539
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Hungerford Street",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "7456 Hungerford Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.147128,
+          33.863061
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Coke Avenue",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "6809 Coke Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.147128,
+          33.863078
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Coke Avenue",
+        "rules": "4 Parking Tue 9am-11am Except by Permit",
+        "full_address": "6232 Coke Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.147133,
+          33.863829
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Coke Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8838 Coke Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.147135,
+          33.86407
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Coke Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "1142 Coke Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.149074,
+          33.862782
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Arabella Street",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "1190 Arabella Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.147129,
+          33.863177
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Coke Avenue",
+        "rules": "4 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "2976 Coke Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.147129,
+          33.863197
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Coke Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4537 Coke Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.148807,
+          33.862033
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Andy Street",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "9219 Andy Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.148038,
+          33.862035
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Andy Street",
+        "rules": "1 Parking Mon 8am-10am Except by Permit",
+        "full_address": "1020 Andy Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.148508,
+          33.862034
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Andy Street",
+        "rules": "No Parking \u2014 Street Cleaning West side Thu or Fri 10am-12pm",
+        "full_address": "6371 Andy Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.147154,
+          33.866478
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Coke Avenue",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "3006 Coke Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.147166,
+          33.868144
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Coke Avenue",
+        "rules": "4 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "7283 Coke Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.147167,
+          33.868203
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Coke Avenue",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 8am-10am",
+        "full_address": "9864 Coke Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.149182,
+          33.867787
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Harding Street",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "2894 Harding Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.148916,
+          33.86779
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Harding Street",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "2445 Harding Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.147145,
+          33.865358
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Coke Avenue",
+        "rules": "2 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "3097 Coke Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.147146,
+          33.865429
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Coke Avenue",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "4932 Coke Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.147153,
+          33.866435
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Coke Avenue",
+        "rules": "1 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "3425 Coke Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.147156,
+          33.866768
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Coke Avenue",
+        "rules": "4 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "4987 Coke Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.149602,
+          33.865657
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Allington Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1365 Allington Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.148392,
+          33.864308
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Hedda Street",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4471 Hedda Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.147135,
+          33.864032
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Coke Avenue",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 8am-10am",
+        "full_address": "861 Coke Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.147134,
+          33.864002
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Coke Avenue",
+        "rules": "4 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "5140 Coke Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.147139,
+          33.864561
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Coke Avenue",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "9480 Coke Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.149768,
+          33.868554
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Poppy Street",
+        "rules": "4 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "3494 Poppy Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.149721,
+          33.868554
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Poppy Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6239 Poppy Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.148193,
+          33.867798
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Harding Street",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "8343 Harding Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.148282,
+          33.867797
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Harding Street",
+        "rules": "1 Parking Thu 8am-10am Except by Permit",
+        "full_address": "8939 Harding Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.149764,
+          33.864977
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "La Jara Street",
+        "rules": "4 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "3184 La Jara Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.148956,
+          33.864977
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "La Jara Street",
+        "rules": "No Parking \u2014 Street Cleaning South side Mon or Tue 8am-10am",
+        "full_address": "1948 La Jara Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.147139,
+          33.864532
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Coke Avenue",
+        "rules": "1 Parking Tue 8am-10am Except by Permit",
+        "full_address": "857 Coke Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.14714,
+          33.864719
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Coke Avenue",
+        "rules": "4 Parking Fri 8am-10am Except by Permit",
+        "full_address": "3581 Coke Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.147146,
+          33.865434
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Coke Avenue",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "5743 Coke Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.147145,
+          33.865368
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Coke Avenue",
+        "rules": "No Parking \u2014 Street Cleaning East side Wed or Thu 8am-10am",
+        "full_address": "2778 Coke Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.149736,
+          33.86278
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Arabella Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8423 Arabella Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.149549,
+          33.862781
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Arabella Street",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "7412 Arabella Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.149779,
+          33.863538
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Hungerford Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "3688 Hungerford Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.149687,
+          33.864977
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "La Jara Street",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "5467 La Jara Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.14957,
+          33.864304
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Hedda Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6004 Hedda Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.148785,
+          33.864307
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Hedda Street",
+        "rules": "1 Parking Thu 8am-10am Except by Permit",
+        "full_address": "7192 Hedda Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.149473,
+          33.865657
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Allington Street",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "1849 Allington Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    }
+  ]
+}

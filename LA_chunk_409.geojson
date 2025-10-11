@@ -1,0 +1,598 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.208177,
+          33.881289
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "East Greenleaf Boulevard",
+        "rules": "1 Parking Thu 7am-9am Except by Permit",
+        "full_address": "5759 East Greenleaf Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.208698,
+          33.881285
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "East Greenleaf Boulevard",
+        "rules": "1 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "7999 East Greenleaf Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.208078,
+          33.877471
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Delta Avenue",
+        "rules": "1 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "8681 Delta Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.208078,
+          33.877462
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Delta Avenue",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 8am-10am",
+        "full_address": "6297 Delta Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.208186,
+          33.881289
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "East Greenleaf Boulevard",
+        "rules": "1 Parking Wed 7am-9am Except by Permit",
+        "full_address": "2039 East Greenleaf Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.207482,
+          33.878346
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Heath Street",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "2400 West Heath Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.208306,
+          33.878343
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West Heath Street",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "3030 West Heath Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.208079,
+          33.878794
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Delta Avenue",
+        "rules": "No Parking \u2014 Street Cleaning East side Fri or Mon 10am-12pm",
+        "full_address": "4910 Delta Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.208079,
+          33.87881
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Delta Avenue",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "3666 Delta Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.208078,
+          33.877799
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Delta Avenue",
+        "rules": "2 Parking Wed 8am-10am Except by Permit",
+        "full_address": "1548 Delta Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.208078,
+          33.877679
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Delta Avenue",
+        "rules": "2 Parking Fri 9am-11am Except by Permit",
+        "full_address": "5478 Delta Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.207465,
+          33.878346
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Heath Street",
+        "rules": "2 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "5520 West Heath Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.207781,
+          33.878346
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "West Heath Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9056 West Heath Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.208221,
+          33.878344
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Heath Street",
+        "rules": "2 Parking Mon 7am-9am Except by Permit",
+        "full_address": "5286 West Heath Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.208301,
+          33.878343
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "West Heath Street",
+        "rules": "1 Parking Tue 7am-9am Except by Permit",
+        "full_address": "229 West Heath Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.207614,
+          33.879785
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Taylor Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "688 Taylor Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.208291,
+          33.879781
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Taylor Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "900 Taylor Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.208217,
+          33.879782
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Taylor Street",
+        "rules": "4 Parking Tue 9am-11am Except by Permit",
+        "full_address": "6764 Taylor Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.208086,
+          33.880175
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Delta Avenue",
+        "rules": "No Parking \u2014 Street Cleaning East side Mon or Tue 8am-10am",
+        "full_address": "3192 Delta Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.20808,
+          33.879147
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Delta Avenue",
+        "rules": "1 Parking Fri 8am-10am Except by Permit",
+        "full_address": "7099 Delta Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.207678,
+          33.879784
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Taylor Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "6453 Taylor Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.207685,
+          33.879784
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Taylor Street",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "9649 Taylor Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.208693,
+          33.881285
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "East Greenleaf Boulevard",
+        "rules": "4 Parking Mon 7am-9am Except by Permit",
+        "full_address": "5295 East Greenleaf Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.20869,
+          33.881285
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "East Greenleaf Boulevard",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "8577 East Greenleaf Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.208086,
+          33.88018
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Delta Avenue",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 10am-12pm",
+        "full_address": "8715 Delta Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.208326,
+          33.879781
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Taylor Street",
+        "rules": "2 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "5611 Taylor Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.208242,
+          33.879782
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Taylor Street",
+        "rules": "4 Parking Fri 7am-9am Except by Permit",
+        "full_address": "5134 Taylor Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    }
+  ]
+}

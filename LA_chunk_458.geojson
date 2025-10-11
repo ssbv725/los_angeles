@@ -1,0 +1,1615 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167671,
+          33.846929
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Cherry Avenue",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 8am-10am",
+        "full_address": "7865 Cherry Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.16863,
+          33.847013
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Del Amo Boulevard",
+        "rules": "4 Parking Mon 9am-11am Except by Permit",
+        "full_address": "7891 Del Amo Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.159881,
+          33.85698
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "East 55th Way",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5862 East 55th Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.159876,
+          33.85698
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "East 55th Way",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6721 East 55th Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167784,
+          33.854411
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "East Market Street",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 8am-10am",
+        "full_address": "8759 East Market Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167739,
+          33.85441
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "East Market Street",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "5901 East Market Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.160777,
+          33.856979
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "East 55th Way",
+        "rules": "4 Parking Thu 7am-9am Except by Permit",
+        "full_address": "664 East 55th Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.161384,
+          33.85858
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "East 56th Way",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "7741 East 56th Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.16801,
+          33.838569
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "East 45th Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9859 East 45th Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.159963,
+          33.858168
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Paramount Boulevard",
+        "rules": "1 Parking Mon 9am-11am Except by Permit",
+        "full_address": "8303 Paramount Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.159963,
+          33.858085
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Paramount Boulevard",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5994 Paramount Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.157719,
+          33.858324
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Orizaba Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "7080 Orizaba Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.157719,
+          33.858315
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Orizaba Avenue",
+        "rules": "4 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "9979 Orizaba Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.157458,
+          33.857837
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "East 56th Street",
+        "rules": "No Parking \u2014 Street Cleaning North side Mon or Tue 8am-10am",
+        "full_address": "6034 East 56th Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.157718,
+          33.858096
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Orizaba Avenue",
+        "rules": "4 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "3769 Orizaba Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.157718,
+          33.857708
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Orizaba Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "7055 Orizaba Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.157719,
+          33.857658
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Orizaba Avenue",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4552 Orizaba Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.159095,
+          33.857827
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "East 56th Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5453 East 56th Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.157365,
+          33.857838
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "East 56th Street",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "6356 East 56th Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.159907,
+          33.857807
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "East 56th Street",
+        "rules": "No Parking \u2014 Street Cleaning West side Mon or Tue 8am-10am",
+        "full_address": "8304 East 56th Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.159915,
+          33.857805
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "East 56th Street",
+        "rules": "2 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "4481 East 56th Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.16102,
+          33.857788
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "East 56th Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "7411 East 56th Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.159957,
+          33.857275
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Paramount Boulevard",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "7182 Paramount Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.163122,
+          33.858223
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Ackerfield Avenue",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "5933 Ackerfield Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.163119,
+          33.857958
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Ackerfield Avenue",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "123 Ackerfield Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167049,
+          33.857654
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Cherry Industrial Circle",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "6430 Cherry Industrial Circle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.168084,
+          33.83857
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "East 45th Street",
+        "rules": "No Parking \u2014 Street Cleaning East side Wed or Thu 8am-10am",
+        "full_address": "2668 East 45th Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167568,
+          33.838565
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "East 45th Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "480 East 45th Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167577,
+          33.838565
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "East 45th Street",
+        "rules": "No Parking \u2014 Street Cleaning East side Tue or Wed 10am-12pm",
+        "full_address": "5096 East 45th Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167621,
+          33.837696
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Cherry Avenue",
+        "rules": "2 Parking Tue 8am-10am Except by Permit",
+        "full_address": "595 Cherry Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167665,
+          33.846683
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Cherry Avenue",
+        "rules": "No Parking \u2014 Street Cleaning West side Thu or Fri 10am-12pm",
+        "full_address": "5241 Cherry Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.168138,
+          33.846879
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Del Amo Boulevard",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 8am-10am",
+        "full_address": "8165 Del Amo Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.163121,
+          33.858192
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Ackerfield Avenue",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5147 Ackerfield Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.163121,
+          33.858137
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Ackerfield Avenue",
+        "rules": "4 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "8167 Ackerfield Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167479,
+          33.837875
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Cherry Avenue",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "7936 Cherry Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167479,
+          33.837753
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Cherry Avenue",
+        "rules": "2 Parking Mon 7am-9am Except by Permit",
+        "full_address": "958 Cherry Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167553,
+          33.838565
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "East 45th Street",
+        "rules": "No Parking \u2014 Street Cleaning North side Wed or Thu 10am-12pm",
+        "full_address": "3262 East 45th Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167478,
+          33.842655
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Cherry Avenue",
+        "rules": "No Parking \u2014 Street Cleaning North side Thu or Fri 10am-12pm",
+        "full_address": "390 Cherry Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167469,
+          33.845431
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Cherry Avenue",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "631 Cherry Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167625,
+          33.842715
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Cherry Avenue",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "6243 Cherry Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167628,
+          33.842147
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Cherry Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6362 Cherry Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167553,
+          33.845396
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Heather Club",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "1188 Heather Club",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167467,
+          33.846251
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Cherry Avenue",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 10am-12pm",
+        "full_address": "9918 Cherry Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167765,
+          33.85441
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "East Market Street",
+        "rules": "No Parking \u2014 Street Cleaning North side Mon or Tue 10am-12pm",
+        "full_address": "2041 East Market Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167745,
+          33.85441
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "East Market Street",
+        "rules": "4 Parking Fri 7am-9am Except by Permit",
+        "full_address": "328 East Market Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167946,
+          33.855011
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Cherry Avenue",
+        "rules": "1 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "3180 Cherry Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167965,
+          33.855056
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Cherry Avenue",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "2331 Cherry Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.166927,
+          33.857655
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Cherry Industrial Circle",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "749 Cherry Industrial Circle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.166728,
+          33.857657
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Cherry Industrial Circle",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5728 Cherry Industrial Circle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.159887,
+          33.85698
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "East 55th Way",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "6792 East 55th Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.159885,
+          33.85698
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "East 55th Way",
+        "rules": "1 Parking Fri 9am-11am Except by Permit",
+        "full_address": "5775 East 55th Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.159821,
+          33.857094
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Paramount Boulevard",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4756 Paramount Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.159144,
+          33.857314
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "East 55th Way",
+        "rules": "4 Parking Wed 7am-9am Except by Permit",
+        "full_address": "8628 East 55th Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.158324,
+          33.85731
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "East 55th Way",
+        "rules": "1 Parking Fri 8am-10am Except by Permit",
+        "full_address": "1077 East 55th Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.159821,
+          33.857546
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Paramount Boulevard",
+        "rules": "No Parking \u2014 Street Cleaning North side Mon or Tue 8am-10am",
+        "full_address": "2191 Paramount Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.159821,
+          33.857589
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Paramount Boulevard",
+        "rules": "4 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "3196 Paramount Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.159892,
+          33.857809
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "East 56th Street",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5764 East 56th Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.159917,
+          33.857805
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "East 56th Street",
+        "rules": "1 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "8219 East 56th Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.159819,
+          33.858057
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Paramount Boulevard",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "2368 Paramount Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.158375,
+          33.85783
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "East 56th Street",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 10am-12pm",
+        "full_address": "7167 East 56th Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.159146,
+          33.857827
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "East 56th Street",
+        "rules": "4 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "1818 East 56th Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.157718,
+          33.857715
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Orizaba Avenue",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "8810 Orizaba Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.157719,
+          33.857614
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Orizaba Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "7442 Orizaba Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.158636,
+          33.857312
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "East 55th Way",
+        "rules": "4 Parking Thu 7am-9am Except by Permit",
+        "full_address": "4904 East 55th Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.158359,
+          33.85731
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "East 55th Way",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 10am-12pm",
+        "full_address": "3541 East 55th Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167566,
+          33.846129
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "East San Antonio Drive",
+        "rules": "4 Parking Mon 9am-11am Except by Permit",
+        "full_address": "6702 East San Antonio Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167587,
+          33.846123
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "East San Antonio Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "1763 East San Antonio Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167644,
+          33.845979
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Cherry Avenue",
+        "rules": "4 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "1012 Cherry Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167546,
+          33.846271
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "East San Antonio Drive",
+        "rules": "2 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "5613 East San Antonio Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167651,
+          33.846164
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Cherry Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1647 Cherry Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167652,
+          33.846183
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Cherry Avenue",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "1765 Cherry Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.168027,
+          33.846047
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "East San Antonio Drive",
+        "rules": "1 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "3115 East San Antonio Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.16797,
+          33.846079
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "East San Antonio Drive",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "9329 East San Antonio Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167636,
+          33.845797
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Cherry Avenue",
+        "rules": "No Parking \u2014 Street Cleaning West side Mon or Tue 8am-10am",
+        "full_address": "127 Cherry Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167638,
+          33.845839
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Cherry Avenue",
+        "rules": "1 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "5025 Cherry Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167821,
+          33.84602
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "East San Antonio Drive",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "1309 East San Antonio Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167766,
+          33.845978
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Brown Circles",
+        "rules": "1 Parking Wed 8am-10am Except by Permit",
+        "full_address": "7722 Brown Circles",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.16781,
+          33.845978
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Brown Circles",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "9333 Brown Circles",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    }
+  ]
+}

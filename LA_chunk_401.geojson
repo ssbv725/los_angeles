@@ -1,0 +1,775 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.245276,
+          34.217973
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Pinewood Lane",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 8am-10am",
+        "full_address": "7679 Pinewood Lane",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.245528,
+          34.218129
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Pinewood Lane",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "2399 Pinewood Lane",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.244352,
+          34.217997
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Ramsdell Avenue",
+        "rules": "1 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "5618 Ramsdell Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.244349,
+          34.219987
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Ramsdell Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "1336 Ramsdell Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.24435,
+          34.220042
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Ramsdell Avenue",
+        "rules": "2 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "5503 Ramsdell Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.244351,
+          34.219317
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Ramsdell Avenue",
+        "rules": "No Parking \u2014 Street Cleaning East side Tue or Wed 8am-10am",
+        "full_address": "2044 Ramsdell Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.241382,
+          34.21687
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Montrose Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "721 Montrose Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.242367,
+          34.21748
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Montrose Avenue",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "7614 Montrose Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.244355,
+          34.219024
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Ramsdell Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "6508 Ramsdell Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.244352,
+          34.218029
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Ramsdell Avenue",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "2788 Ramsdell Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.244353,
+          34.218119
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Ramsdell Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6861 Ramsdell Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.245927,
+          34.219678
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Montrose Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "4351 Montrose Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.245278,
+          34.21928
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Montrose Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "7003 Montrose Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.241322,
+          34.216833
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Montrose Avenue",
+        "rules": "No Parking \u2014 Street Cleaning South side Wed or Thu 8am-10am",
+        "full_address": "151 Montrose Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.242188,
+          34.217369
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Montrose Avenue",
+        "rules": "4 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "4829 Montrose Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.247153,
+          34.21963
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Liberty Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "7605 Liberty Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.246064,
+          34.219761
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Montrose Avenue",
+        "rules": "No Parking \u2014 Street Cleaning East side Fri or Mon 10am-12pm",
+        "full_address": "1587 Montrose Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.247779,
+          34.220821
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Montrose Avenue",
+        "rules": "2 Parking Thu 9am-11am Except by Permit",
+        "full_address": "6508 Montrose Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.247967,
+          34.220939
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Montrose Avenue",
+        "rules": "No Parking \u2014 Street Cleaning West side Wed or Thu 8am-10am",
+        "full_address": "8115 Montrose Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.246515,
+          34.21834
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Cloud Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "8654 Cloud Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.246514,
+          34.218385
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Cloud Avenue",
+        "rules": "2 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "477 Cloud Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.246536,
+          34.217593
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Cloud Avenue",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 10am-12pm",
+        "full_address": "498 Cloud Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.245248,
+          34.217454
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Manhattan Avenue",
+        "rules": "4 Parking Mon 8am-10am Except by Permit",
+        "full_address": "3032 Manhattan Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.246531,
+          34.217768
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Cloud Avenue",
+        "rules": "1 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "7650 Cloud Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.246981,
+          34.217567
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Liberty Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1606 Liberty Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.247171,
+          34.217698
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Liberty Avenue",
+        "rules": "4 Parking Fri 7am-9am Except by Permit",
+        "full_address": "3301 Liberty Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.246516,
+          34.218317
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Cloud Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "7080 Cloud Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.244349,
+          34.21985
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Ramsdell Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "3970 Ramsdell Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.248156,
+          34.218834
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Mills Avenue",
+        "rules": "4 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "528 Mills Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.247158,
+          34.2192
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Liberty Avenue",
+        "rules": "No Parking \u2014 Street Cleaning West side Mon or Tue 10am-12pm",
+        "full_address": "6253 Liberty Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.247135,
+          34.217661
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Liberty Avenue",
+        "rules": "1 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "6022 Liberty Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.247171,
+          34.217834
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Liberty Avenue",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "3078 Liberty Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.247963,
+          34.218713
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Mills Avenue",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 8am-10am",
+        "full_address": "2455 Mills Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.247711,
+          34.218554
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Mills Avenue",
+        "rules": "4 Parking Mon 8am-10am Except by Permit",
+        "full_address": "6908 Mills Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.245455,
+          34.218084
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Pinewood Lane",
+        "rules": "4 Parking Wed 7am-9am Except by Permit",
+        "full_address": "2788 Pinewood Lane",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.24502,
+          34.217316
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Manhattan Avenue",
+        "rules": "4 Parking Fri 8am-10am Except by Permit",
+        "full_address": "8044 Manhattan Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.24522,
+          34.217437
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Manhattan Avenue",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "8318 Manhattan Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.247738,
+          34.220796
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Montrose Avenue",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "1819 Montrose Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    }
+  ]
+}

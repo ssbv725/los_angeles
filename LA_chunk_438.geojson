@@ -1,0 +1,2727 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.207195,
+          34.182776
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Emerald Isle Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9820 Emerald Isle Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.20712,
+          34.182711
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Emerald Isle Drive",
+        "rules": "No Parking \u2014 Street Cleaning West side Fri or Mon 8am-10am",
+        "full_address": "4616 Emerald Isle Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.20763,
+          34.183792
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Flintridge Drive",
+        "rules": "1 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "6742 Flintridge Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.203807,
+          34.176642
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Ashington Drive",
+        "rules": "No Parking \u2014 Street Cleaning East side Tue or Wed 8am-10am",
+        "full_address": "8423 Ashington Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.203235,
+          34.179295
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Ashington Drive",
+        "rules": "2 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "9886 Ashington Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.202634,
+          34.17905
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Emerald Isle Drive",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "1296 Emerald Isle Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.204319,
+          34.178871
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Emerald Isle Drive",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "2197 Emerald Isle Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.204972,
+          34.179376
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Emerald Isle Drive",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "2370 Emerald Isle Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.20236,
+          34.180041
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Lenore Drive",
+        "rules": "1 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "2049 Lenore Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.202305,
+          34.180452
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Lenore Drive",
+        "rules": "No Parking \u2014 Street Cleaning North side Wed or Thu 8am-10am",
+        "full_address": "406 Lenore Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.201228,
+          34.178917
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Emerald Isle Drive",
+        "rules": "4 Parking Tue 8am-10am Except by Permit",
+        "full_address": "3366 Emerald Isle Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.202631,
+          34.179051
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Emerald Isle Drive",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "7556 Emerald Isle Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.200376,
+          34.179381
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Balmain Way",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8848 Balmain Way",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.199696,
+          34.179162
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Emerald Isle Drive",
+        "rules": "No Parking \u2014 Street Cleaning West side Thu or Fri 8am-10am",
+        "full_address": "8455 Emerald Isle Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.201181,
+          34.178919
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Emerald Isle Drive",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "7865 Emerald Isle Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.201675,
+          34.179009
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Emerald Isle Drive",
+        "rules": "2 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "5748 Emerald Isle Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.200374,
+          34.179292
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Balmain Way",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6947 Balmain Way",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.200374,
+          34.179317
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Balmain Way",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "1931 Balmain Way",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.203966,
+          34.179682
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Crail Way",
+        "rules": "2 Parking Mon 9am-11am Except by Permit",
+        "full_address": "1966 Crail Way",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.203794,
+          34.179599
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Crail Way",
+        "rules": "1 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "2339 Crail Way",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.203235,
+          34.179299
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Ashington Drive",
+        "rules": "4 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "9256 Ashington Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.203215,
+          34.1791
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Ashington Drive",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "8823 Ashington Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.203311,
+          34.180065
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Ashington Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "3063 Ashington Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.20376,
+          34.179592
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Crail Way",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9610 Crail Way",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.203692,
+          34.179583
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Crail Way",
+        "rules": "4 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "9073 Crail Way",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.199001,
+          34.179162
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Shannon Way",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "9658 Shannon Way",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.198998,
+          34.179165
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Shannon Way",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "6398 Shannon Way",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.201955,
+          34.182065
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Lenore Drive",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "4153 Lenore Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.202133,
+          34.181921
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Lenore Drive",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "6753 Lenore Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.202333,
+          34.180799
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Lenore Drive",
+        "rules": "1 Parking Wed 9am-11am Except by Permit",
+        "full_address": "4128 Lenore Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.202309,
+          34.180362
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Lenore Drive",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "2923 Lenore Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.204226,
+          34.181062
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Grangemount Road",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "554 Grangemount Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.202051,
+          34.181987
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Lenore Drive",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "9299 Lenore Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.200543,
+          34.181725
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Kirkham Drive",
+        "rules": "1 Parking Thu 8am-10am Except by Permit",
+        "full_address": "8746 Kirkham Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.200969,
+          34.181943
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Kirkham Drive",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "2728 Kirkham Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.202648,
+          34.182934
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Kirkham Drive",
+        "rules": "No Parking \u2014 Street Cleaning East side Fri or Mon 8am-10am",
+        "full_address": "6196 Kirkham Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.202145,
+          34.182807
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Kirkham Drive",
+        "rules": "No Parking \u2014 Street Cleaning South side Tue or Wed 8am-10am",
+        "full_address": "258 Kirkham Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.199718,
+          34.18124
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Sherwood Place",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "8831 Sherwood Place",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.199742,
+          34.181135
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Sherwood Place",
+        "rules": "2 Parking Wed 8am-10am Except by Permit",
+        "full_address": "1750 Sherwood Place",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.199743,
+          34.18113
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Sherwood Place",
+        "rules": "No Parking \u2014 Street Cleaning South side Tue or Wed 8am-10am",
+        "full_address": "8248 Sherwood Place",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.199746,
+          34.181117
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Sherwood Place",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "8995 Sherwood Place",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.200899,
+          34.181907
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Kirkham Drive",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 8am-10am",
+        "full_address": "3346 Kirkham Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.200748,
+          34.18183
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Kirkham Drive",
+        "rules": "2 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "2014 Kirkham Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.206802,
+          34.178622
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Erin Way Court",
+        "rules": "1 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "1775 Erin Way Court",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.20699,
+          34.17713
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Erin Way",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "7680 Erin Way",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.207133,
+          34.177549
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Erin Way",
+        "rules": "4 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "3023 Erin Way",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.207661,
+          34.180428
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Erin Way",
+        "rules": "4 Parking Fri 9am-11am Except by Permit",
+        "full_address": "3419 Erin Way",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.206699,
+          34.178655
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Erin Way Court",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "1461 Erin Way Court",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.206788,
+          34.178627
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Erin Way Court",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "311 Erin Way Court",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.20791,
+          34.185905
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Paseo de Cima",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "7679 Paseo de Cima",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.19611,
+          34.179956
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Norham Place",
+        "rules": "2 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "6494 Norham Place",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.203324,
+          34.180194
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Ashington Drive",
+        "rules": "4 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "4734 Ashington Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.203305,
+          34.180001
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Ashington Drive",
+        "rules": "2 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "5385 Ashington Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.203966,
+          34.176761
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Ashington Drive",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 8am-10am",
+        "full_address": "6987 Ashington Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.20473,
+          34.184027
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Chadney Drive",
+        "rules": "No Parking \u2014 Street Cleaning East side Fri or Mon 10am-12pm",
+        "full_address": "9325 Chadney Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.205292,
+          34.183791
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Chadney Drive",
+        "rules": "4 Parking Fri 7am-9am Except by Permit",
+        "full_address": "4513 Chadney Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.205584,
+          34.185809
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Flintridge Drive",
+        "rules": "4 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "6790 Flintridge Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.205383,
+          34.185418
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Flintridge Drive",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "4483 Flintridge Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.207849,
+          34.183701
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Flintridge Drive",
+        "rules": "4 Parking Fri 7am-9am Except by Permit",
+        "full_address": "8854 Flintridge Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.206655,
+          34.181891
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Emerald Isle Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "1568 Emerald Isle Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.206532,
+          34.181732
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Emerald Isle Drive",
+        "rules": "4 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "9308 Emerald Isle Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.207442,
+          34.182912
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Emerald Isle Drive",
+        "rules": "No Parking \u2014 Street Cleaning South side Mon or Tue 8am-10am",
+        "full_address": "1483 Emerald Isle Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.207215,
+          34.182792
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Emerald Isle Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1758 Emerald Isle Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.207468,
+          34.179799
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Erin Way",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "8769 Erin Way",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.205803,
+          34.180756
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Emerald Isle Drive",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "1218 Emerald Isle Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.205818,
+          34.18084
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Emerald Isle Drive",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "7922 Emerald Isle Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.206459,
+          34.181648
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Emerald Isle Drive",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "5899 Emerald Isle Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.204752,
+          34.18193
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Kirkham Drive",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "584 Kirkham Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.206327,
+          34.180935
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Kirkham Drive",
+        "rules": "2 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "723 Kirkham Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.206323,
+          34.180937
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Kirkham Drive",
+        "rules": "2 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "1231 Kirkham Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.206431,
+          34.180868
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Kirkham Drive",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "8183 Kirkham Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.20251,
+          34.18293
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Kirkham Drive",
+        "rules": "2 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "7612 Kirkham Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.204999,
+          34.181775
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Kirkham Drive",
+        "rules": "No Parking \u2014 Street Cleaning North side Mon or Tue 8am-10am",
+        "full_address": "8034 Kirkham Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.204167,
+          34.182299
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Kirkham Drive",
+        "rules": "4 Parking Thu 9am-11am Except by Permit",
+        "full_address": "7631 Kirkham Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.203493,
+          34.183078
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Chadney Drive",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "5595 Chadney Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.204752,
+          34.183039
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Kingridge Way",
+        "rules": "No Parking \u2014 Street Cleaning West side Mon or Tue 8am-10am",
+        "full_address": "8489 Kingridge Way",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.204399,
+          34.183227
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Kingridge Way",
+        "rules": "4 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "2110 Kingridge Way",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.20351,
+          34.183101
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Chadney Drive",
+        "rules": "1 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "1891 Chadney Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.203422,
+          34.18298
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Chadney Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9866 Chadney Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.204738,
+          34.184023
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Chadney Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "6448 Chadney Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.207068,
+          34.177693
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Erin Way",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "6496 Erin Way",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.207031,
+          34.177179
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Erin Way",
+        "rules": "4 Parking Fri 9am-11am Except by Permit",
+        "full_address": "8121 Erin Way",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.204589,
+          34.179009
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Emerald Isle Drive",
+        "rules": "No Parking \u2014 Street Cleaning North side Thu or Fri 10am-12pm",
+        "full_address": "9369 Emerald Isle Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.205808,
+          34.180795
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Emerald Isle Drive",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "6689 Emerald Isle Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.204376,
+          34.180983
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Grangemount Road",
+        "rules": "4 Parking Wed 7am-9am Except by Permit",
+        "full_address": "7002 Grangemount Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.199055,
+          34.179099
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Shannon Way",
+        "rules": "4 Parking Thu 8am-10am Except by Permit",
+        "full_address": "1524 Shannon Way",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.198836,
+          34.178705
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Emerald Isle Drive",
+        "rules": "2 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "2845 Emerald Isle Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.198911,
+          34.178767
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Emerald Isle Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "7753 Emerald Isle Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.19966,
+          34.179159
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Emerald Isle Drive",
+        "rules": "1 Parking Wed 9am-11am Except by Permit",
+        "full_address": "2944 Emerald Isle Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.20761,
+          34.186077
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Paseo de Cima",
+        "rules": "2 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "7799 Paseo de Cima",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.207325,
+          34.186196
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Paseo de Cima",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "4973 Paseo de Cima",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.206373,
+          34.185654
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Flintridge Drive",
+        "rules": "4 Parking Tue 8am-10am Except by Permit",
+        "full_address": "8382 Flintridge Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.19615,
+          34.179949
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Norham Place",
+        "rules": "4 Parking Mon 8am-10am Except by Permit",
+        "full_address": "1509 Norham Place",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.196069,
+          34.179963
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Norham Place",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "9422 Norham Place",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.195703,
+          34.179732
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Figueroa Street",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "7980 Figueroa Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.199832,
+          34.17726
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "East Chevy Chase Drive",
+        "rules": "2 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "5583 East Chevy Chase Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.199585,
+          34.177196
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "East Chevy Chase Drive",
+        "rules": "No Parking \u2014 Street Cleaning West side Fri or Mon 8am-10am",
+        "full_address": "9365 East Chevy Chase Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.198844,
+          34.178713
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Emerald Isle Drive",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "5339 Emerald Isle Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.198804,
+          34.178664
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Emerald Isle Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9681 Emerald Isle Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.19819,
+          34.178383
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "East Chevy Chase Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9804 East Chevy Chase Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.198073,
+          34.178444
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "East Chevy Chase Drive",
+        "rules": "4 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "4696 East Chevy Chase Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.199811,
+          34.177254
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "East Chevy Chase Drive",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "5748 East Chevy Chase Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.199648,
+          34.177212
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "East Chevy Chase Drive",
+        "rules": "2 Parking Wed 8am-10am Except by Permit",
+        "full_address": "1964 East Chevy Chase Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.192123,
+          34.179462
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Karen Lynn Drive",
+        "rules": "4 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "5699 Karen Lynn Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.19211,
+          34.179134
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Karen Lynn Drive",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "2046 Karen Lynn Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.193989,
+          34.178139
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "San Augustine Drive",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "4338 San Augustine Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.195143,
+          34.178565
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Figueroa Street",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "751 Figueroa Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.19521,
+          34.178696
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Figueroa Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "1631 Figueroa Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.190094,
+          34.17823
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "San Augustine Drive",
+        "rules": "1 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "2389 San Augustine Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.190135,
+          34.178201
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "San Augustine Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "232 San Augustine Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.190162,
+          34.178181
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "San Augustine Drive",
+        "rules": "1 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "213 San Augustine Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.192124,
+          34.179452
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Karen Lynn Drive",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "4181 Karen Lynn Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.191623,
+          34.179636
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Karen Lynn Drive",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "2739 Karen Lynn Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.195705,
+          34.179738
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Figueroa Street",
+        "rules": "2 Parking Fri 9am-11am Except by Permit",
+        "full_address": "4985 Figueroa Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.195717,
+          34.179767
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Figueroa Street",
+        "rules": "2 Parking Tue 9am-11am Except by Permit",
+        "full_address": "8090 Figueroa Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.195515,
+          34.179297
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Figueroa Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6719 Figueroa Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.195526,
+          34.17932
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Figueroa Street",
+        "rules": "No Parking \u2014 Street Cleaning North side Thu or Fri 10am-12pm",
+        "full_address": "6768 Figueroa Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.193712,
+          34.178307
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "San Augustine Drive",
+        "rules": "2 Parking Fri 9am-11am Except by Permit",
+        "full_address": "6207 San Augustine Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.196868,
+          34.178733
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Fullmoon Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9223 Fullmoon Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.196865,
+          34.178734
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Fullmoon Drive",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "9381 Fullmoon Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.197152,
+          34.179184
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "East Chevy Chase Drive",
+        "rules": "2 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "8750 East Chevy Chase Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.197253,
+          34.179049
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "East Chevy Chase Drive",
+        "rules": "No Parking \u2014 Street Cleaning West side Mon or Tue 10am-12pm",
+        "full_address": "5696 East Chevy Chase Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.198068,
+          34.178446
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "East Chevy Chase Drive",
+        "rules": "4 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "3887 East Chevy Chase Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.197855,
+          34.178632
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "East Chevy Chase Drive",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "7428 East Chevy Chase Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.196661,
+          34.179341
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Lopez Crossing",
+        "rules": "4 Parking Fri 8am-10am Except by Permit",
+        "full_address": "7506 Lopez Crossing",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.197171,
+          34.179152
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "East Chevy Chase Drive",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "3470 East Chevy Chase Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.197174,
+          34.179147
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "East Chevy Chase Drive",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "7243 East Chevy Chase Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.196583,
+          34.179341
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Vega Knolls",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 8am-10am",
+        "full_address": "9191 Vega Knolls",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.195513,
+          34.179294
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Figueroa Street",
+        "rules": "2 Parking Tue 9am-11am Except by Permit",
+        "full_address": "1864 Figueroa Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.195238,
+          34.17875
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Figueroa Street",
+        "rules": "No Parking \u2014 Street Cleaning South side Mon or Tue 10am-12pm",
+        "full_address": "9797 Figueroa Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.195127,
+          34.178526
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Figueroa Street",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "3426 Figueroa Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.194782,
+          34.179102
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Smith Tunnel",
+        "rules": "4 Parking Thu 8am-10am Except by Permit",
+        "full_address": "4687 Smith Tunnel",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.194868,
+          34.179195
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Thomas Plains",
+        "rules": "2 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "2470 Thomas Plains",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.194764,
+          34.179052
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Thomas Plains",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "3725 Thomas Plains",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    }
+  ]
+}

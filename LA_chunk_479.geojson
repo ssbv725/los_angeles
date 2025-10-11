@@ -1,0 +1,1473 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.143899,
+          34.178155
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "North Garfield Avenue",
+        "rules": "2 Parking Tue 8am-10am Except by Permit",
+        "full_address": "9803 North Garfield Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.143905,
+          34.179241
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "North Garfield Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "8883 North Garfield Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.143899,
+          34.178101
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "North Garfield Avenue",
+        "rules": "1 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "8615 North Garfield Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.143174,
+          34.178753
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Dearborn Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "3854 Dearborn Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.143905,
+          34.179243
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "North Garfield Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6675 North Garfield Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.143907,
+          34.179416
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "North Garfield Avenue",
+        "rules": "2 Parking Fri 9am-11am Except by Permit",
+        "full_address": "7317 North Garfield Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.143537,
+          34.180345
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "East Montana Street",
+        "rules": "4 Parking Mon 9am-11am Except by Permit",
+        "full_address": "3516 East Montana Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.144565,
+          34.180339
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "East Montana Street",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "310 East Montana Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.145048,
+          34.178027
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Lundy Avenue",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "4756 Lundy Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.141526,
+          34.181213
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "East Woodbury Road",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 10am-12pm",
+        "full_address": "289 East Woodbury Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.141753,
+          34.181132
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "North Los Robles Avenue",
+        "rules": "4 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "5020 North Los Robles Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.141752,
+          34.181102
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "North Los Robles Avenue",
+        "rules": "1 Parking Tue 8am-10am Except by Permit",
+        "full_address": "804 North Los Robles Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.140259,
+          34.179069
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Santa Rosa Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "6213 Santa Rosa Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.140261,
+          34.179136
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Santa Rosa Avenue",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "1108 Santa Rosa Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.141695,
+          34.178464
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "North Los Robles Avenue",
+        "rules": "1 Parking Mon 7am-9am Except by Permit",
+        "full_address": "306 North Los Robles Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.141695,
+          34.17844
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "North Los Robles Avenue",
+        "rules": "1 Parking Tue 7am-9am Except by Permit",
+        "full_address": "1231 North Los Robles Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.145597,
+          34.18033
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "East Montana Street",
+        "rules": "4 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "4036 East Montana Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.146243,
+          34.180704
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "North Marengo Avenue",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "9713 North Marengo Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.146243,
+          34.180694
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "North Marengo Avenue",
+        "rules": "4 Parking Fri 9am-11am Except by Permit",
+        "full_address": "8565 North Marengo Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.146229,
+          34.179498
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "North Marengo Avenue",
+        "rules": "2 Parking Mon 7am-9am Except by Permit",
+        "full_address": "1142 North Marengo Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.144322,
+          34.180341
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "East Montana Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "5098 East Montana Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.144468,
+          34.18034
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "East Montana Street",
+        "rules": "4 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "4206 East Montana Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.145752,
+          34.180329
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "East Montana Street",
+        "rules": "No Parking \u2014 Street Cleaning West side Mon or Tue 10am-12pm",
+        "full_address": "2770 East Montana Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.145452,
+          34.180332
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "East Montana Street",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "8810 East Montana Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.145047,
+          34.177879
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Lundy Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "1240 Lundy Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.145047,
+          34.177814
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Lundy Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "8847 Lundy Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.142475,
+          34.180346
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "East Montana Street",
+        "rules": "4 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "5879 East Montana Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.142336,
+          34.180347
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "East Montana Street",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 8am-10am",
+        "full_address": "9047 East Montana Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.143444,
+          34.180345
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "East Montana Street",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "3228 East Montana Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.142847,
+          34.179233
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Juanita Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "3062 Juanita Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.142425,
+          34.180347
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "East Montana Street",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "9725 East Montana Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.142176,
+          34.180348
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "East Montana Street",
+        "rules": "1 Parking Fri 9am-11am Except by Permit",
+        "full_address": "4253 East Montana Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.141729,
+          34.180586
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "North Los Robles Avenue",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "8013 North Los Robles Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.141733,
+          34.18069
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "North Los Robles Avenue",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 8am-10am",
+        "full_address": "7457 North Los Robles Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.141707,
+          34.179617
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "North Los Robles Avenue",
+        "rules": "4 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "885 North Los Robles Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.141706,
+          34.17956
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "North Los Robles Avenue",
+        "rules": "No Parking \u2014 Street Cleaning South side Wed or Thu 10am-12pm",
+        "full_address": "1223 North Los Robles Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.147066,
+          34.18092
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "East Montana Street",
+        "rules": "4 Parking Fri 9am-11am Except by Permit",
+        "full_address": "3351 East Montana Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.146243,
+          34.180589
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "North Marengo Avenue",
+        "rules": "2 Parking Fri 9am-11am Except by Permit",
+        "full_address": "4586 North Marengo Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.147293,
+          34.180919
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "East Montana Street",
+        "rules": "4 Parking Tue 8am-10am Except by Permit",
+        "full_address": "925 East Montana Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.146215,
+          34.178364
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "North Marengo Avenue",
+        "rules": "No Parking \u2014 Street Cleaning West side Fri or Mon 10am-12pm",
+        "full_address": "1574 North Marengo Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.142847,
+          34.179812
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Juanita Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "228 Juanita Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.142847,
+          34.179489
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Juanita Avenue",
+        "rules": "1 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "2589 Juanita Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.142155,
+          34.178758
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Dearborn Street",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 10am-12pm",
+        "full_address": "7852 Dearborn Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.142459,
+          34.178755
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Dearborn Street",
+        "rules": "2 Parking Tue 9am-11am Except by Permit",
+        "full_address": "9638 Dearborn Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.143296,
+          34.178754
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Dearborn Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4168 Dearborn Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.143392,
+          34.178754
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Dearborn Street",
+        "rules": "4 Parking Mon 8am-10am Except by Permit",
+        "full_address": "9603 Dearborn Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.146878,
+          34.178778
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Dearborn Street",
+        "rules": "No Parking \u2014 Street Cleaning South side Tue or Wed 10am-12pm",
+        "full_address": "4276 Dearborn Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.14688,
+          34.178777
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Dearborn Street",
+        "rules": "4 Parking Tue 7am-9am Except by Permit",
+        "full_address": "4049 Dearborn Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.146943,
+          34.178777
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Dearborn Street",
+        "rules": "No Parking \u2014 Street Cleaning West side Wed or Thu 10am-12pm",
+        "full_address": "930 Dearborn Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.146923,
+          34.178777
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Dearborn Street",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "3878 Dearborn Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.146215,
+          34.178349
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "North Marengo Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "989 North Marengo Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.146215,
+          34.178345
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "North Marengo Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "3806 North Marengo Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.146228,
+          34.179421
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "North Marengo Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "889 North Marengo Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.142117,
+          34.178759
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Dearborn Street",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "8030 Dearborn Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.142451,
+          34.178755
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Dearborn Street",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "4318 Dearborn Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.141706,
+          34.179597
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "North Los Robles Avenue",
+        "rules": "4 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "5388 North Los Robles Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.141709,
+          34.179759
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "North Los Robles Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "2625 North Los Robles Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.141695,
+          34.178413
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "North Los Robles Avenue",
+        "rules": "2 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "7391 North Los Robles Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.140764,
+          34.180859
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "East Woodbury Road",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6176 East Woodbury Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.140778,
+          34.180866
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "East Woodbury Road",
+        "rules": "1 Parking Tue 9am-11am Except by Permit",
+        "full_address": "5866 East Woodbury Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.141727,
+          34.180541
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "North Los Robles Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "8115 North Los Robles Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.141516,
+          34.181132
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "April Plain",
+        "rules": "4 Parking Wed 7am-9am Except by Permit",
+        "full_address": "9697 April Plain",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.141508,
+          34.181132
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "April Plain",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "1391 April Plain",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.141752,
+          34.181114
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "North Los Robles Avenue",
+        "rules": "2 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "7099 North Los Robles Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.141754,
+          34.181176
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "North Los Robles Avenue",
+        "rules": "No Parking \u2014 Street Cleaning East side Tue or Wed 8am-10am",
+        "full_address": "8874 North Los Robles Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.141986,
+          34.181419
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "East Woodbury Road",
+        "rules": "4 Parking Tue 7am-9am Except by Permit",
+        "full_address": "8510 East Woodbury Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.140274,
+          34.179757
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Santa Rosa Avenue",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "7611 Santa Rosa Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.140277,
+          34.179886
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Santa Rosa Avenue",
+        "rules": "2 Parking Wed 8am-10am Except by Permit",
+        "full_address": "8987 Santa Rosa Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    }
+  ]
+}

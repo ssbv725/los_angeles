@@ -1,0 +1,2807 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164195,
+          34.073579
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Lillyvale Avenue",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "4854 Lillyvale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164196,
+          34.073559
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Lillyvale Avenue",
+        "rules": "4 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "4269 Lillyvale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.163533,
+          34.073818
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "East Valley Boulevard",
+        "rules": "No Parking \u2014 Street Cleaning South side Mon or Tue 8am-10am",
+        "full_address": "7811 East Valley Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164325,
+          34.07383
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "East Valley Boulevard",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8117 East Valley Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.165056,
+          34.072622
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "College Square Drive",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "976 College Square Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164489,
+          34.072608
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "College Square Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1548 College Square Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164963,
+          34.072289
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Mariondale Avenue",
+        "rules": "No Parking \u2014 Street Cleaning South side Fri or Mon 8am-10am",
+        "full_address": "4472 Mariondale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164993,
+          34.073293
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Mariondale Avenue",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "2291 Mariondale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164988,
+          34.073241
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Mariondale Avenue",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "5747 Mariondale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.165148,
+          34.072623
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "College Square Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6632 College Square Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.165076,
+          34.072623
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "College Square Drive",
+        "rules": "1 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "3001 College Square Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.165352,
+          34.07198
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Mariondale Avenue",
+        "rules": "No Parking \u2014 Street Cleaning West side Fri or Mon 8am-10am",
+        "full_address": "7310 Mariondale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.165355,
+          34.07198
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Mariondale Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "1786 Mariondale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.165577,
+          34.073573
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Warwick Avenue",
+        "rules": "4 Parking Fri 9am-11am Except by Permit",
+        "full_address": "1699 Warwick Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.166167,
+          34.073598
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Warwick Avenue",
+        "rules": "1 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "7824 Warwick Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164201,
+          34.072904
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Lillyvale Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "5799 Lillyvale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164201,
+          34.072899
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Lillyvale Avenue",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 10am-12pm",
+        "full_address": "7596 Lillyvale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.163226,
+          34.073359
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Vandalia Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "8566 Vandalia Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164204,
+          34.073402
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Lillyvale Avenue",
+        "rules": "2 Parking Thu 9am-11am Except by Permit",
+        "full_address": "5701 Lillyvale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164198,
+          34.073507
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Lillyvale Avenue",
+        "rules": "4 Parking Tue 9am-11am Except by Permit",
+        "full_address": "1671 Lillyvale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164246,
+          34.072445
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Lillyvale Avenue",
+        "rules": "1 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "2954 Lillyvale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164242,
+          34.072483
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Lillyvale Avenue",
+        "rules": "No Parking \u2014 Street Cleaning East side Wed or Thu 10am-12pm",
+        "full_address": "4686 Lillyvale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.16451,
+          34.072608
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "College Square Drive",
+        "rules": "No Parking \u2014 Street Cleaning North side Wed or Thu 10am-12pm",
+        "full_address": "9333 College Square Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164202,
+          34.072886
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Lillyvale Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "7250 Lillyvale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.16421,
+          34.072776
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Lillyvale Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8441 Lillyvale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.163727,
+          34.071959
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Bohlig Road",
+        "rules": "4 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "6215 Bohlig Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164303,
+          34.071553
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Lillyvale Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "7242 Lillyvale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164302,
+          34.071662
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Lillyvale Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "6363 Lillyvale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164281,
+          34.072121
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Lillyvale Avenue",
+        "rules": "2 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "790 Lillyvale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164303,
+          34.071566
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Lillyvale Avenue",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 8am-10am",
+        "full_address": "3683 Lillyvale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164306,
+          34.071373
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Lillyvale Avenue",
+        "rules": "4 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "5688 Lillyvale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164478,
+          34.075547
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Lillyvale Avenue",
+        "rules": "1 Parking Mon 9am-11am Except by Permit",
+        "full_address": "8655 Lillyvale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164478,
+          34.075578
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Lillyvale Avenue",
+        "rules": "No Parking \u2014 Street Cleaning North side Mon or Tue 8am-10am",
+        "full_address": "8663 Lillyvale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164471,
+          34.076347
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Lillyvale Avenue",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 10am-12pm",
+        "full_address": "8415 Lillyvale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.166148,
+          34.075601
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Mariondale Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "6621 Mariondale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164471,
+          34.076252
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Lillyvale Avenue",
+        "rules": "2 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "6933 Lillyvale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167323,
+          34.078174
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Bullard Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "1163 Bullard Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167363,
+          34.078338
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Bullard Avenue",
+        "rules": "1 Parking Thu 9am-11am Except by Permit",
+        "full_address": "8169 Bullard Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167416,
+          34.072668
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Bullard Avenue",
+        "rules": "2 Parking Fri 9am-11am Except by Permit",
+        "full_address": "9642 Bullard Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167341,
+          34.072696
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Bullard Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5109 Bullard Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167044,
+          34.071985
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Bohlig Road",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "3958 Bohlig Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.162227,
+          34.073496
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Highbury Avenue",
+        "rules": "4 Parking Fri 7am-9am Except by Permit",
+        "full_address": "7908 Highbury Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.162226,
+          34.072891
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Highbury Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "3407 Highbury Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.162322,
+          34.07447
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "East Valley Boulevard",
+        "rules": "4 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "1872 East Valley Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.162254,
+          34.074514
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "East Valley Boulevard",
+        "rules": "4 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "7697 East Valley Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.162955,
+          34.074058
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "East Valley Boulevard",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "2403 East Valley Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.16281,
+          34.071961
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Bohlig Road",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "7618 Bohlig Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.162367,
+          34.071291
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Highbury Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "8669 Highbury Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.162227,
+          34.073387
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Highbury Avenue",
+        "rules": "2 Parking Mon 9am-11am Except by Permit",
+        "full_address": "7100 Highbury Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.162227,
+          34.073295
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Highbury Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5524 Highbury Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.162404,
+          34.071191
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Highbury Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "2157 Highbury Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.162382,
+          34.071247
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Highbury Avenue",
+        "rules": "4 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "4011 Highbury Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.163426,
+          34.073166
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Vandalia Avenue",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "989 Vandalia Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.16354,
+          34.073166
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Vandalia Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "8542 Vandalia Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.163522,
+          34.073821
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "East Valley Boulevard",
+        "rules": "4 Parking Mon 9am-11am Except by Permit",
+        "full_address": "845 East Valley Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.163001,
+          34.074028
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "East Valley Boulevard",
+        "rules": "2 Parking Mon 7am-9am Except by Permit",
+        "full_address": "7623 East Valley Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.162913,
+          34.074085
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "East Valley Boulevard",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "8416 East Valley Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.163314,
+          34.071575
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Vandalia Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1901 Vandalia Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.163314,
+          34.071546
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Vandalia Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "528 Vandalia Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.162731,
+          34.071961
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Bohlig Road",
+        "rules": "1 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "6785 Bohlig Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.163899,
+          34.071959
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Bohlig Road",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9122 Bohlig Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.163802,
+          34.071959
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Bohlig Road",
+        "rules": "4 Parking Fri 7am-9am Except by Permit",
+        "full_address": "5708 Bohlig Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.163314,
+          34.071568
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Vandalia Avenue",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 10am-12pm",
+        "full_address": "2050 Vandalia Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.166065,
+          34.073568
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Warwick Avenue",
+        "rules": "No Parking \u2014 Street Cleaning North side Thu or Fri 8am-10am",
+        "full_address": "6688 Warwick Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.165934,
+          34.073559
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Warwick Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "8872 Warwick Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.165266,
+          34.072021
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Mariondale Avenue",
+        "rules": "No Parking \u2014 Street Cleaning East side Wed or Thu 8am-10am",
+        "full_address": "3054 Mariondale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167193,
+          34.071985
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Bohlig Road",
+        "rules": "4 Parking Wed 9am-11am Except by Permit",
+        "full_address": "3931 Bohlig Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.166013,
+          34.078286
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Warwick Avenue",
+        "rules": "4 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "9536 Warwick Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.165975,
+          34.07822
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Warwick Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1464 Warwick Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.16405,
+          34.066622
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "James Roads",
+        "rules": "4 Parking Wed 8am-10am Except by Permit",
+        "full_address": "8460 James Roads",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.163871,
+          34.066694
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Long Beach Freeway",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "3122 Long Beach Freeway",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.163765,
+          34.066892
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Long Beach Freeway",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1118 Long Beach Freeway",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.161321,
+          34.07505
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "East Valley Boulevard",
+        "rules": "2 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "916 East Valley Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.161293,
+          34.07506
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "East Valley Boulevard",
+        "rules": "2 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "3806 East Valley Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.165794,
+          34.064814
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Circle Drive",
+        "rules": "4 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "2812 Circle Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.165104,
+          34.071197
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Paseo Rancho Castilla",
+        "rules": "1 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "616 Paseo Rancho Castilla",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.165896,
+          34.071669
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Paseo Rancho Castilla",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "3907 Paseo Rancho Castilla",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.165742,
+          34.07162
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Paseo Rancho Castilla",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "5192 Paseo Rancho Castilla",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.165229,
+          34.0716
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Mariondale Avenue",
+        "rules": "4 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "887 Mariondale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.165031,
+          34.071974
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Mariondale Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "6030 Mariondale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.165389,
+          34.071768
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "James Lock",
+        "rules": "4 Parking Mon 7am-9am Except by Permit",
+        "full_address": "6833 James Lock",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.16513,
+          34.071739
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Mariondale Avenue",
+        "rules": "No Parking \u2014 Street Cleaning East side Tue or Wed 8am-10am",
+        "full_address": "2032 Mariondale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.165251,
+          34.071577
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Mariondale Avenue",
+        "rules": "No Parking \u2014 Street Cleaning North side Mon or Tue 10am-12pm",
+        "full_address": "4362 Mariondale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.165837,
+          34.071651
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Paseo Rancho Castilla",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "7536 Paseo Rancho Castilla",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167194,
+          34.07171
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Paseo Rancho Castilla",
+        "rules": "2 Parking Tue 9am-11am Except by Permit",
+        "full_address": "1753 Paseo Rancho Castilla",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167168,
+          34.07171
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Paseo Rancho Castilla",
+        "rules": "4 Parking Tue 9am-11am Except by Permit",
+        "full_address": "2562 Paseo Rancho Castilla",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167165,
+          34.073605
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Bullard Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "9570 Bullard Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.166074,
+          34.074456
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "East Valley Boulevard",
+        "rules": "4 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "9514 East Valley Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.166265,
+          34.07451
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "East Valley Boulevard",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "8018 East Valley Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167684,
+          34.074574
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "East Valley Boulevard",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "9196 East Valley Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167682,
+          34.074575
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "East Valley Boulevard",
+        "rules": "4 Parking Fri 9am-11am Except by Permit",
+        "full_address": "3049 East Valley Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.161779,
+          34.074776
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "West Valley Boulevard",
+        "rules": "1 Parking Thu 8am-10am Except by Permit",
+        "full_address": "7844 West Valley Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.162181,
+          34.074562
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "East Valley Boulevard",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "5773 East Valley Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.165829,
+          34.063135
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Jared Orchard",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "1585 Jared Orchard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.165987,
+          34.07824
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Warwick Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "8813 Warwick Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.166021,
+          34.078299
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Warwick Avenue",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "9478 Warwick Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.166438,
+          34.078325
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Alhambra Avenue",
+        "rules": "4 Parking Tue 7am-9am Except by Permit",
+        "full_address": "8400 Alhambra Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167486,
+          34.077606
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Alhambra Avenue",
+        "rules": "4 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "9940 Alhambra Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167364,
+          34.078263
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Bullard Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "3676 Bullard Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.166706,
+          34.078174
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Alhambra Avenue",
+        "rules": "1 Parking Fri 8am-10am Except by Permit",
+        "full_address": "349 Alhambra Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.166732,
+          34.078159
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Alhambra Avenue",
+        "rules": "4 Parking Mon 8am-10am Except by Permit",
+        "full_address": "3363 Alhambra Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167512,
+          34.077585
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Alhambra Avenue",
+        "rules": "4 Parking Wed 9am-11am Except by Permit",
+        "full_address": "2754 Alhambra Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167528,
+          34.07171
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Paseo Rancho Castilla",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "853 Paseo Rancho Castilla",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.16754,
+          34.07171
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Paseo Rancho Castilla",
+        "rules": "No Parking \u2014 Street Cleaning East side Mon or Tue 10am-12pm",
+        "full_address": "8365 Paseo Rancho Castilla",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164247,
+          34.072438
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Lillyvale Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "4027 Lillyvale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164284,
+          34.072093
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Lillyvale Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "8143 Lillyvale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164285,
+          34.072075
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Lillyvale Avenue",
+        "rules": "2 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "2114 Lillyvale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164857,
+          34.073938
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Holly Gateway",
+        "rules": "2 Parking Tue 9am-11am Except by Permit",
+        "full_address": "6960 Holly Gateway",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.165167,
+          34.073928
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Mariondale Avenue",
+        "rules": "4 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "3742 Mariondale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164981,
+          34.073176
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Mariondale Avenue",
+        "rules": "1 Parking Wed 7am-9am Except by Permit",
+        "full_address": "3741 Mariondale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164881,
+          34.074024
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "East Valley Boulevard",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "1581 East Valley Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164874,
+          34.074021
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "East Valley Boulevard",
+        "rules": "1 Parking Fri 8am-10am Except by Permit",
+        "full_address": "8437 East Valley Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164413,
+          34.073853
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "East Valley Boulevard",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "406 East Valley Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.165978,
+          34.063806
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Circle Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9356 Circle Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.165801,
+          34.064785
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Circle Drive",
+        "rules": "4 Parking Mon 8am-10am Except by Permit",
+        "full_address": "4918 Circle Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.1651,
+          34.071194
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Paseo Rancho Castilla",
+        "rules": "1 Parking Fri 8am-10am Except by Permit",
+        "full_address": "9173 Paseo Rancho Castilla",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.16494,
+          34.071435
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Jose Falls",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9714 Jose Falls",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164942,
+          34.071543
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Jose Falls",
+        "rules": "2 Parking Wed 8am-10am Except by Permit",
+        "full_address": "4094 Jose Falls",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.166138,
+          34.075158
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Mariondale Avenue",
+        "rules": "4 Parking Thu 7am-9am Except by Permit",
+        "full_address": "6048 Mariondale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.166155,
+          34.074482
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "East Valley Boulevard",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "6757 East Valley Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.166533,
+          34.074558
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "East Valley Boulevard",
+        "rules": "2 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "1084 East Valley Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164797,
+          34.073992
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "East Valley Boulevard",
+        "rules": "4 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "5900 East Valley Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.165167,
+          34.073921
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Mariondale Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "8688 Mariondale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.161351,
+          34.071759
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Long Beach Freeway",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6442 Long Beach Freeway",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.161292,
+          34.072026
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Long Beach Freeway",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8351 Long Beach Freeway",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.16183,
+          34.0748
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "East Valley Boulevard",
+        "rules": "4 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "9374 East Valley Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.161712,
+          34.074843
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Long Beach Freeway",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "6745 Long Beach Freeway",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.161706,
+          34.074825
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Long Beach Freeway",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "1029 Long Beach Freeway",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.165033,
+          34.071969
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Mariondale Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1162 Mariondale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.165027,
+          34.071988
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Mariondale Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "6047 Mariondale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164962,
+          34.072279
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Mariondale Avenue",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 10am-12pm",
+        "full_address": "308 Mariondale Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164222,
+          34.072259
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Michael Walks",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "9133 Michael Walks",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.164194,
+          34.07226
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Michael Walks",
+        "rules": "No Parking \u2014 Street Cleaning East side Tue or Wed 10am-12pm",
+        "full_address": "1947 Michael Walks",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167478,
+          34.074595
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "East Valley Boulevard",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "709 East Valley Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    }
+  ]
+}

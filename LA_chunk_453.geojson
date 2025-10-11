@@ -1,0 +1,962 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.168228,
+          34.1793
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Selkirk Street",
+        "rules": "1 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "137 Selkirk Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.168984,
+          34.17981
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Arroyo Boulevard",
+        "rules": "No Parking \u2014 Street Cleaning East side Fri or Mon 10am-12pm",
+        "full_address": "4424 Arroyo Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.168876,
+          34.179536
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Arroyo Boulevard",
+        "rules": "4 Parking Mon 8am-10am Except by Permit",
+        "full_address": "7356 Arroyo Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.168372,
+          34.178254
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Arroyo Boulevard",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 8am-10am",
+        "full_address": "1009 Arroyo Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.168387,
+          34.178292
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Arroyo Boulevard",
+        "rules": "4 Parking Fri 8am-10am Except by Permit",
+        "full_address": "9185 Arroyo Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.169999,
+          34.178926
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Rosemont Avenue",
+        "rules": "1 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "1031 Rosemont Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.175901,
+          34.17857
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Devon Road",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4986 Devon Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.175829,
+          34.178445
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Devon Road",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6980 Devon Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.175301,
+          34.178954
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Devon Road",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5794 Devon Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.177727,
+          34.178748
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Normandy Drive",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "8358 Normandy Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.179325,
+          34.177852
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Inverness Drive",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "1555 Inverness Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.180028,
+          34.176593
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Inverness Drive",
+        "rules": "2 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "774 Inverness Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.177911,
+          34.17856
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Normandy Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "296 Normandy Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.177654,
+          34.178856
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Normandy Drive",
+        "rules": "No Parking \u2014 Street Cleaning East side Tue or Wed 10am-12pm",
+        "full_address": "2170 Normandy Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.176949,
+          34.178474
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Braemar Road",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 8am-10am",
+        "full_address": "4006 Braemar Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.176937,
+          34.178371
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Braemar Road",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "3328 Braemar Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.180528,
+          34.176064
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Inverness Drive",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "4146 Inverness Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167658,
+          34.17955
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Kenneth Way",
+        "rules": "4 Parking Wed 8am-10am Except by Permit",
+        "full_address": "1783 Kenneth Way",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167971,
+          34.179361
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Selkirk Street",
+        "rules": "2 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "1160 Selkirk Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.168036,
+          34.179345
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Selkirk Street",
+        "rules": "No Parking \u2014 Street Cleaning West side Thu or Fri 10am-12pm",
+        "full_address": "5318 Selkirk Street",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.176968,
+          34.178133
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Braemar Road",
+        "rules": "2 Parking Mon 9am-11am Except by Permit",
+        "full_address": "5679 Braemar Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167669,
+          34.179577
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Kenneth Way",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4419 Kenneth Way",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.177282,
+          34.185312
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Foothill Freeway",
+        "rules": "No Parking \u2014 Street Cleaning North side Mon or Tue 8am-10am",
+        "full_address": "6999 Foothill Freeway",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.176936,
+          34.185081
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Foothill Freeway",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9140 Foothill Freeway",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167856,
+          34.179984
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Brenda Club",
+        "rules": "4 Parking Tue 8am-10am Except by Permit",
+        "full_address": "9458 Brenda Club",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.169187,
+          34.180466
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Arroyo Boulevard",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "4009 Arroyo Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.170656,
+          34.177622
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Rosemont Avenue",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "4479 Rosemont Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.169029,
+          34.179926
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Arroyo Boulevard",
+        "rules": "No Parking \u2014 Street Cleaning East side Wed or Thu 10am-12pm",
+        "full_address": "178 Arroyo Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.169186,
+          34.180447
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Arroyo Boulevard",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6008 Arroyo Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.169186,
+          34.180445
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Arroyo Boulevard",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "3745 Arroyo Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.169101,
+          34.18064
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Arroyo Boulevard",
+        "rules": "2 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "4206 Arroyo Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.17596,
+          34.184261
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Foothill Freeway",
+        "rules": "4 Parking Wed 9am-11am Except by Permit",
+        "full_address": "2431 Foothill Freeway",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.176914,
+          34.184809
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Foothill Freeway",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "3869 Foothill Freeway",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.168341,
+          34.178175
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Arroyo Boulevard",
+        "rules": "1 Parking Wed 9am-11am Except by Permit",
+        "full_address": "3422 Arroyo Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.168475,
+          34.178514
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Arroyo Boulevard",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "7570 Arroyo Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.171087,
+          34.18188
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Reid Radial",
+        "rules": "4 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "7847 Reid Radial",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.168408,
+          34.180653
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Foothill Freeway",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "1085 Foothill Freeway",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.167926,
+          34.180303
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Foothill Freeway",
+        "rules": "2 Parking Mon 9am-11am Except by Permit",
+        "full_address": "7149 Foothill Freeway",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.179315,
+          34.17799
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Inverness Drive",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "7329 Inverness Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.179191,
+          34.177939
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Inverness Drive",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "4225 Inverness Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.179814,
+          34.178063
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Edgehill Place",
+        "rules": "1 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "7596 Edgehill Place",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.170445,
+          34.18203
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Foothill Freeway",
+        "rules": "No Parking \u2014 Street Cleaning South side Wed or Thu 10am-12pm",
+        "full_address": "9808 Foothill Freeway",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.180222,
+          34.177694
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Edgehill Place",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "2092 Edgehill Place",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.169143,
+          34.180751
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Montes Trail",
+        "rules": "2 Parking Thu 9am-11am Except by Permit",
+        "full_address": "6354 Montes Trail",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.169144,
+          34.180752
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Montes Trail",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "2995 Montes Trail",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.169228,
+          34.180681
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Arroyo Boulevard",
+        "rules": "2 Parking Mon 9am-11am Except by Permit",
+        "full_address": "9609 Arroyo Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.169227,
+          34.18069
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Arroyo Boulevard",
+        "rules": "2 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "6944 Arroyo Boulevard",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    }
+  ]
+}

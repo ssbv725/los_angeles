@@ -1,0 +1,658 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.134085,
+          34.118875
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Huntington Garden Drive",
+        "rules": "1 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "3638 Huntington Garden Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.13158,
+          34.118412
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "South Oak Knoll Avenue",
+        "rules": "2 Parking Tue 8am-10am Except by Permit",
+        "full_address": "7232 South Oak Knoll Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.131476,
+          34.118272
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "South Oak Knoll Avenue",
+        "rules": "No Parking \u2014 Street Cleaning South side Fri or Mon 8am-10am",
+        "full_address": "5320 South Oak Knoll Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.131386,
+          34.117954
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Old Mill Road",
+        "rules": "No Parking \u2014 Street Cleaning West side Wed or Thu 8am-10am",
+        "full_address": "6657 Old Mill Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.131523,
+          34.117951
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Old Mill Road",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "2704 Old Mill Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.131608,
+          34.118451
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "South Oak Knoll Avenue",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "6959 South Oak Knoll Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.131586,
+          34.118421
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "South Oak Knoll Avenue",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "1051 South Oak Knoll Avenue",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.135002,
+          34.118249
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Old Mill Road",
+        "rules": "1 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "5362 Old Mill Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.134485,
+          34.118118
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Old Mill Road",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "4460 Old Mill Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.134576,
+          34.117726
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Doresta Road",
+        "rules": "No Parking \u2014 Street Cleaning East side Fri or Mon 10am-12pm",
+        "full_address": "6261 Doresta Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.134548,
+          34.117775
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Doresta Road",
+        "rules": "No Parking \u2014 Street Cleaning South side Mon or Tue 8am-10am",
+        "full_address": "3583 Doresta Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.133451,
+          34.118016
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Old Mill Road",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "3596 Old Mill Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.133409,
+          34.118015
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Old Mill Road",
+        "rules": "4 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "6120 Old Mill Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.132733,
+          34.11762
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Banning Way",
+        "rules": "No Parking \u2014 Street Cleaning East side Tue or Wed 10am-12pm",
+        "full_address": "6385 Banning Way",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.132645,
+          34.117466
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Banning Way",
+        "rules": "1 Parking Thu 7am-9am Except by Permit",
+        "full_address": "9102 Banning Way",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.132029,
+          34.117964
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Old Mill Road",
+        "rules": "1 Parking Fri 7am-9am Except by Permit",
+        "full_address": "4152 Old Mill Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.133277,
+          34.118009
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Old Mill Road",
+        "rules": "No Parking \u2014 Street Cleaning East side Fri or Mon 10am-12pm",
+        "full_address": "1094 Old Mill Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.133862,
+          34.118033
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Old Mill Road",
+        "rules": "No Parking \u2014 Street Cleaning South side Tue or Wed 8am-10am",
+        "full_address": "5765 Old Mill Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.13144,
+          34.11795
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Old Mill Road",
+        "rules": "1 Parking Fri 7am-9am Except by Permit",
+        "full_address": "7129 Old Mill Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.13228,
+          34.117972
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Old Mill Road",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1366 Old Mill Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.131892,
+          34.117515
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Staats Place",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "9807 Staats Place",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.132667,
+          34.117502
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Banning Way",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "356 Banning Way",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.131826,
+          34.117588
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Staats Place",
+        "rules": "1 Parking Wed 7am-9am Except by Permit",
+        "full_address": "2502 Staats Place",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.131834,
+          34.117572
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Staats Place",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "5347 Staats Place",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.134492,
+          34.117877
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Doresta Road",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "7137 Doresta Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.134589,
+          34.118154
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Old Mill Road",
+        "rules": "2 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "4396 Old Mill Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.134548,
+          34.11814
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Old Mill Road",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "8229 Old Mill Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.133866,
+          34.118893
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Huntington Garden Drive",
+        "rules": "Permit Parking Only \u2014 Zone 54 (6pm\u20138am, daily)",
+        "full_address": "7355 Huntington Garden Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.133307,
+          34.118899
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Huntington Garden Drive",
+        "rules": "4 Parking Tue 8am-10am Except by Permit",
+        "full_address": "2551 Huntington Garden Drive",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.135146,
+          34.118292
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Old Mill Road",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "3644 Old Mill Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.135228,
+          34.118316
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Old Mill Road",
+        "rules": "2 Parking Tue 8am-10am Except by Permit",
+        "full_address": "8636 Old Mill Road",
+        "permit_zone": "Zone 2",
+        "permit_number": 54,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    }
+  ]
+}
