@@ -1,0 +1,848 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.519542,
+          34.477573
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Moon Dust Court",
+        "rules": "1 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "9557 Moon Dust Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.520634,
+          34.478185
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Garnet Canyon Drive",
+        "rules": "No Parking \u2014 Street Cleaning West side Thu or Fri 10am-12pm",
+        "full_address": "8919 Garnet Canyon Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.521424,
+          34.478195
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Starfall Way",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "1770 Starfall Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.521758,
+          34.479132
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Orion Lane",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "2712 Orion Lane",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.523366,
+          34.478395
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Discovery Ridge Drive",
+        "rules": "No Parking \u2014 Street Cleaning North side Wed or Thu 10am-12pm",
+        "full_address": "5416 Discovery Ridge Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.523365,
+          34.478405
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Discovery Ridge Drive",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "1560 Discovery Ridge Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.521426,
+          34.478191
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Starfall Way",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "1811 Starfall Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.521431,
+          34.478176
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Starfall Way",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4322 Starfall Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.523199,
+          34.478997
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Discovery Ridge Drive",
+        "rules": "1 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "9681 Discovery Ridge Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.523375,
+          34.478345
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Discovery Ridge Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4463 Discovery Ridge Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.523899,
+          34.478928
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Evening Star Court",
+        "rules": "No Parking \u2014 Street Cleaning South side Fri or Mon 10am-12pm",
+        "full_address": "2666 Evening Star Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.523767,
+          34.478872
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Evening Star Court",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "6287 Evening Star Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.520582,
+          34.478236
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Garnet Canyon Drive",
+        "rules": "4 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "4148 Garnet Canyon Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.520641,
+          34.478178
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Garnet Canyon Drive",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 10am-12pm",
+        "full_address": "2248 Garnet Canyon Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.519706,
+          34.479161
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Garnet Canyon Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "1983 Garnet Canyon Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.519544,
+          34.477568
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Moon Dust Court",
+        "rules": "No Parking \u2014 Street Cleaning North side Wed or Thu 10am-12pm",
+        "full_address": "6116 Moon Dust Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.519477,
+          34.478232
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Moon Dust Court",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "2376 Moon Dust Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.522288,
+          34.478812
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Orion Lane",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "1306 Orion Lane",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.522066,
+          34.479018
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Orion Lane",
+        "rules": "4 Parking Tue 7am-9am Except by Permit",
+        "full_address": "2433 Orion Lane",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.518384,
+          34.479476
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Morning Star Way",
+        "rules": "4 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "7518 Morning Star Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.518482,
+          34.479244
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Morning Star Way",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "2566 Morning Star Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.523822,
+          34.478891
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Evening Star Court",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "729 Evening Star Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.523205,
+          34.479532
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Celestial Lane",
+        "rules": "4 Parking Fri 7am-9am Except by Permit",
+        "full_address": "6779 Celestial Lane",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.521067,
+          34.479865
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Discovery Ridge Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "1382 Discovery Ridge Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.523187,
+          34.479019
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Discovery Ridge Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5777 Discovery Ridge Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.523221,
+          34.478956
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Discovery Ridge Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8312 Discovery Ridge Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.519541,
+          34.479956
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Garnet Canyon Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9855 Garnet Canyon Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.519546,
+          34.479937
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Garnet Canyon Drive",
+        "rules": "2 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "2449 Garnet Canyon Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.519638,
+          34.479307
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Garnet Canyon Drive",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 8am-10am",
+        "full_address": "3808 Garnet Canyon Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.519122,
+          34.479658
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Discovery Ridge Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "1293 Discovery Ridge Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.519018,
+          34.479675
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Discovery Ridge Drive",
+        "rules": "2 Parking Thu 9am-11am Except by Permit",
+        "full_address": "9637 Discovery Ridge Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.520968,
+          34.479849
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Discovery Ridge Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "6972 Discovery Ridge Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.518069,
+          34.47989
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Discovery Ridge Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "155 Discovery Ridge Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.517798,
+          34.479939
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Discovery Ridge Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "2498 Discovery Ridge Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.51883,
+          34.479711
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Discovery Ridge Drive",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "5374 Discovery Ridge Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.518477,
+          34.47925
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Morning Star Way",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "8842 Morning Star Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.523315,
+          34.479607
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Celestial Lane",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "466 Celestial Lane",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.523206,
+          34.479533
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Celestial Lane",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "2082 Celestial Lane",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.519548,
+          34.479926
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Garnet Canyon Drive",
+        "rules": "4 Parking Fri 7am-9am Except by Permit",
+        "full_address": "9224 Garnet Canyon Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.517963,
+          34.479913
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Discovery Ridge Drive",
+        "rules": "1 Parking Fri 9am-11am Except by Permit",
+        "full_address": "6074 Discovery Ridge Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.517884,
+          34.479926
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Discovery Ridge Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7596 Discovery Ridge Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    }
+  ]
+}

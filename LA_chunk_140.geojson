@@ -1,0 +1,4607 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.465068,
+          34.288399
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Golden State Freeway",
+        "rules": "2 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "1046 Golden State Freeway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.466055,
+          34.289385
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Golden State Freeway",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9492 Golden State Freeway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.467741,
+          34.289746
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "San Diego Freeway",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "3189 San Diego Freeway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.467696,
+          34.289509
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "San Diego Freeway",
+        "rules": "4 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "8536 San Diego Freeway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.468212,
+          34.292605
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Graham Brooks",
+        "rules": "No Parking \u2014 Street Cleaning West side Wed or Thu 10am-12pm",
+        "full_address": "9738 Graham Brooks",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.46761,
+          34.291805
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Graham Brooks",
+        "rules": "4 Parking Mon 7am-9am Except by Permit",
+        "full_address": "5107 Graham Brooks",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.468624,
+          34.292287
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Golden State Freeway",
+        "rules": "4 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "2624 Golden State Freeway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.468919,
+          34.292583
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Golden State Freeway",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "6558 Golden State Freeway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.475298,
+          34.299015
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Golden State Freeway",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "3629 Golden State Freeway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.475641,
+          34.299362
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Golden State Freeway",
+        "rules": "2 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "7217 Golden State Freeway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.470416,
+          34.278088
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Jordan Island",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "4466 Jordan Island",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.470433,
+          34.278005
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Jordan Island",
+        "rules": "4 Parking Mon 7am-9am Except by Permit",
+        "full_address": "9698 Jordan Island",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.470502,
+          34.27909
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Rinaldi Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "7917 Rinaldi Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.470651,
+          34.27909
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Rinaldi Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1973 Rinaldi Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.469421,
+          34.279075
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Rinaldi Street",
+        "rules": "2 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "767 Rinaldi Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.469623,
+          34.279076
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Rinaldi Street",
+        "rules": "No Parking \u2014 Street Cleaning South side Mon or Tue 10am-12pm",
+        "full_address": "5925 Rinaldi Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.468303,
+          34.276346
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Sepulveda Boulevard",
+        "rules": "2 Parking Thu 9am-11am Except by Permit",
+        "full_address": "7093 Sepulveda Boulevard",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.468743,
+          34.278669
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Sepulveda Boulevard",
+        "rules": "1 Parking Mon 7am-9am Except by Permit",
+        "full_address": "9575 Sepulveda Boulevard",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.468745,
+          34.278682
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Sepulveda Boulevard",
+        "rules": "2 Parking Wed 8am-10am Except by Permit",
+        "full_address": "4156 Sepulveda Boulevard",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.486336,
+          34.288265
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Woodley Avenue",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "3355 Woodley Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488229,
+          34.287088
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Shamhart Drive",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 10am-12pm",
+        "full_address": "6263 Shamhart Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487675,
+          34.289748
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Woodley Avenue",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "2528 Woodley Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487868,
+          34.289961
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Woodley Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "214 Woodley Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487624,
+          34.287914
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Shamhart Drive",
+        "rules": "4 Parking Wed 7am-9am Except by Permit",
+        "full_address": "195 Shamhart Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.475943,
+          34.277697
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Haskell Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "1412 Haskell Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.475942,
+          34.277811
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Haskell Avenue",
+        "rules": "4 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "8559 Haskell Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.469757,
+          34.280896
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Blucher Avenue",
+        "rules": "4 Parking Mon 8am-10am Except by Permit",
+        "full_address": "3124 Blucher Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.470451,
+          34.27909
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Rinaldi Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "1946 Rinaldi Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.472745,
+          34.279102
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Rinaldi Street",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "7570 Rinaldi Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.46968,
+          34.287728
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Blucher Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5617 Blucher Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.469499,
+          34.285515
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Blucher Avenue",
+        "rules": "1 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "3463 Blucher Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.471682,
+          34.278203
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Blucher Avenue",
+        "rules": "4 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "1380 Blucher Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.471036,
+          34.278199
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Blucher Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "5086 Blucher Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.468091,
+          34.288636
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Gregory Pike",
+        "rules": "2 Parking Thu 9am-11am Except by Permit",
+        "full_address": "3594 Gregory Pike",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.468388,
+          34.28951
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Gregory Pike",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "6513 Gregory Pike",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.468417,
+          34.290311
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Myers Hill",
+        "rules": "No Parking \u2014 Street Cleaning West side Fri or Mon 8am-10am",
+        "full_address": "2661 Myers Hill",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.467907,
+          34.289895
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Myers Hill",
+        "rules": "1 Parking Thu 7am-9am Except by Permit",
+        "full_address": "6095 Myers Hill",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.485825,
+          34.286732
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Barneston Street",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "169 Barneston Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.485564,
+          34.286954
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Barneston Street",
+        "rules": "No Parking \u2014 Street Cleaning West side Mon or Tue 10am-12pm",
+        "full_address": "3969 Barneston Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.485807,
+          34.28769
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Woodley Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8784 Woodley Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.485736,
+          34.287618
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Woodley Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "7591 Woodley Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.484024,
+          34.285236
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Woodley Avenue",
+        "rules": "2 Parking Tue 9am-11am Except by Permit",
+        "full_address": "8735 Woodley Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487097,
+          34.285491
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Barneston Street",
+        "rules": "No Parking \u2014 Street Cleaning North side Thu or Fri 8am-10am",
+        "full_address": "5850 Barneston Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.485558,
+          34.286959
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Barneston Street",
+        "rules": "2 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "710 Barneston Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.485505,
+          34.286189
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Keeler Drive",
+        "rules": "No Parking \u2014 Street Cleaning East side Mon or Tue 10am-12pm",
+        "full_address": "3355 Keeler Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.485406,
+          34.286055
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Keeler Drive",
+        "rules": "4 Parking Fri 8am-10am Except by Permit",
+        "full_address": "9367 Keeler Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487529,
+          34.28527
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Barneston Street",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 8am-10am",
+        "full_address": "2187 Barneston Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.484666,
+          34.27749
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Woodley Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "5577 Woodley Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487768,
+          34.2792
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Rinaldi Street",
+        "rules": "1 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "6726 Rinaldi Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487089,
+          34.279195
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Rinaldi Street",
+        "rules": "1 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "9904 Rinaldi Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487524,
+          34.286331
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Midwood Drive",
+        "rules": "2 Parking Tue 9am-11am Except by Permit",
+        "full_address": "1466 Midwood Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488037,
+          34.286051
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Midwood Drive",
+        "rules": "1 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "2906 Midwood Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487586,
+          34.289649
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Woodley Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "4336 Woodley Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487929,
+          34.290029
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Woodley Avenue",
+        "rules": "4 Parking Thu 8am-10am Except by Permit",
+        "full_address": "3115 Woodley Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.485306,
+          34.279827
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Halsey Street",
+        "rules": "No Parking \u2014 Street Cleaning East side Mon or Tue 10am-12pm",
+        "full_address": "8213 Halsey Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.48371,
+          34.281321
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Collett Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "7756 Collett Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.483872,
+          34.280702
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Collett Avenue",
+        "rules": "No Parking \u2014 Street Cleaning South side Mon or Tue 8am-10am",
+        "full_address": "5354 Collett Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.484806,
+          34.280679
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Woodley Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "3295 Woodley Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.484703,
+          34.281113
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Woodley Avenue",
+        "rules": "2 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "262 Woodley Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.484661,
+          34.279443
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Woodley Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8896 Woodley Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.484684,
+          34.279648
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Woodley Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4880 Woodley Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.486247,
+          34.280027
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Halsey Street",
+        "rules": "2 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "1572 Halsey Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.486312,
+          34.280059
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Halsey Street",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 10am-12pm",
+        "full_address": "2481 Halsey Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.485949,
+          34.279898
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Halsey Street",
+        "rules": "2 Parking Tue 9am-11am Except by Permit",
+        "full_address": "3503 Halsey Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.485867,
+          34.279876
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Halsey Street",
+        "rules": "1 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "5124 Halsey Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.485825,
+          34.280494
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Swinton Avenue",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 10am-12pm",
+        "full_address": "2331 Swinton Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.486257,
+          34.280032
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Halsey Street",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 10am-12pm",
+        "full_address": "164 Halsey Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.48638,
+          34.280093
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Halsey Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "2541 Halsey Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.486954,
+          34.280397
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Halsey Street",
+        "rules": "2 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "2001 Halsey Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.486762,
+          34.279796
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Valjean Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5960 Valjean Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488091,
+          34.281102
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Halsey Street",
+        "rules": "2 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "973 Halsey Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.486972,
+          34.280406
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Halsey Street",
+        "rules": "No Parking \u2014 Street Cleaning West side Mon or Tue 8am-10am",
+        "full_address": "9086 Halsey Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487563,
+          34.28013
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Sophia Avenue",
+        "rules": "No Parking \u2014 Street Cleaning North side Wed or Thu 10am-12pm",
+        "full_address": "7718 Sophia Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.467152,
+          34.279065
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Rinaldi Street",
+        "rules": "2 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "5393 Rinaldi Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.48637,
+          34.280987
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Bircher Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "2083 Bircher Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.485428,
+          34.282261
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Swinton Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1806 Swinton Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.485957,
+          34.280213
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Swinton Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "9900 Swinton Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487468,
+          34.281584
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Bircher Street",
+        "rules": "4 Parking Wed 8am-10am Except by Permit",
+        "full_address": "4491 Bircher Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.486375,
+          34.280988
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Bircher Street",
+        "rules": "4 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "2077 Bircher Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.486594,
+          34.281292
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Sophia Avenue",
+        "rules": "2 Parking Mon 8am-10am Except by Permit",
+        "full_address": "5380 Sophia Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.486576,
+          34.281315
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Sophia Avenue",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "5000 Sophia Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487232,
+          34.281399
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Bircher Street",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "8642 Bircher Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487232,
+          34.281398
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Bircher Street",
+        "rules": "4 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "8922 Bircher Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.486884,
+          34.282342
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Armstead Street",
+        "rules": "No Parking \u2014 Street Cleaning East side Tue or Wed 10am-12pm",
+        "full_address": "517 Armstead Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.486815,
+          34.28372
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Keeler Drive",
+        "rules": "No Parking \u2014 Street Cleaning South side Tue or Wed 10am-12pm",
+        "full_address": "1337 Keeler Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487517,
+          34.283468
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Keeler Drive",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 8am-10am",
+        "full_address": "6476 Keeler Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.486509,
+          34.284877
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Marilyn Drive",
+        "rules": "4 Parking Fri 7am-9am Except by Permit",
+        "full_address": "7389 Marilyn Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.486349,
+          34.284982
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Marilyn Drive",
+        "rules": "2 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "513 Marilyn Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.468898,
+          34.279637
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Sepulveda Boulevard",
+        "rules": "No Parking \u2014 Street Cleaning North side Mon or Tue 8am-10am",
+        "full_address": "6153 Sepulveda Boulevard",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.468909,
+          34.279703
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Sepulveda Boulevard",
+        "rules": "2 Parking Thu 9am-11am Except by Permit",
+        "full_address": "1324 Sepulveda Boulevard",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.467271,
+          34.279066
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Rinaldi Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9506 Rinaldi Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.469553,
+          34.279075
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Rinaldi Street",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "5269 Rinaldi Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.468733,
+          34.278615
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Sepulveda Boulevard",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "1999 Sepulveda Boulevard",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.471461,
+          34.278202
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Blucher Avenue",
+        "rules": "4 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "5147 Blucher Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.473112,
+          34.27824
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Stranwood Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "7181 Stranwood Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.473055,
+          34.278201
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Stranwood Avenue",
+        "rules": "2 Parking Thu 9am-11am Except by Permit",
+        "full_address": "4312 Stranwood Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.477576,
+          34.278217
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Dempsey Avenue",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 8am-10am",
+        "full_address": "7343 Dempsey Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.480301,
+          34.278669
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Gaynor Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "6964 Gaynor Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.480301,
+          34.278603
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Gaynor Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "372 Gaynor Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.480473,
+          34.27773
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Gaynor Avenue",
+        "rules": "2 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "2362 Gaynor Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.481961,
+          34.278256
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Harvest Street",
+        "rules": "1 Parking Mon 9am-11am Except by Permit",
+        "full_address": "5331 Harvest Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.481943,
+          34.278256
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Harvest Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "5037 Harvest Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.481897,
+          34.278256
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Harvest Street",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "8664 Harvest Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.483493,
+          34.278249
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Collett Avenue",
+        "rules": "4 Parking Mon 9am-11am Except by Permit",
+        "full_address": "1441 Collett Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.483079,
+          34.27826
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Collett Avenue",
+        "rules": "2 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "9688 Collett Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.482446,
+          34.27871
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Gaviota Avenue",
+        "rules": "2 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "1345 Gaviota Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.482444,
+          34.278884
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Gaviota Avenue",
+        "rules": "1 Parking Fri 9am-11am Except by Permit",
+        "full_address": "7376 Gaviota Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.482327,
+          34.277326
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Gaviota Avenue",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "8161 Gaviota Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.482387,
+          34.27744
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Gaviota Avenue",
+        "rules": "4 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "136 Gaviota Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.481926,
+          34.276946
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Gaviota Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "1070 Gaviota Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.481667,
+          34.279164
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Rinaldi Street",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "2393 Rinaldi Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.483887,
+          34.279175
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Rinaldi Street",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "8592 Rinaldi Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.482444,
+          34.278871
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Gaviota Avenue",
+        "rules": "No Parking \u2014 Street Cleaning West side Fri or Mon 8am-10am",
+        "full_address": "846 Gaviota Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.482448,
+          34.278574
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Gaviota Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "723 Gaviota Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.486153,
+          34.278133
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Kalisher Street",
+        "rules": "2 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "4314 Kalisher Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.486102,
+          34.278223
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Kalisher Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6505 Kalisher Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.485337,
+          34.279184
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Rinaldi Street",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 10am-12pm",
+        "full_address": "2595 Rinaldi Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.485416,
+          34.279184
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Rinaldi Street",
+        "rules": "No Parking \u2014 Street Cleaning West side Fri or Mon 10am-12pm",
+        "full_address": "5422 Rinaldi Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487852,
+          34.2792
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Rinaldi Street",
+        "rules": "1 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "8489 Rinaldi Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.485847,
+          34.27944
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Swinton Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "7019 Swinton Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.485829,
+          34.279558
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Swinton Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "1277 Swinton Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.485482,
+          34.279185
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Rinaldi Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "6170 Rinaldi Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.485403,
+          34.279184
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Rinaldi Street",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "4287 Rinaldi Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.483546,
+          34.279174
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Rinaldi Street",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "7764 Rinaldi Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.48466,
+          34.27809
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Woodley Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9549 Woodley Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.484692,
+          34.279674
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Woodley Avenue",
+        "rules": "No Parking \u2014 Street Cleaning South side Wed or Thu 8am-10am",
+        "full_address": "8285 Woodley Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.481223,
+          34.27916
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Rinaldi Street",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "3088 Rinaldi Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.4812,
+          34.27916
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Rinaldi Street",
+        "rules": "2 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "5729 Rinaldi Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.478472,
+          34.279141
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Rinaldi Street",
+        "rules": "4 Parking Tue 8am-10am Except by Permit",
+        "full_address": "8565 Rinaldi Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.478592,
+          34.279141
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Rinaldi Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "4769 Rinaldi Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.4803,
+          34.278681
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Gaynor Avenue",
+        "rules": "1 Parking Thu 7am-9am Except by Permit",
+        "full_address": "6367 Gaynor Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.474991,
+          34.279119
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Rinaldi Street",
+        "rules": "No Parking \u2014 Street Cleaning East side Tue or Wed 8am-10am",
+        "full_address": "8946 Rinaldi Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.477433,
+          34.279134
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Rinaldi Street",
+        "rules": "4 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "5948 Rinaldi Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.475941,
+          34.277912
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Haskell Avenue",
+        "rules": "2 Parking Thu 9am-11am Except by Permit",
+        "full_address": "5321 Haskell Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.474867,
+          34.278152
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Danube Avenue",
+        "rules": "4 Parking Tue 9am-11am Except by Permit",
+        "full_address": "3931 Danube Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.474884,
+          34.278138
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Danube Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "7873 Danube Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.474057,
+          34.278895
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Stranwood Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "1789 Stranwood Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.473254,
+          34.278335
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Stranwood Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "7943 Stranwood Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.473006,
+          34.278168
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Stranwood Avenue",
+        "rules": "4 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "3498 Stranwood Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.474905,
+          34.278012
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Danube Avenue",
+        "rules": "4 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "6671 Danube Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.474873,
+          34.278147
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Danube Avenue",
+        "rules": "4 Parking Tue 8am-10am Except by Permit",
+        "full_address": "7915 Danube Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.48676,
+          34.2798
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Valjean Avenue",
+        "rules": "2 Parking Tue 9am-11am Except by Permit",
+        "full_address": "4523 Valjean Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487029,
+          34.278449
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Valjean Avenue",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "8652 Valjean Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.486415,
+          34.277744
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Swinton Avenue",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 10am-12pm",
+        "full_address": "5810 Swinton Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.468377,
+          34.284978
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "San Diego Freeway",
+        "rules": "1 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "2675 San Diego Freeway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487631,
+          34.280032
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Sophia Avenue",
+        "rules": "2 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "2347 Sophia Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.480484,
+          34.277718
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Gaynor Avenue",
+        "rules": "2 Parking Mon 8am-10am Except by Permit",
+        "full_address": "4566 Gaynor Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.486468,
+          34.28841
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Woodley Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "5051 Woodley Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488003,
+          34.286063
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Midwood Drive",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "701 Midwood Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.485671,
+          34.287553
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Woodley Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "662 Woodley Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.484568,
+          34.282871
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Woodley Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4415 Woodley Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.484267,
+          34.286077
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Woodley Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5542 Woodley Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.484007,
+          34.285174
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Woodley Avenue",
+        "rules": "No Parking \u2014 Street Cleaning West side Thu or Fri 10am-12pm",
+        "full_address": "1872 Woodley Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.485265,
+          34.282958
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Armstead Street",
+        "rules": "4 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "1880 Armstead Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.485557,
+          34.281466
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Swinton Avenue",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 8am-10am",
+        "full_address": "3825 Swinton Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.486503,
+          34.28247
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Armstead Street",
+        "rules": "4 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "1275 Armstead Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.485156,
+          34.282961
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Armstead Street",
+        "rules": "4 Parking Tue 8am-10am Except by Permit",
+        "full_address": "7708 Armstead Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.485055,
+          34.282965
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Armstead Street",
+        "rules": "No Parking \u2014 Street Cleaning East side Fri or Mon 10am-12pm",
+        "full_address": "1777 Armstead Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.478351,
+          34.278221
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Dempsey Avenue",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 10am-12pm",
+        "full_address": "2315 Dempsey Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.478038,
+          34.278219
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Dempsey Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "9075 Dempsey Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.483837,
+          34.280837
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Collett Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1434 Collett Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.484758,
+          34.280883
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Woodley Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "7169 Woodley Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.484642,
+          34.281371
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Woodley Avenue",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 10am-12pm",
+        "full_address": "422 Woodley Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.484516,
+          34.282237
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Woodley Avenue",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 8am-10am",
+        "full_address": "6967 Woodley Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.484523,
+          34.28233
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Woodley Avenue",
+        "rules": "No Parking \u2014 Street Cleaning North side Mon or Tue 10am-12pm",
+        "full_address": "5606 Woodley Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.485863,
+          34.28412
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Keeler Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6743 Keeler Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.48702,
+          34.284584
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Marilyn Drive",
+        "rules": "No Parking \u2014 Street Cleaning West side Fri or Mon 8am-10am",
+        "full_address": "1911 Marilyn Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.485569,
+          34.286242
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Keeler Drive",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "6431 Keeler Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.483365,
+          34.278265
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Collett Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9459 Collett Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.471018,
+          34.294384
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Golden State Freeway",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "1157 Golden State Freeway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.471957,
+          34.295329
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Golden State Freeway",
+        "rules": "4 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "3403 Golden State Freeway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.471408,
+          34.294487
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Silva Centers",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "7124 Silva Centers",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.472272,
+          34.295378
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Silva Centers",
+        "rules": "4 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "4670 Silva Centers",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.486526,
+          34.28138
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Sophia Avenue",
+        "rules": "4 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "2239 Sophia Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.486581,
+          34.281309
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Sophia Avenue",
+        "rules": "4 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "984 Sophia Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488081,
+          34.281091
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Halsey Street",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "4369 Halsey Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488322,
+          34.28134
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Halsey Street",
+        "rules": "No Parking \u2014 Street Cleaning South side Mon or Tue 10am-12pm",
+        "full_address": "1651 Halsey Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.484563,
+          34.282787
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Woodley Avenue",
+        "rules": "2 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "3679 Woodley Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.484343,
+          34.282661
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Armstead Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "871 Armstead Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.484532,
+          34.282423
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Woodley Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "286 Woodley Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.484533,
+          34.282433
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Woodley Avenue",
+        "rules": "4 Parking Mon 7am-9am Except by Permit",
+        "full_address": "4727 Woodley Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.484396,
+          34.282658
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Armstead Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8215 Armstead Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.484382,
+          34.282659
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Armstead Street",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "446 Armstead Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487116,
+          34.278148
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Valjean Avenue",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 8am-10am",
+        "full_address": "9548 Valjean Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487061,
+          34.278337
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Valjean Avenue",
+        "rules": "1 Parking Thu 7am-9am Except by Permit",
+        "full_address": "1709 Valjean Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.474066,
+          34.27911
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Rinaldi Street",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "2858 Rinaldi Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.472199,
+          34.279099
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Rinaldi Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4767 Rinaldi Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.473199,
+          34.28029
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Midwood Drive",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 8am-10am",
+        "full_address": "7457 Midwood Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.468427,
+          34.27698
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Sepulveda Boulevard",
+        "rules": "2 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "1624 Sepulveda Boulevard",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.48588,
+          34.279879
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Halsey Street",
+        "rules": "No Parking \u2014 Street Cleaning South side Fri or Mon 8am-10am",
+        "full_address": "4110 Halsey Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.48596,
+          34.279902
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Halsey Street",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "8923 Halsey Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.485338,
+          34.279826
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Halsey Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8752 Halsey Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.485273,
+          34.279829
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Halsey Street",
+        "rules": "2 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "4873 Halsey Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.48585,
+          34.279415
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Swinton Avenue",
+        "rules": "1 Parking Fri 7am-9am Except by Permit",
+        "full_address": "100 Swinton Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.472929,
+          34.296694
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Dean Canyon",
+        "rules": "4 Parking Mon 9am-11am Except by Permit",
+        "full_address": "6231 Dean Canyon",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.469588,
+          34.286608
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Blucher Avenue",
+        "rules": "2 Parking Tue 8am-10am Except by Permit",
+        "full_address": "7738 Blucher Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.469786,
+          34.280767
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Blucher Avenue",
+        "rules": "No Parking \u2014 Street Cleaning North side Wed or Thu 8am-10am",
+        "full_address": "6381 Blucher Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.469784,
+          34.280777
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Blucher Avenue",
+        "rules": "1 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "9113 Blucher Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.470387,
+          34.283238
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Odyssey Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8125 Odyssey Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.468973,
+          34.280878
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Glenn Crossing",
+        "rules": "4 Parking Mon 8am-10am Except by Permit",
+        "full_address": "3589 Glenn Crossing",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.468861,
+          34.281468
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Glenn Crossing",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "5940 Glenn Crossing",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.468879,
+          34.279528
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Sepulveda Boulevard",
+        "rules": "4 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "8580 Sepulveda Boulevard",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.469505,
+          34.280294
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "San Diego Freeway",
+        "rules": "2 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "1154 San Diego Freeway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.469558,
+          34.280098
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "San Diego Freeway",
+        "rules": "2 Parking Mon 7am-9am Except by Permit",
+        "full_address": "6163 San Diego Freeway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.469367,
+          34.281548
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Natalie Underpass",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5038 Natalie Underpass",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.469499,
+          34.281111
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Natalie Underpass",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "3977 Natalie Underpass",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.467475,
+          34.287997
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "San Diego Freeway",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "3172 San Diego Freeway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.475422,
+          34.298795
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Golden State Freeway",
+        "rules": "2 Parking Mon 8am-10am Except by Permit",
+        "full_address": "1770 Golden State Freeway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.475345,
+          34.298718
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Golden State Freeway",
+        "rules": "4 Parking Wed 7am-9am Except by Permit",
+        "full_address": "157 Golden State Freeway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.46971,
+          34.27798
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Morris Dale",
+        "rules": "1 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "759 Morris Dale",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.469917,
+          34.277605
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Morris Dale",
+        "rules": "1 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "1167 Morris Dale",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.469682,
+          34.278981
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "San Diego Freeway",
+        "rules": "2 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "5525 San Diego Freeway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.469785,
+          34.278656
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "San Diego Freeway",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "6841 San Diego Freeway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.471182,
+          34.283633
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Odyssey Drive",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "1855 Odyssey Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.474063,
+          34.27911
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Rinaldi Street",
+        "rules": "4 Parking Mon 7am-9am Except by Permit",
+        "full_address": "723 Rinaldi Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.474057,
+          34.27911
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Rinaldi Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "463 Rinaldi Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.473943,
+          34.278796
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Stranwood Avenue",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "3567 Stranwood Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.475176,
+          34.279122
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Rinaldi Street",
+        "rules": "1 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "2732 Rinaldi Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.473514,
+          34.280094
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Midwood Drive",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "7945 Midwood Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.472336,
+          34.280507
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Midwood Drive",
+        "rules": "2 Parking Thu 9am-11am Except by Permit",
+        "full_address": "8264 Midwood Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.47238,
+          34.280506
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Midwood Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "6715 Midwood Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.472332,
+          34.28054
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Midwood Drive",
+        "rules": "2 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "7971 Midwood Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    }
+  ]
+}

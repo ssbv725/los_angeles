@@ -1,0 +1,100 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.507114,
+          34.359303
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Sierra Highway",
+        "rules": "4 Parking Wed 9am-11am Except by Permit",
+        "full_address": "6696 Sierra Highway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.507082,
+          34.361472
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Sierra Highway",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 8am-10am",
+        "full_address": "3103 Sierra Highway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.50624,
+          34.355684
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Antelope Valley Freeway",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8131 Antelope Valley Freeway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.504827,
+          34.351792
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Antelope Valley Freeway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "3307 Antelope Valley Freeway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.507136,
+          34.359236
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Sierra Highway",
+        "rules": "2 Parking Mon 7am-9am Except by Permit",
+        "full_address": "4763 Sierra Highway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    }
+  ]
+}

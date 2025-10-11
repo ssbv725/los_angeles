@@ -1,0 +1,4689 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.490678,
+          34.409316
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Via Princessa",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4379 Via Princessa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.491545,
+          34.41485
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Serrano Place",
+        "rules": "4 Parking Thu 9am-11am Except by Permit",
+        "full_address": "7532 Serrano Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.491601,
+          34.414955
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Serrano Place",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "7601 Serrano Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.49248,
+          34.414653
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Colina Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4300 Colina Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.491374,
+          34.415247
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Colina Drive",
+        "rules": "4 Parking Mon 9am-11am Except by Permit",
+        "full_address": "4528 Colina Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.491593,
+          34.414939
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Serrano Place",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9345 Serrano Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.491128,
+          34.409671
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Adriana Place",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 10am-12pm",
+        "full_address": "2575 Adriana Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.49115,
+          34.409659
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Adriana Place",
+        "rules": "4 Parking Thu 9am-11am Except by Permit",
+        "full_address": "3552 Adriana Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.490403,
+          34.409657
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Sheldon Avenue",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "2670 Sheldon Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.490445,
+          34.409717
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Sheldon Avenue",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "8040 Sheldon Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.49074,
+          34.41022
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Sheldon Avenue",
+        "rules": "2 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "292 Sheldon Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.490742,
+          34.410229
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Sheldon Avenue",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7410 Sheldon Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.491079,
+          34.409695
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Adriana Place",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "8755 Adriana Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.491131,
+          34.409669
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Adriana Place",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "3138 Adriana Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.489268,
+          34.41504
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Sack Court",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "8822 Sack Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.489303,
+          34.415055
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Sack Court",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "4889 Sack Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.489728,
+          34.415065
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Gilbert Drive",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "2428 Gilbert Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.489732,
+          34.41506
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Gilbert Drive",
+        "rules": "1 Parking Fri 9am-11am Except by Permit",
+        "full_address": "5589 Gilbert Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.489516,
+          34.415579
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Gilbert Drive",
+        "rules": "4 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "1369 Gilbert Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.489151,
+          34.414992
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Sack Court",
+        "rules": "4 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "8317 Sack Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.490509,
+          34.409806
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Sheldon Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6532 Sheldon Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.490622,
+          34.409359
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Via Princessa",
+        "rules": "4 Parking Wed 9am-11am Except by Permit",
+        "full_address": "1393 Via Princessa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488773,
+          34.410128
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Via Princessa",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5805 Via Princessa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.491209,
+          34.410491
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Candice Court",
+        "rules": "No Parking \u2014 Street Cleaning South side Tue or Wed 10am-12pm",
+        "full_address": "5099 Candice Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.491192,
+          34.410498
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Candice Court",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "310 Candice Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.491418,
+          34.411284
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Sheldon Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "6289 Sheldon Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.490782,
+          34.410412
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Sheldon Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9841 Sheldon Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.490773,
+          34.410368
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Sheldon Avenue",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "3480 Sheldon Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.491425,
+          34.411291
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Sheldon Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "2252 Sheldon Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.491592,
+          34.411493
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Sheldon Avenue",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4650 Sheldon Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.492416,
+          34.415846
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Aurora Place",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 10am-12pm",
+        "full_address": "3768 Aurora Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.491757,
+          34.415739
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Isabella Parkway",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "2818 Isabella Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.491585,
+          34.41565
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Isabella Parkway",
+        "rules": "4 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "8088 Isabella Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.492743,
+          34.417436
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Isabella Parkway",
+        "rules": "2 Parking Wed 8am-10am Except by Permit",
+        "full_address": "4597 Isabella Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493696,
+          34.41905
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Isabella Parkway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "9291 Isabella Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.4909,
+          34.415367
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Isabella Parkway",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "9723 Isabella Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.491043,
+          34.415437
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Isabella Parkway",
+        "rules": "4 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "2307 Isabella Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.491671,
+          34.415692
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Isabella Parkway",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 10am-12pm",
+        "full_address": "5702 Isabella Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.491646,
+          34.41568
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Isabella Parkway",
+        "rules": "No Parking \u2014 Street Cleaning West side Fri or Mon 8am-10am",
+        "full_address": "2687 Isabella Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.491323,
+          34.415322
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Colina Drive",
+        "rules": "4 Parking Mon 8am-10am Except by Permit",
+        "full_address": "3938 Colina Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.491362,
+          34.415265
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Colina Drive",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "6885 Colina Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.491023,
+          34.415427
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Isabella Parkway",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 8am-10am",
+        "full_address": "2527 Isabella Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.490915,
+          34.415375
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Isabella Parkway",
+        "rules": "2 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "8368 Isabella Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.490182,
+          34.414975
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Isabella Parkway",
+        "rules": "4 Parking Fri 7am-9am Except by Permit",
+        "full_address": "3531 Isabella Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.490543,
+          34.415716
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Soladera Way",
+        "rules": "2 Parking Thu 9am-11am Except by Permit",
+        "full_address": "8991 Soladera Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.490595,
+          34.415532
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Soladera Way",
+        "rules": "2 Parking Tue 9am-11am Except by Permit",
+        "full_address": "9094 Soladera Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.489617,
+          34.414619
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Isabella Parkway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "8864 Isabella Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.489834,
+          34.414938
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Gilbert Drive",
+        "rules": "2 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "8258 Gilbert Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.489755,
+          34.415033
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Gilbert Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "4571 Gilbert Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.490385,
+          34.415098
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Isabella Parkway",
+        "rules": "1 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "3358 Isabella Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.48896,
+          34.41419
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Isabella Parkway",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8277 Isabella Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488931,
+          34.414171
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Isabella Parkway",
+        "rules": "1 Parking Thu 8am-10am Except by Permit",
+        "full_address": "1171 Isabella Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.48962,
+          34.414621
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Isabella Parkway",
+        "rules": "No Parking \u2014 Street Cleaning West side Thu or Fri 8am-10am",
+        "full_address": "9697 Isabella Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.489657,
+          34.414645
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Isabella Parkway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "2552 Isabella Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.489375,
+          34.414091
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Gray Lane",
+        "rules": "2 Parking Wed 8am-10am Except by Permit",
+        "full_address": "9323 Gray Lane",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488982,
+          34.414205
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Isabella Parkway",
+        "rules": "4 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "485 Isabella Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488901,
+          34.414152
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Isabella Parkway",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "4365 Isabella Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488039,
+          34.412928
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Isabella Parkway",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "7176 Isabella Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488163,
+          34.413455
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Isabella Parkway",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "1070 Isabella Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488386,
+          34.414448
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Grateland Drive",
+        "rules": "2 Parking Mon 8am-10am Except by Permit",
+        "full_address": "1749 Grateland Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488074,
+          34.411166
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Isabella Parkway",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8249 Isabella Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488793,
+          34.41162
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Jennifer Court",
+        "rules": "2 Parking Mon 8am-10am Except by Permit",
+        "full_address": "998 Jennifer Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488044,
+          34.412475
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Isabella Parkway",
+        "rules": "4 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "6852 Isabella Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488114,
+          34.413348
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Isabella Parkway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "6256 Isabella Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487999,
+          34.410463
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Isabella Parkway",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9598 Isabella Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488076,
+          34.41106
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Isabella Parkway",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "3908 Isabella Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488475,
+          34.41072
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Stevie Court",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "1765 Stevie Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488647,
+          34.410701
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Stevie Court",
+        "rules": "2 Parking Fri 9am-11am Except by Permit",
+        "full_address": "4734 Stevie Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488006,
+          34.410485
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Isabella Parkway",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 8am-10am",
+        "full_address": "4849 Isabella Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488044,
+          34.410624
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Isabella Parkway",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "1342 Isabella Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.489036,
+          34.410063
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Via Princessa",
+        "rules": "4 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "4615 Via Princessa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.48707,
+          34.410455
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Via Princessa",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "4558 Via Princessa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493612,
+          34.418894
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Isabella Parkway",
+        "rules": "4 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "323 Isabella Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493086,
+          34.418232
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Isabella Parkway",
+        "rules": "4 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "3873 Isabella Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.499555,
+          34.418047
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Ruether Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9532 Ruether Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.499581,
+          34.415618
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Ruether Avenue",
+        "rules": "4 Parking Wed 8am-10am Except by Permit",
+        "full_address": "1646 Ruether Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493063,
+          34.415657
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Terra Vista Court",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "8682 Terra Vista Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.492613,
+          34.415723
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Aurora Place",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 10am-12pm",
+        "full_address": "9857 Aurora Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493084,
+          34.414702
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Aurora Place",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 10am-12pm",
+        "full_address": "9903 Aurora Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493,
+          34.415595
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Terra Vista Court",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "8867 Terra Vista Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493043,
+          34.415637
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Terra Vista Court",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "8393 Terra Vista Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.491335,
+          34.41044
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Candice Court",
+        "rules": "4 Parking Wed 7am-9am Except by Permit",
+        "full_address": "6605 Candice Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488036,
+          34.416701
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Gilbert Drive",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "6498 Gilbert Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.48953,
+          34.415482
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Gilbert Drive",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 8am-10am",
+        "full_address": "7770 Gilbert Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.489525,
+          34.415514
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Gilbert Drive",
+        "rules": "4 Parking Thu 8am-10am Except by Permit",
+        "full_address": "7747 Gilbert Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487747,
+          34.416701
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Gilbert Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7840 Gilbert Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488388,
+          34.415671
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Grommon Way",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "7399 Grommon Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488122,
+          34.414909
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Grateland Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "3226 Grateland Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487932,
+          34.414487
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Schrey Place",
+        "rules": "2 Parking Tue 9am-11am Except by Permit",
+        "full_address": "3231 Schrey Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487681,
+          34.4143
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Schrey Place",
+        "rules": "2 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "6421 Schrey Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488462,
+          34.414345
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Grateland Drive",
+        "rules": "4 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "1670 Grateland Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488398,
+          34.41443
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Grateland Drive",
+        "rules": "4 Parking Fri 8am-10am Except by Permit",
+        "full_address": "4460 Grateland Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487634,
+          34.414251
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Schrey Place",
+        "rules": "1 Parking Fri 8am-10am Except by Permit",
+        "full_address": "4956 Schrey Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.48773,
+          34.414352
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Schrey Place",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "1005 Schrey Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.489401,
+          34.414064
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Gray Lane",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "338 Gray Lane",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488996,
+          34.413479
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Neff Court",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "2790 Neff Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.490019,
+          34.414117
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Neff Court",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4415 Neff Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.489975,
+          34.414092
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Neff Court",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "3422 Neff Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.491582,
+          34.417643
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Claudette Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "2349 Claudette Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488621,
+          34.410704
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Stevie Court",
+        "rules": "2 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "4444 Stevie Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493163,
+          34.415071
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Aurora Place",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "8531 Aurora Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493119,
+          34.413852
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Colina Drive",
+        "rules": "2 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "6334 Colina Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493126,
+          34.413824
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Colina Drive",
+        "rules": "4 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "5173 Colina Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.492259,
+          34.414815
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Colina Drive",
+        "rules": "2 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "4179 Colina Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488719,
+          34.411621
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Jennifer Court",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7430 Jennifer Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.489257,
+          34.413649
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Neff Court",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 10am-12pm",
+        "full_address": "6712 Neff Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.489007,
+          34.413486
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Neff Court",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "3130 Neff Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.490415,
+          34.414306
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Neff Court",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "654 Neff Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.490193,
+          34.414219
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Neff Court",
+        "rules": "4 Parking Wed 9am-11am Except by Permit",
+        "full_address": "1240 Neff Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.504507,
+          34.414204
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Carl Boyer Drive",
+        "rules": "No Parking \u2014 Street Cleaning North side Mon or Tue 10am-12pm",
+        "full_address": "1781 Carl Boyer Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.502693,
+          34.412694
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Centre Pointe Parkway",
+        "rules": "1 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "1043 Centre Pointe Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.5062,
+          34.411208
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Centre Pointe Parkway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4709 Centre Pointe Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.505647,
+          34.411484
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Centre Pointe Parkway",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "6188 Centre Pointe Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488166,
+          34.414817
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Grateland Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6463 Grateland Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487568,
+          34.415106
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Aja Court",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "1682 Aja Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487703,
+          34.415139
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Aja Court",
+        "rules": "No Parking \u2014 Street Cleaning South side Fri or Mon 10am-12pm",
+        "full_address": "8365 Aja Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488906,
+          34.415724
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Grommon Way",
+        "rules": "1 Parking Mon 9am-11am Except by Permit",
+        "full_address": "2314 Grommon Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488901,
+          34.415723
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Grommon Way",
+        "rules": "2 Parking Mon 8am-10am Except by Permit",
+        "full_address": "707 Grommon Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.492986,
+          34.414158
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Colina Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "6915 Colina Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.486826,
+          34.410489
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Via Princessa",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "800 Via Princessa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.490543,
+          34.41575
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Soladera Way",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "5613 Soladera Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.490551,
+          34.415636
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Soladera Way",
+        "rules": "No Parking \u2014 Street Cleaning East side Fri or Mon 10am-12pm",
+        "full_address": "4465 Soladera Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487764,
+          34.415154
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Aja Court",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "9884 Aja Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487994,
+          34.403096
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Avenue of the Oaks",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "6685 Avenue of the Oaks",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487842,
+          34.403207
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Avenue of the Oaks",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "8028 Avenue of the Oaks",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.503185,
+          34.402998
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Golden Valley Road",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6398 Golden Valley Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.502334,
+          34.415327
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Golden Valley Road",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "517 Golden Valley Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.501662,
+          34.4127
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Centre Pointe Parkway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4379 Centre Pointe Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.50267,
+          34.412696
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Centre Pointe Parkway",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "6169 Centre Pointe Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.502756,
+          34.412688
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Centre Pointe Parkway",
+        "rules": "No Parking \u2014 Street Cleaning South side Mon or Tue 10am-12pm",
+        "full_address": "8497 Centre Pointe Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.498172,
+          34.413969
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Centre Pointe Parkway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5052 Centre Pointe Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.498083,
+          34.414014
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Centre Pointe Parkway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "9699 Centre Pointe Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.499608,
+          34.41735
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Ruether Avenue",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4368 Ruether Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.4996,
+          34.416502
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Ruether Avenue",
+        "rules": "4 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "4500 Ruether Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.498262,
+          34.412923
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Ruether Avenue",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "6050 Ruether Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.498388,
+          34.413859
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Centre Pointe Parkway",
+        "rules": "No Parking \u2014 Street Cleaning East side Mon or Tue 8am-10am",
+        "full_address": "5703 Centre Pointe Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.498407,
+          34.413849
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Centre Pointe Parkway",
+        "rules": "No Parking \u2014 Street Cleaning East side Fri or Mon 8am-10am",
+        "full_address": "6586 Centre Pointe Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.49958,
+          34.413269
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Centre Pointe Parkway",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "1492 Centre Pointe Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.498247,
+          34.412905
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Ruether Avenue",
+        "rules": "4 Parking Mon 9am-11am Except by Permit",
+        "full_address": "4164 Ruether Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.498385,
+          34.413066
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Ruether Avenue",
+        "rules": "4 Parking Mon 8am-10am Except by Permit",
+        "full_address": "6900 Ruether Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.506298,
+          34.417688
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Carl Boyer Drive",
+        "rules": "2 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "296 Carl Boyer Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.507378,
+          34.415426
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "McKeon Way",
+        "rules": "4 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "5156 McKeon Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.507225,
+          34.41549
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "McKeon Way",
+        "rules": "4 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "2660 McKeon Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.507516,
+          34.415365
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "McKeon Way",
+        "rules": "No Parking \u2014 Street Cleaning East side Fri or Mon 8am-10am",
+        "full_address": "3274 McKeon Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.50501,
+          34.414906
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Carl Boyer Drive",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "5756 Carl Boyer Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.504317,
+          34.416673
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "McKeon Way",
+        "rules": "2 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "8093 McKeon Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.506178,
+          34.417485
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Carl Boyer Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1941 Carl Boyer Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.506058,
+          34.411274
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Centre Pointe Parkway",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "875 Centre Pointe Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.500594,
+          34.411152
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Aquatic Center",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "8668 Aquatic Center",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.498903,
+          34.409783
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Hope Canyon Road",
+        "rules": "No Parking \u2014 Street Cleaning North side Thu or Fri 8am-10am",
+        "full_address": "2471 Hope Canyon Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.498817,
+          34.409678
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Hope Canyon Road",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "9076 Hope Canyon Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.50061,
+          34.411334
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Aquatic Center",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "1488 Aquatic Center",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.500379,
+          34.41004
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Aquatic Center",
+        "rules": "2 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "377 Aquatic Center",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.501291,
+          34.412715
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Centre Pointe Parkway",
+        "rules": "4 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "5587 Centre Pointe Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.501522,
+          34.4127
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Centre Pointe Parkway",
+        "rules": "2 Parking Mon 8am-10am Except by Permit",
+        "full_address": "7887 Centre Pointe Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.499877,
+          34.413154
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Centre Pointe Parkway",
+        "rules": "2 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "7291 Centre Pointe Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.503014,
+          34.420423
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Golden Valley Road",
+        "rules": "4 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "4374 Golden Valley Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.503056,
+          34.4206
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Golden Valley Road",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 10am-12pm",
+        "full_address": "2124 Golden Valley Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.502311,
+          34.415083
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Golden Valley Road",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "664 Golden Valley Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.504313,
+          34.416675
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "McKeon Way",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "1503 McKeon Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.503509,
+          34.4168
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "McKeon Way",
+        "rules": "4 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "5818 McKeon Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.500317,
+          34.399563
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Golden Valley Road",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "4002 Golden Valley Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493335,
+          34.398105
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Redhawk Place",
+        "rules": "4 Parking Thu 7am-9am Except by Permit",
+        "full_address": "9647 Redhawk Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.49374,
+          34.39811
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Medici Court",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "586 Medici Court",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.49374,
+          34.398115
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Medici Court",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1574 Medici Court",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.491803,
+          34.398314
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Cayman Place",
+        "rules": "4 Parking Wed 7am-9am Except by Permit",
+        "full_address": "8325 Cayman Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.491815,
+          34.398433
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Cayman Place",
+        "rules": "4 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "2614 Cayman Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.492282,
+          34.398232
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Marquis Court",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "2486 Marquis Court",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.491447,
+          34.39919
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Robert C. Lee Parkway",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "8809 Robert C. Lee Parkway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.49426,
+          34.398232
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Ceylon Place",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6629 Ceylon Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.494244,
+          34.398217
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Ceylon Place",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "4785 Ceylon Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.494021,
+          34.398202
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Windfall Place",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "2312 Windfall Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493945,
+          34.398216
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Windfall Place",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1303 Windfall Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.492674,
+          34.39824
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Stag Hollow Court",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "122 Stag Hollow Court",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.492991,
+          34.398205
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Windfall Place",
+        "rules": "4 Parking Tue 9am-11am Except by Permit",
+        "full_address": "6021 Windfall Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493014,
+          34.398208
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Windfall Place",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "3364 Windfall Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493063,
+          34.398344
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Duchess Place",
+        "rules": "4 Parking Tue 9am-11am Except by Permit",
+        "full_address": "1162 Duchess Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493223,
+          34.39823
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Windfall Place",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "7615 Windfall Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493209,
+          34.398228
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Windfall Place",
+        "rules": "4 Parking Wed 8am-10am Except by Permit",
+        "full_address": "9724 Windfall Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.492973,
+          34.398203
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Windfall Place",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1343 Windfall Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.492959,
+          34.398202
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Windfall Place",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "2282 Windfall Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493849,
+          34.398381
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Medici Court",
+        "rules": "No Parking \u2014 Street Cleaning East side Fri or Mon 8am-10am",
+        "full_address": "1548 Medici Court",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.49385,
+          34.398332
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Medici Court",
+        "rules": "4 Parking Thu 8am-10am Except by Permit",
+        "full_address": "3261 Medici Court",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493786,
+          34.398239
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Windfall Place",
+        "rules": "4 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "6358 Windfall Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.494059,
+          34.398195
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Windfall Place",
+        "rules": "4 Parking Wed 7am-9am Except by Permit",
+        "full_address": "5454 Windfall Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493973,
+          34.398211
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Windfall Place",
+        "rules": "2 Parking Mon 7am-9am Except by Permit",
+        "full_address": "4894 Windfall Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493342,
+          34.398063
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Redhawk Place",
+        "rules": "No Parking \u2014 Street Cleaning South side Tue or Wed 8am-10am",
+        "full_address": "6330 Redhawk Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493349,
+          34.398027
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Redhawk Place",
+        "rules": "1 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "2695 Redhawk Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.49323,
+          34.39823
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Windfall Place",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 8am-10am",
+        "full_address": "7948 Windfall Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493387,
+          34.398244
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Windfall Place",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "2332 Windfall Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493423,
+          34.398245
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Windfall Place",
+        "rules": "4 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "8800 Windfall Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493734,
+          34.398161
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Medici Court",
+        "rules": "2 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "3115 Medici Court",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493743,
+          34.398087
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Medici Court",
+        "rules": "2 Parking Mon 8am-10am Except by Permit",
+        "full_address": "613 Medici Court",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493767,
+          34.39824
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Windfall Place",
+        "rules": "2 Parking Mon 7am-9am Except by Permit",
+        "full_address": "3640 Windfall Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493768,
+          34.39824
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Windfall Place",
+        "rules": "2 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "7254 Windfall Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493596,
+          34.398249
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Windfall Place",
+        "rules": "No Parking \u2014 Street Cleaning West side Wed or Thu 8am-10am",
+        "full_address": "582 Windfall Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493629,
+          34.398249
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Windfall Place",
+        "rules": "2 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "3248 Windfall Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.49347,
+          34.398344
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Redhawk Place",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "8526 Redhawk Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.49365,
+          34.398249
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Windfall Place",
+        "rules": "2 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "3715 Windfall Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493584,
+          34.398249
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Windfall Place",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "9761 Windfall Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.49341,
+          34.398245
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Windfall Place",
+        "rules": "4 Parking Wed 9am-11am Except by Permit",
+        "full_address": "3395 Windfall Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.492286,
+          34.39821
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Marquis Court",
+        "rules": "No Parking \u2014 Street Cleaning West side Wed or Thu 10am-12pm",
+        "full_address": "9966 Marquis Court",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.492279,
+          34.398249
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Marquis Court",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "2095 Marquis Court",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.492669,
+          34.398276
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Stag Hollow Court",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "2931 Stag Hollow Court",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.492671,
+          34.39826
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Stag Hollow Court",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6549 Stag Hollow Court",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.494258,
+          34.398226
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Ceylon Place",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "3191 Ceylon Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493068,
+          34.398318
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Duchess Place",
+        "rules": "No Parking \u2014 Street Cleaning West side Fri or Mon 8am-10am",
+        "full_address": "658 Duchess Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493066,
+          34.39833
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Duchess Place",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "248 Duchess Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.49385,
+          34.398358
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Medici Court",
+        "rules": "1 Parking Fri 7am-9am Except by Permit",
+        "full_address": "8938 Medici Court",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.493466,
+          34.398376
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Redhawk Place",
+        "rules": "2 Parking Fri 9am-11am Except by Permit",
+        "full_address": "7885 Redhawk Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.491845,
+          34.398491
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Cayman Place",
+        "rules": "2 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "7116 Cayman Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.491387,
+          34.400469
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Robert C. Lee Parkway",
+        "rules": "4 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "8489 Robert C. Lee Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.491593,
+          34.417919
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Claudette Street",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "8737 Claudette Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.491581,
+          34.417632
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Claudette Street",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7923 Claudette Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.503128,
+          34.420274
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Golden Valley Road",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4659 Golden Valley Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487534,
+          34.403586
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Gordon Flat",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4450 Gordon Flat",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.488019,
+          34.403078
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Avenue of the Oaks",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "1780 Avenue of the Oaks",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487625,
+          34.403662
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Burns Estates",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "591 Burns Estates",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487586,
+          34.404641
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Clark Brook",
+        "rules": "1 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "8278 Clark Brook",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.487755,
+          34.404596
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Clark Brook",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "2141 Clark Brook",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.499062,
+          34.409988
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Hope Canyon Road",
+        "rules": "4 Parking Mon 9am-11am Except by Permit",
+        "full_address": "7251 Hope Canyon Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.499063,
+          34.409988
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Hope Canyon Road",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "2404 Hope Canyon Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.499042,
+          34.409876
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Hope Canyon Road",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "2426 Hope Canyon Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.499034,
+          34.40988
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Hope Canyon Road",
+        "rules": "4 Parking Fri 9am-11am Except by Permit",
+        "full_address": "6969 Hope Canyon Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.499143,
+          34.409964
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Hope Canyon Road",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "2043 Hope Canyon Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.499154,
+          34.40995
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Hope Canyon Road",
+        "rules": "2 Parking Mon 8am-10am Except by Permit",
+        "full_address": "6392 Hope Canyon Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.498947,
+          34.409697
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Hope Canyon Road",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "650 Hope Canyon Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.498995,
+          34.409752
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Hope Canyon Road",
+        "rules": "1 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "2704 Hope Canyon Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    }
+  ]
+}
