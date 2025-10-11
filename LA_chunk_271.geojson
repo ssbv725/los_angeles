@@ -1,0 +1,2579 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.347966,
+          33.988594
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Alsace Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "6687 Alsace Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.347862,
+          33.988416
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Alsace Avenue",
+        "rules": "2 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "6187 Alsace Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.348772,
+          33.988909
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "West Slauson Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "831 West Slauson Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.347,
+          33.988916
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Slauson Avenue",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "7913 West Slauson Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.348712,
+          33.987993
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "West 58th Place",
+        "rules": "1 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "621 West 58th Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.347921,
+          33.988518
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Alsace Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5995 Alsace Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.348656,
+          33.987094
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West 59th Street",
+        "rules": "4 Parking Thu 9am-11am Except by Permit",
+        "full_address": "3965 West 59th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.352332,
+          33.982605
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 63rd Street",
+        "rules": "2 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "3133 West 63rd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351696,
+          33.982606
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West 63rd Street",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 10am-12pm",
+        "full_address": "795 West 63rd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.354113,
+          33.9826
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "West 63rd Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "1638 West 63rd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.348481,
+          33.986192
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 59th Place",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "452 West 59th Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.350058,
+          33.985731
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Edgemar Avenue",
+        "rules": "4 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "1050 Edgemar Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.350058,
+          33.985759
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Edgemar Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "3996 Edgemar Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.350066,
+          33.986741
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Edgemar Avenue",
+        "rules": "2 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "9568 Edgemar Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351259,
+          33.986171
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 59th Place",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "9727 West 59th Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.34824,
+          33.986192
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 59th Place",
+        "rules": "2 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "8576 West 59th Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351808,
+          33.985569
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Buckler Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "1481 Buckler Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351809,
+          33.985852
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Buckler Avenue",
+        "rules": "4 Parking Wed 7am-9am Except by Permit",
+        "full_address": "5840 Buckler Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351813,
+          33.986494
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Buckler Avenue",
+        "rules": "4 Parking Wed 7am-9am Except by Permit",
+        "full_address": "5638 Buckler Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351814,
+          33.986633
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Buckler Avenue",
+        "rules": "4 Parking Mon 7am-9am Except by Permit",
+        "full_address": "2805 Buckler Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351071,
+          33.986174
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 59th Place",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "5217 West 59th Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.350928,
+          33.986175
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West 59th Place",
+        "rules": "No Parking \u2014 Street Cleaning West side Thu or Fri 8am-10am",
+        "full_address": "101 West 59th Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.347039,
+          33.983518
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 62nd Street",
+        "rules": "2 Parking Tue 9am-11am Except by Permit",
+        "full_address": "4521 West 62nd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.349877,
+          33.983506
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 62nd Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "9548 West 62nd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.34792,
+          33.983018
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Mecham Way",
+        "rules": "1 Parking Wed 9am-11am Except by Permit",
+        "full_address": "7116 Mecham Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.347924,
+          33.983027
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Mecham Way",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "4733 Mecham Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.347386,
+          33.983516
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 62nd Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "7902 West 62nd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.348341,
+          33.983935
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Mecham Way",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "1731 Mecham Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.350022,
+          33.983505
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 62nd Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "1387 West 62nd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.349116,
+          33.983508
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West 62nd Street",
+        "rules": "4 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "5576 West 62nd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351101,
+          33.982987
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Buckler Avenue",
+        "rules": "4 Parking Thu 9am-11am Except by Permit",
+        "full_address": "9934 Buckler Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351104,
+          33.982998
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Buckler Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8247 Buckler Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351166,
+          33.983886
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Buckler Avenue",
+        "rules": "1 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "3032 Buckler Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351241,
+          33.98401
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Buckler Avenue",
+        "rules": "4 Parking Tue 7am-9am Except by Permit",
+        "full_address": "2402 Buckler Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.34697,
+          33.988916
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "West Slauson Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "600 West Slauson Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.346935,
+          33.988916
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Slauson Avenue",
+        "rules": "2 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "732 West Slauson Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.347395,
+          33.985308
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "West 60th Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "1671 West 60th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.34721,
+          33.984406
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West 61st Street",
+        "rules": "No Parking \u2014 Street Cleaning North side Wed or Thu 10am-12pm",
+        "full_address": "5354 West 61st Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.347046,
+          33.984407
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 61st Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "2554 West 61st Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.346875,
+          33.982617
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 63rd Street",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "8510 West 63rd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.349831,
+          33.984399
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 61st Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "3411 West 61st Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.350478,
+          33.984397
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "West 61st Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "3594 West 61st Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.347528,
+          33.984405
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 61st Street",
+        "rules": "2 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "275 West 61st Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.347658,
+          33.984405
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West 61st Street",
+        "rules": "No Parking \u2014 Street Cleaning West side Thu or Fri 8am-10am",
+        "full_address": "1877 West 61st Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.348293,
+          33.983831
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Mecham Way",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 8am-10am",
+        "full_address": "2758 Mecham Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.348719,
+          33.984776
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Mecham Way",
+        "rules": "No Parking \u2014 Street Cleaning North side Mon or Tue 8am-10am",
+        "full_address": "7530 Mecham Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.349994,
+          33.984398
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West 61st Street",
+        "rules": "No Parking \u2014 Street Cleaning West side Wed or Thu 10am-12pm",
+        "full_address": "817 West 61st Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351147,
+          33.983836
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Buckler Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5840 Buckler Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351144,
+          33.98383
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Buckler Avenue",
+        "rules": "4 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "3507 Buckler Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351758,
+          33.984847
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Buckler Avenue",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "3712 Buckler Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351823,
+          33.988479
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Buckler Avenue",
+        "rules": "1 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "4964 Buckler Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351825,
+          33.988264
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Buckler Avenue",
+        "rules": "1 Parking Wed 7am-9am Except by Permit",
+        "full_address": "3887 Buckler Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.352357,
+          33.988893
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West Slauson Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "556 West Slauson Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.350685,
+          33.988901
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West Slauson Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "747 West Slauson Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.350962,
+          33.9889
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "West Slauson Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "299 West Slauson Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.349656,
+          33.985298
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 60th Street",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "9527 West 60th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.349405,
+          33.985301
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 60th Street",
+        "rules": "2 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "1377 West 60th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.34878,
+          33.984916
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Mecham Way",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6185 Mecham Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.347987,
+          33.985307
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West 60th Street",
+        "rules": "No Parking \u2014 Street Cleaning North side Mon or Tue 8am-10am",
+        "full_address": "3137 West 60th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.348159,
+          33.985307
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 60th Street",
+        "rules": "2 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "8727 West 60th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.349698,
+          33.985298
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 60th Street",
+        "rules": "2 Parking Mon 9am-11am Except by Permit",
+        "full_address": "7467 West 60th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.349665,
+          33.985298
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "West 60th Street",
+        "rules": "1 Parking Fri 7am-9am Except by Permit",
+        "full_address": "6828 West 60th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.350057,
+          33.985798
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Edgemar Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9015 Edgemar Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.350764,
+          33.985286
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West 60th Street",
+        "rules": "4 Parking Mon 7am-9am Except by Permit",
+        "full_address": "7298 West 60th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351098,
+          33.985282
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "West 60th Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5494 West 60th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351734,
+          33.984768
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Buckler Avenue",
+        "rules": "4 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "6877 Buckler Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351809,
+          33.985849
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Buckler Avenue",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "9015 Buckler Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351809,
+          33.985755
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Buckler Avenue",
+        "rules": "4 Parking Tue 9am-11am Except by Permit",
+        "full_address": "3185 Buckler Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.350891,
+          33.985284
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 60th Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "3021 West 60th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.350708,
+          33.985286
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West 60th Street",
+        "rules": "4 Parking Mon 8am-10am Except by Permit",
+        "full_address": "2686 West 60th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.357983,
+          33.982827
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West 62nd Place",
+        "rules": "4 Parking Mon 7am-9am Except by Permit",
+        "full_address": "8841 West 62nd Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.358597,
+          33.982629
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "South La Brea Avenue",
+        "rules": "2 Parking Fri 9am-11am Except by Permit",
+        "full_address": "1741 South La Brea Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.358618,
+          33.982468
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "South La Brea Avenue",
+        "rules": "4 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "9829 South La Brea Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.357917,
+          33.982017
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 63rd Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "3787 West 63rd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.358626,
+          33.9823
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "South La Brea Avenue",
+        "rules": "4 Parking Mon 9am-11am Except by Permit",
+        "full_address": "7903 South La Brea Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.358626,
+          33.982319
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "South La Brea Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5938 South La Brea Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.357641,
+          33.982747
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West 62nd Place",
+        "rules": "4 Parking Thu 8am-10am Except by Permit",
+        "full_address": "1117 West 62nd Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.357777,
+          33.982039
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "West 63rd Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "8834 West 63rd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.356031,
+          33.982542
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 63rd Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "9344 West 63rd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.350057,
+          33.988303
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Edgemar Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "7563 Edgemar Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351259,
+          33.9889
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "West Slauson Avenue",
+        "rules": "1 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "8331 West Slauson Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351025,
+          33.9889
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West Slauson Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "6593 West Slauson Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.348917,
+          33.988908
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West Slauson Avenue",
+        "rules": "No Parking \u2014 Street Cleaning East side Mon or Tue 10am-12pm",
+        "full_address": "8824 West Slauson Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.349371,
+          33.988906
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Slauson Avenue",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "3814 West Slauson Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.355362,
+          33.982846
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Overhill Drive",
+        "rules": "4 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "3186 Overhill Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.355369,
+          33.982763
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Overhill Drive",
+        "rules": "4 Parking Fri 7am-9am Except by Permit",
+        "full_address": "2307 Overhill Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.356268,
+          33.98254
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 63rd Street",
+        "rules": "2 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "3813 West 63rd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.353758,
+          33.982601
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 63rd Street",
+        "rules": "2 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "1880 West 63rd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.353908,
+          33.982601
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 63rd Street",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "9979 West 63rd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.355364,
+          33.982822
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Overhill Drive",
+        "rules": "No Parking \u2014 Street Cleaning East side Fri or Mon 8am-10am",
+        "full_address": "6066 Overhill Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351821,
+          33.987468
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Buckler Avenue",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "1267 Buckler Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351822,
+          33.987585
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Buckler Avenue",
+        "rules": "1 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "8869 Buckler Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.350806,
+          33.987979
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 58th Place",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "4386 West 58th Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351822,
+          33.988579
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Buckler Avenue",
+        "rules": "4 Parking Fri 9am-11am Except by Permit",
+        "full_address": "2310 Buckler Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351822,
+          33.988579
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Buckler Avenue",
+        "rules": "4 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "4918 Buckler Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351819,
+          33.987343
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Buckler Avenue",
+        "rules": "2 Parking Mon 7am-9am Except by Permit",
+        "full_address": "5223 Buckler Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351813,
+          33.986448
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Buckler Avenue",
+        "rules": "No Parking \u2014 Street Cleaning South side Tue or Wed 8am-10am",
+        "full_address": "6999 Buckler Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351054,
+          33.987077
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West 59th Street",
+        "rules": "4 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "3897 West 59th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.350966,
+          33.987078
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "West 59th Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "7112 West 59th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.352147,
+          33.982605
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West 63rd Street",
+        "rules": "4 Parking Mon 7am-9am Except by Permit",
+        "full_address": "3159 West 63rd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.348933,
+          33.982608
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West 63rd Street",
+        "rules": "4 Parking Mon 7am-9am Except by Permit",
+        "full_address": "5500 West 63rd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.349578,
+          33.982608
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 63rd Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "139 West 63rd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351097,
+          33.98297
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Buckler Avenue",
+        "rules": "4 Parking Mon 7am-9am Except by Permit",
+        "full_address": "4173 Buckler Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351102,
+          33.982988
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Buckler Avenue",
+        "rules": "No Parking \u2014 Street Cleaning South side Fri or Mon 10am-12pm",
+        "full_address": "6927 Buckler Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.350058,
+          33.9886
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Edgemar Avenue",
+        "rules": "4 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "9454 Edgemar Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.350057,
+          33.988299
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Edgemar Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "2812 Edgemar Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.350872,
+          33.987979
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West 58th Place",
+        "rules": "4 Parking Thu 9am-11am Except by Permit",
+        "full_address": "7604 West 58th Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351202,
+          33.987976
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "West 58th Place",
+        "rules": "1 Parking Mon 7am-9am Except by Permit",
+        "full_address": "4718 West 58th Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.349313,
+          33.987989
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "West 58th Place",
+        "rules": "1 Parking Wed 8am-10am Except by Permit",
+        "full_address": "7872 West 58th Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.348391,
+          33.987995
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 58th Place",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "4999 West 58th Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.350067,
+          33.98746
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Edgemar Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "313 Edgemar Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.350064,
+          33.986674
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Edgemar Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "8845 Edgemar Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.350065,
+          33.987526
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Edgemar Avenue",
+        "rules": "4 Parking Mon 9am-11am Except by Permit",
+        "full_address": "9980 Edgemar Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.350066,
+          33.987494
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Edgemar Avenue",
+        "rules": "4 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "4624 Edgemar Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.35121,
+          33.987076
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 59th Street",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "2310 West 59th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.351045,
+          33.987077
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West 59th Street",
+        "rules": "No Parking \u2014 Street Cleaning East side Mon or Tue 10am-12pm",
+        "full_address": "8239 West 59th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.348914,
+          33.987092
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 59th Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "5062 West 59th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.34802,
+          33.983236
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Mecham Way",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8578 Mecham Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.348728,
+          33.982608
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West 63rd Street",
+        "rules": "No Parking \u2014 Street Cleaning West side Thu or Fri 10am-12pm",
+        "full_address": "5978 West 63rd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.346493,
+          33.982621
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 63rd Street",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "6561 West 63rd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.352153,
+          33.988894
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "West Slauson Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "3248 West Slauson Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.358253,
+          33.998693
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "South La Brea Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "8405 South La Brea Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    }
+  ]
+}

@@ -1,0 +1,4598 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.382373,
+          34.283069
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Garrick Avenue",
+        "rules": "2 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "389 Garrick Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.382109,
+          34.283087
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Garber Street",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "2749 Garber Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.382517,
+          34.282795
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Garber Street",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "8766 Garber Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.382671,
+          34.282684
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Garber Street",
+        "rules": "No Parking \u2014 Street Cleaning North side Thu or Fri 10am-12pm",
+        "full_address": "7264 Garber Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.382363,
+          34.28306
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Garrick Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "8043 Garrick Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.380569,
+          34.281968
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Garrick Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1896 Garrick Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.380573,
+          34.282368
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Goleta Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "3518 Goleta Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.380498,
+          34.282424
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Goleta Street",
+        "rules": "4 Parking Wed 8am-10am Except by Permit",
+        "full_address": "2421 Goleta Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.381588,
+          34.281612
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Goleta Street",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 10am-12pm",
+        "full_address": "9233 Goleta Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.381782,
+          34.281544
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Goleta Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6170 Goleta Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.379981,
+          34.281402
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Garrick Avenue",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 10am-12pm",
+        "full_address": "1964 Garrick Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.380054,
+          34.281473
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Garrick Avenue",
+        "rules": "2 Parking Tue 8am-10am Except by Permit",
+        "full_address": "8981 Garrick Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.380579,
+          34.281978
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Garrick Avenue",
+        "rules": "4 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "6168 Garrick Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.380572,
+          34.281971
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Garrick Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "7688 Garrick Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.380235,
+          34.28179
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Goren Place",
+        "rules": "4 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "5385 Goren Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.380182,
+          34.281821
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Goren Place",
+        "rules": "4 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "7504 Goren Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.378969,
+          34.280438
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Garrick Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "1391 Garrick Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.380022,
+          34.281442
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Garrick Avenue",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "9543 Garrick Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.380141,
+          34.281556
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Garrick Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "715 Garrick Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.379311,
+          34.281502
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Kagel Canyon Street",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "3749 Kagel Canyon Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.379478,
+          34.28138
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Kagel Canyon Street",
+        "rules": "2 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "8565 Kagel Canyon Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.380445,
+          34.280646
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Kagel Canyon Street",
+        "rules": "4 Parking Thu 7am-9am Except by Permit",
+        "full_address": "5484 Kagel Canyon Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.377728,
+          34.27922
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Garrick Avenue",
+        "rules": "4 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "9458 Garrick Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.377608,
+          34.279095
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Garrick Avenue",
+        "rules": "No Parking \u2014 Street Cleaning West side Thu or Fri 10am-12pm",
+        "full_address": "3296 Garrick Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.378755,
+          34.280235
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Garrick Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "120 Garrick Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.379091,
+          34.280554
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Garrick Avenue",
+        "rules": "2 Parking Mon 7am-9am Except by Permit",
+        "full_address": "2956 Garrick Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.378606,
+          34.279332
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Kamloops Street",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "5610 Kamloops Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.378867,
+          34.279149
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Kamloops Street",
+        "rules": "4 Parking Tue 9am-11am Except by Permit",
+        "full_address": "7405 Kamloops Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.377741,
+          34.279955
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Kamloops Street",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "4571 Kamloops Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.377727,
+          34.279965
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Kamloops Street",
+        "rules": "2 Parking Mon 7am-9am Except by Permit",
+        "full_address": "8837 Kamloops Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.37779,
+          34.279284
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Garrick Avenue",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "1517 Garrick Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.377617,
+          34.279104
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Garrick Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "5126 Garrick Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.377828,
+          34.278477
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Sunburst Street",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "4747 Sunburst Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.377651,
+          34.278608
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Sunburst Street",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "2801 Sunburst Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.376941,
+          34.278457
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Garrick Avenue",
+        "rules": "4 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "5819 Garrick Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.376897,
+          34.278417
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Garrick Avenue",
+        "rules": "2 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "2980 Garrick Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.376922,
+          34.278439
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Garrick Avenue",
+        "rules": "4 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "9782 Garrick Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.379456,
+          34.281396
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Kagel Canyon Street",
+        "rules": "No Parking \u2014 Street Cleaning East side Tue or Wed 10am-12pm",
+        "full_address": "305 Kagel Canyon Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.37953,
+          34.283316
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Terra Vista Way",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 8am-10am",
+        "full_address": "3319 Terra Vista Way",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.379478,
+          34.283251
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Terra Vista Way",
+        "rules": "4 Parking Tue 8am-10am Except by Permit",
+        "full_address": "5899 Terra Vista Way",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.380212,
+          34.280826
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Kagel Canyon Street",
+        "rules": "4 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "9625 Kagel Canyon Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.381163,
+          34.280119
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Kagel Canyon Street",
+        "rules": "2 Parking Mon 9am-11am Except by Permit",
+        "full_address": "7387 Kagel Canyon Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.381305,
+          34.280022
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Kagel Canyon Street",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "141 Kagel Canyon Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.380413,
+          34.279861
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Lexicon Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "101 Lexicon Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.381168,
+          34.280115
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Kagel Canyon Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "5421 Kagel Canyon Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.381249,
+          34.28006
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Kagel Canyon Street",
+        "rules": "4 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "2725 Kagel Canyon Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.380732,
+          34.278916
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Brussels Avenue",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 8am-10am",
+        "full_address": "2253 Brussels Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.38211,
+          34.279453
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Kagel Canyon Street",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "7772 Kagel Canyon Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.382181,
+          34.279402
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Kagel Canyon Street",
+        "rules": "2 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "6085 Kagel Canyon Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.381935,
+          34.279581
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Kagel Canyon Street",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "4143 Kagel Canyon Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.382247,
+          34.278209
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Eldridge Avenue",
+        "rules": "1 Parking Tue 9am-11am Except by Permit",
+        "full_address": "3426 Eldridge Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.383235,
+          34.278624
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Kagel Canyon Street",
+        "rules": "2 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "2696 Kagel Canyon Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.383325,
+          34.278558
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Kagel Canyon Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "4867 Kagel Canyon Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.383625,
+          34.280146
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Eldridge Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "5509 Eldridge Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.383705,
+          34.278277
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Kagel Canyon Street",
+        "rules": "4 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "1691 Kagel Canyon Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.383075,
+          34.278743
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Kagel Canyon Street",
+        "rules": "No Parking \u2014 Street Cleaning South side Wed or Thu 8am-10am",
+        "full_address": "5429 Kagel Canyon Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.38264,
+          34.28228
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Luanda Street",
+        "rules": "1 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "6357 Luanda Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.381755,
+          34.282421
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Glamis Street",
+        "rules": "4 Parking Fri 8am-10am Except by Permit",
+        "full_address": "6681 Glamis Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.381699,
+          34.281557
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Goleta Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5419 Goleta Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.385045,
+          34.281485
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Eldridge Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "512 Eldridge Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.384859,
+          34.281309
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Eldridge Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5778 Eldridge Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.384815,
+          34.280665
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Glamis Street",
+        "rules": "No Parking \u2014 Street Cleaning North side Mon or Tue 10am-12pm",
+        "full_address": "4690 Glamis Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.384774,
+          34.280721
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Glamis Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "6252 Glamis Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.383815,
+          34.280325
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Eldridge Avenue",
+        "rules": "4 Parking Tue 8am-10am Except by Permit",
+        "full_address": "582 Eldridge Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.383401,
+          34.279935
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Eldridge Avenue",
+        "rules": "2 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "559 Eldridge Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.385527,
+          34.280705
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Cranston Avenue",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 8am-10am",
+        "full_address": "9532 Cranston Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.385484,
+          34.280093
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Glamis Street",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "7779 Glamis Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.385517,
+          34.280068
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Glamis Street",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "7171 Glamis Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.384774,
+          34.280721
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Glamis Street",
+        "rules": "No Parking \u2014 Street Cleaning West side Mon or Tue 10am-12pm",
+        "full_address": "3175 Glamis Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.386082,
+          34.280164
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Tripoli Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6274 Tripoli Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.386029,
+          34.279694
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Glamis Street",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "5656 Glamis Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.386217,
+          34.279556
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Glamis Street",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 10am-12pm",
+        "full_address": "118 Glamis Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.385389,
+          34.280161
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Glamis Street",
+        "rules": "1 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "1957 Glamis Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.386723,
+          34.27971
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Kismet Avenue",
+        "rules": "4 Parking Mon 9am-11am Except by Permit",
+        "full_address": "4950 Kismet Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.386674,
+          34.279222
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Glamis Street",
+        "rules": "4 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "9471 Glamis Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.386682,
+          34.279217
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Glamis Street",
+        "rules": "1 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "1105 Glamis Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.386178,
+          34.279585
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Glamis Street",
+        "rules": "4 Parking Mon 7am-9am Except by Permit",
+        "full_address": "9492 Glamis Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.387499,
+          34.279405
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Hela Avenue",
+        "rules": "No Parking \u2014 Street Cleaning East side Mon or Tue 8am-10am",
+        "full_address": "4407 Hela Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.387447,
+          34.278657
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Glamis Street",
+        "rules": "4 Parking Thu 8am-10am Except by Permit",
+        "full_address": "2087 Glamis Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.386709,
+          34.279197
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Glamis Street",
+        "rules": "4 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "3827 Glamis Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.387433,
+          34.278668
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Glamis Street",
+        "rules": "No Parking \u2014 Street Cleaning West side Wed or Thu 8am-10am",
+        "full_address": "2090 Glamis Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.387334,
+          34.27874
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Glamis Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "3946 Glamis Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.387416,
+          34.278223
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Fenton Avenue",
+        "rules": "No Parking \u2014 Street Cleaning South side Wed or Thu 10am-12pm",
+        "full_address": "808 Fenton Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.387282,
+          34.278099
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Fenton Avenue",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "6439 Fenton Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.38256,
+          34.282764
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Garber Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "2934 Garber Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.383452,
+          34.283047
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Luanda Street",
+        "rules": "No Parking \u2014 Street Cleaning East side Tue or Wed 8am-10am",
+        "full_address": "7199 Luanda Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.383359,
+          34.282959
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Luanda Street",
+        "rules": "4 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "4041 Luanda Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.382554,
+          34.2822
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Luanda Street",
+        "rules": "4 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "1688 Luanda Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.382158,
+          34.283053
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Garber Street",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 8am-10am",
+        "full_address": "9329 Garber Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.382192,
+          34.283028
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Garber Street",
+        "rules": "2 Parking Tue 8am-10am Except by Permit",
+        "full_address": "746 Garber Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.385385,
+          34.280566
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Cranston Avenue",
+        "rules": "2 Parking Tue 9am-11am Except by Permit",
+        "full_address": "4025 Cranston Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.374624,
+          34.280808
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Sunburst Street",
+        "rules": "2 Parking Tue 8am-10am Except by Permit",
+        "full_address": "9589 Sunburst Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.375019,
+          34.28127
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Biltmore Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "6979 Biltmore Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.375051,
+          34.281357
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Biltmore Avenue",
+        "rules": "No Parking \u2014 Street Cleaning East side Fri or Mon 8am-10am",
+        "full_address": "6246 Biltmore Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.376546,
+          34.279846
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Sunburst Street",
+        "rules": "2 Parking Thu 9am-11am Except by Permit",
+        "full_address": "3540 Sunburst Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.376569,
+          34.279829
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Sunburst Street",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 10am-12pm",
+        "full_address": "8459 Sunburst Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.375241,
+          34.282088
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Kamloops Street",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "5056 Kamloops Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.375122,
+          34.281553
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Biltmore Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "1633 Biltmore Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.375131,
+          34.281577
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Biltmore Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "5146 Biltmore Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.376575,
+          34.281169
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Kamloops Street",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "1174 Kamloops Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.376475,
+          34.281263
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Kamloops Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4962 Kamloops Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.380201,
+          34.28181
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Goren Place",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "1484 Goren Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.380231,
+          34.281792
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Goren Place",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "1568 Goren Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.382428,
+          34.278572
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Eldridge Avenue",
+        "rules": "2 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "2772 Eldridge Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.382429,
+          34.278516
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Eldridge Avenue",
+        "rules": "No Parking \u2014 Street Cleaning West side Fri or Mon 8am-10am",
+        "full_address": "5446 Eldridge Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.375306,
+          34.282045
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Kamloops Street",
+        "rules": "No Parking \u2014 Street Cleaning South side Fri or Mon 10am-12pm",
+        "full_address": "8273 Kamloops Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.375257,
+          34.282078
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Kamloops Street",
+        "rules": "1 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "211 Kamloops Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.377669,
+          34.280008
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Kamloops Street",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "564 Kamloops Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.376441,
+          34.281286
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Kamloops Street",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "8277 Kamloops Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.376147,
+          34.281482
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Kamloops Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9630 Kamloops Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.377917,
+          34.281274
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Kelowna Street",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 10am-12pm",
+        "full_address": "4346 Kelowna Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.377723,
+          34.281423
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Kelowna Street",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "3587 Kelowna Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.376478,
+          34.279894
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Sunburst Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "1978 Sunburst Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.376579,
+          34.279822
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Sunburst Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9344 Sunburst Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.379795,
+          34.278494
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Kamloops Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9765 Kamloops Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.379828,
+          34.27847
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Kamloops Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "7194 Kamloops Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.378793,
+          34.279201
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Kamloops Street",
+        "rules": "4 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "2482 Kamloops Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.379788,
+          34.279259
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Lexicon Avenue",
+        "rules": "2 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "7703 Lexicon Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.3796,
+          34.278633
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Kamloops Street",
+        "rules": "No Parking \u2014 Street Cleaning East side Wed or Thu 8am-10am",
+        "full_address": "5834 Kamloops Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.379811,
+          34.278482
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Kamloops Street",
+        "rules": "2 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "511 Kamloops Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.380576,
+          34.278772
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Brussels Avenue",
+        "rules": "2 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "7614 Brussels Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.381121,
+          34.279275
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Brussels Avenue",
+        "rules": "4 Parking Mon 9am-11am Except by Permit",
+        "full_address": "5992 Brussels Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.37998,
+          34.2782
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Brussels Avenue",
+        "rules": "4 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "1950 Brussels Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.373874,
+          34.278004
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Longford Street",
+        "rules": "2 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "2082 Longford Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.373749,
+          34.27721
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Longford Street",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 8am-10am",
+        "full_address": "6320 Longford Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.386231,
+          34.280309
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Tripoli Avenue",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "7496 Tripoli Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.388038,
+          34.282175
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Tripoli Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5515 Tripoli Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.386907,
+          34.282398
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Remington Street",
+        "rules": "4 Parking Mon 7am-9am Except by Permit",
+        "full_address": "869 Remington Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.387957,
+          34.281623
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Remington Street",
+        "rules": "No Parking \u2014 Street Cleaning West side Mon or Tue 8am-10am",
+        "full_address": "234 Remington Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.387872,
+          34.282017
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Tripoli Avenue",
+        "rules": "4 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "3684 Tripoli Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.3881,
+          34.282233
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Tripoli Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "7139 Tripoli Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.386374,
+          34.278387
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Goleta Street",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 10am-12pm",
+        "full_address": "4721 Goleta Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.386339,
+          34.278372
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Goleta Street",
+        "rules": "4 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "7176 Goleta Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.386357,
+          34.278379
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Goleta Street",
+        "rules": "1 Parking Fri 9am-11am Except by Permit",
+        "full_address": "3483 Goleta Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.386006,
+          34.278716
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Goleta Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "4229 Goleta Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.386487,
+          34.277994
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Goleta Street",
+        "rules": "2 Parking Mon 9am-11am Except by Permit",
+        "full_address": "7590 Goleta Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.387158,
+          34.277983
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Fenton Avenue",
+        "rules": "4 Parking Mon 9am-11am Except by Permit",
+        "full_address": "3104 Fenton Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.386502,
+          34.277969
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Goleta Street",
+        "rules": "4 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "1909 Goleta Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.387661,
+          34.285201
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Terra Vista Way",
+        "rules": "4 Parking Thu 9am-11am Except by Permit",
+        "full_address": "7125 Terra Vista Way",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.379716,
+          34.279733
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Kelowna Street",
+        "rules": "2 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "8576 Kelowna Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.380585,
+          34.280022
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Lexicon Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "6484 Lexicon Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.379624,
+          34.279092
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Lexicon Avenue",
+        "rules": "2 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "4208 Lexicon Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.379556,
+          34.279023
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Lexicon Avenue",
+        "rules": "4 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "3524 Lexicon Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.379677,
+          34.279789
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Kelowna Street",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "227 Kelowna Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.377713,
+          34.281431
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Bonham Avenue",
+        "rules": "2 Parking Mon 7am-9am Except by Permit",
+        "full_address": "9631 Bonham Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.378107,
+          34.280937
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Bonham Avenue",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "7417 Bonham Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.385968,
+          34.283404
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Brussels Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "6995 Brussels Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.38545,
+          34.283312
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Remington Street",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "7393 Remington Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.385588,
+          34.28323
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Remington Street",
+        "rules": "4 Parking Fri 7am-9am Except by Permit",
+        "full_address": "714 Remington Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.385992,
+          34.283029
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Remington Street",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 10am-12pm",
+        "full_address": "9037 Remington Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.385889,
+          34.283327
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Brussels Avenue",
+        "rules": "2 Parking Tue 9am-11am Except by Permit",
+        "full_address": "8976 Brussels Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.386057,
+          34.28349
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Brussels Avenue",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "1474 Brussels Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.373872,
+          34.277995
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Clybourn Avenue",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 8am-10am",
+        "full_address": "8667 Clybourn Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.373652,
+          34.276598
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Clybourn Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "1049 Clybourn Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.367768,
+          34.27829
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Longford Street",
+        "rules": "4 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "1704 Longford Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.367249,
+          34.278287
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Longford Street",
+        "rules": "1 Parking Thu 7am-9am Except by Permit",
+        "full_address": "7458 Longford Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.367586,
+          34.278289
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Longford Street",
+        "rules": "4 Parking Mon 9am-11am Except by Permit",
+        "full_address": "6225 Longford Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.367596,
+          34.278289
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Longford Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "7302 Longford Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.369801,
+          34.278306
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Longford Street",
+        "rules": "No Parking \u2014 Street Cleaning South side Wed or Thu 8am-10am",
+        "full_address": "8988 Longford Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.369515,
+          34.278303
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Longford Street",
+        "rules": "2 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "2575 Longford Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.368236,
+          34.279507
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Orcas Avenue",
+        "rules": "4 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "8449 Orcas Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.368242,
+          34.27677
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Orcas Avenue",
+        "rules": "2 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "6911 Orcas Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.370107,
+          34.278308
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Longford Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4661 Longford Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.386844,
+          34.279828
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Kismet Avenue",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "9181 Kismet Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.386867,
+          34.27985
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Kismet Avenue",
+        "rules": "2 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "3430 Kismet Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.388,
+          34.281592
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Remington Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "2974 Remington Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.378219,
+          34.278192
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Sunburst Street",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "1710 Sunburst Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.378397,
+          34.278066
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Sunburst Street",
+        "rules": "No Parking \u2014 Street Cleaning East side Mon or Tue 10am-12pm",
+        "full_address": "1508 Sunburst Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.377759,
+          34.278528
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Sunburst Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6417 Sunburst Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.378189,
+          34.278428
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Sunburst Street",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "1769 Sunburst Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.378169,
+          34.278408
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Sunburst Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9785 Sunburst Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.378305,
+          34.278132
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Sunburst Street",
+        "rules": "4 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "5911 Sunburst Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.378304,
+          34.278132
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Sunburst Street",
+        "rules": "2 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "2615 Sunburst Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.378179,
+          34.278418
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Sunburst Street",
+        "rules": "2 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "9436 Sunburst Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.374689,
+          34.280802
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Sunburst Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "5689 Sunburst Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.383578,
+          34.283665
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Terra Bella Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "657 Terra Bella Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.383462,
+          34.283751
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Terra Bella Street",
+        "rules": "4 Parking Thu 9am-11am Except by Permit",
+        "full_address": "6497 Terra Bella Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.380188,
+          34.283669
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Terra Vista Way",
+        "rules": "No Parking \u2014 Street Cleaning East side Tue or Wed 8am-10am",
+        "full_address": "4655 Terra Vista Way",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.379789,
+          34.283555
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Terra Vista Way",
+        "rules": "1 Parking Tue 8am-10am Except by Permit",
+        "full_address": "8612 Terra Vista Way",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.385084,
+          34.284605
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Terra Vista Way",
+        "rules": "1 Parking Thu 7am-9am Except by Permit",
+        "full_address": "8081 Terra Vista Way",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.383339,
+          34.282939
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Luanda Street",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "1396 Luanda Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.38344,
+          34.283767
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Terra Bella Street",
+        "rules": "4 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "1829 Terra Bella Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.386704,
+          34.284485
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Luanda Street",
+        "rules": "1 Parking Fri 8am-10am Except by Permit",
+        "full_address": "4527 Luanda Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.38492,
+          34.282668
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Terra Bella Street",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "8632 Terra Bella Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.385136,
+          34.28251
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Terra Bella Street",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 8am-10am",
+        "full_address": "5896 Terra Bella Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.385331,
+          34.281756
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Eldridge Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "8176 Eldridge Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.385199,
+          34.281631
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Eldridge Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "9146 Eldridge Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.385927,
+          34.282322
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Eldridge Avenue",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "5151 Eldridge Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.387135,
+          34.281081
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Terra Bella Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "6510 Terra Bella Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.385081,
+          34.28255
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Terra Bella Street",
+        "rules": "No Parking \u2014 Street Cleaning South side Wed or Thu 8am-10am",
+        "full_address": "4870 Terra Bella Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.38741,
+          34.280874
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Terra Bella Street",
+        "rules": "No Parking \u2014 Street Cleaning West side Thu or Fri 10am-12pm",
+        "full_address": "615 Terra Bella Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.386852,
+          34.282439
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Remington Street",
+        "rules": "4 Parking Mon 9am-11am Except by Permit",
+        "full_address": "1447 Remington Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.385998,
+          34.283027
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Remington Street",
+        "rules": "4 Parking Fri 7am-9am Except by Permit",
+        "full_address": "7662 Remington Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.387398,
+          34.283715
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Eldridge Avenue",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "5346 Eldridge Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.385953,
+          34.282347
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Eldridge Avenue",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 8am-10am",
+        "full_address": "8838 Eldridge Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.386143,
+          34.28253
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Eldridge Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "1738 Eldridge Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.385474,
+          34.284245
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Luanda Street",
+        "rules": "4 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "4744 Luanda Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.387474,
+          34.283789
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Eldridge Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "3576 Eldridge Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.385504,
+          34.283279
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Remington Street",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 8am-10am",
+        "full_address": "6210 Remington Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.385579,
+          34.283236
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Remington Street",
+        "rules": "4 Parking Wed 9am-11am Except by Permit",
+        "full_address": "6025 Remington Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.368242,
+          34.276671
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Orcas Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "7800 Orcas Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.387316,
+          34.279229
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Hela Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "619 Hela Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.368236,
+          34.279582
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Orcas Avenue",
+        "rules": "4 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "1956 Orcas Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.380517,
+          34.28241
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Goleta Street",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 8am-10am",
+        "full_address": "6407 Goleta Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.380379,
+          34.282532
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Goleta Street",
+        "rules": "4 Parking Mon 9am-11am Except by Permit",
+        "full_address": "8984 Goleta Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.380008,
+          34.278234
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Brussels Avenue",
+        "rules": "1 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "3522 Brussels Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.379989,
+          34.278211
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Brussels Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "8956 Brussels Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.381589,
+          34.28254
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Glamis Street",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "5724 Glamis Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.386073,
+          34.278651
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Goleta Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "8472 Goleta Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.386052,
+          34.278671
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Goleta Street",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "5149 Goleta Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.395197,
+          34.294762
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Los Angeles City Dump Road",
+        "rules": "4 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "3852 Los Angeles City Dump Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.390315,
+          34.297071
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Los Angeles City Dump Road",
+        "rules": "2 Parking Wed 8am-10am Except by Permit",
+        "full_address": "5603 Los Angeles City Dump Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.387217,
+          34.285099
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Terra Vista Way",
+        "rules": "No Parking \u2014 Street Cleaning West side Fri or Mon 10am-12pm",
+        "full_address": "7334 Terra Vista Way",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.384998,
+          34.284584
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Terra Vista Way",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "3634 Terra Vista Way",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.386209,
+          34.28527
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Lewis Ferry",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "5731 Lewis Ferry",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.386222,
+          34.285232
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Michael Groves",
+        "rules": "2 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "4562 Michael Groves",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.386198,
+          34.285303
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Michael Groves",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "4335 Michael Groves",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.390181,
+          34.297045
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Los Angeles City Dump Road",
+        "rules": "No Parking \u2014 Street Cleaning East side Fri or Mon 8am-10am",
+        "full_address": "8993 Los Angeles City Dump Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.39418,
+          34.295379
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Los Angeles City Dump Road",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "3071 Los Angeles City Dump Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    }
+  ]
+}

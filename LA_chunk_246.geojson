@@ -1,0 +1,772 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.406493,
+          34.415927
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Bradley Court",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6332 Bradley Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.403381,
+          34.416736
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Oak Springs Canyon Road",
+        "rules": "No Parking \u2014 Street Cleaning East side Wed or Thu 10am-12pm",
+        "full_address": "9259 Oak Springs Canyon Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.401985,
+          34.416392
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Oak Springs Canyon Road",
+        "rules": "2 Parking Mon 7am-9am Except by Permit",
+        "full_address": "4932 Oak Springs Canyon Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.407243,
+          34.416613
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Oak Springs Canyon Road",
+        "rules": "2 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "4650 Oak Springs Canyon Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.407494,
+          34.416605
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Oak Springs Canyon Road",
+        "rules": "4 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "651 Oak Springs Canyon Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.406493,
+          34.414443
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Myers Parks",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "1635 Myers Parks",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.406498,
+          34.41541
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Rhonda Expressway",
+        "rules": "2 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "3140 Rhonda Expressway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.406496,
+          34.415549
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Rhonda Expressway",
+        "rules": "2 Parking Wed 8am-10am Except by Permit",
+        "full_address": "1706 Rhonda Expressway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.40655,
+          34.414624
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Cory Isle",
+        "rules": "4 Parking Thu 7am-9am Except by Permit",
+        "full_address": "6121 Cory Isle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.406591,
+          34.414609
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Cory Isle",
+        "rules": "No Parking \u2014 Street Cleaning North side Wed or Thu 8am-10am",
+        "full_address": "5237 Cory Isle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.406497,
+          34.414297
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Clay Fall",
+        "rules": "No Parking \u2014 Street Cleaning West side Mon or Tue 8am-10am",
+        "full_address": "9397 Clay Fall",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.406566,
+          34.414618
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Perez Pass",
+        "rules": "2 Parking Wed 8am-10am Except by Permit",
+        "full_address": "2813 Perez Pass",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.406543,
+          34.414627
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Perez Pass",
+        "rules": "1 Parking Thu 8am-10am Except by Permit",
+        "full_address": "9028 Perez Pass",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.407299,
+          34.416611
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Oak Springs Canyon Road",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "3707 Oak Springs Canyon Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.407163,
+          34.416616
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Oak Springs Canyon Road",
+        "rules": "4 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "5293 Oak Springs Canyon Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.405217,
+          34.398958
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Chuckwagon Place",
+        "rules": "1 Parking Wed 9am-11am Except by Permit",
+        "full_address": "5023 Chuckwagon Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.405245,
+          34.399181
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Chuckwagon Place",
+        "rules": "No Parking \u2014 Street Cleaning South side Wed or Thu 10am-12pm",
+        "full_address": "5031 Chuckwagon Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.406448,
+          34.399551
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Saddleback Road",
+        "rules": "2 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "615 Saddleback Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.40522,
+          34.398917
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Chuckwagon Place",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "9490 Chuckwagon Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.40932,
+          34.406559
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Bronco Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "3160 Bronco Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.408426,
+          34.406586
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Bronco Drive",
+        "rules": "2 Parking Mon 7am-9am Except by Permit",
+        "full_address": "3795 Bronco Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.407948,
+          34.406606
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Bronco Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "2417 Bronco Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.409163,
+          34.406573
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Bronco Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "2262 Bronco Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.407784,
+          34.400208
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Condor Ridge Road",
+        "rules": "2 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "6522 Condor Ridge Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.407757,
+          34.400221
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Condor Ridge Road",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "2149 Condor Ridge Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.407677,
+          34.400269
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Condor Ridge Road",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "384 Condor Ridge Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.407685,
+          34.400263
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Condor Ridge Road",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "1591 Condor Ridge Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.406814,
+          34.399871
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Saddleback Road",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "1720 Saddleback Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.406762,
+          34.399813
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Saddleback Road",
+        "rules": "No Parking \u2014 Street Cleaning West side Fri or Mon 8am-10am",
+        "full_address": "9755 Saddleback Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.411343,
+          34.410696
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Wheeler Springs",
+        "rules": "No Parking \u2014 Street Cleaning South side Wed or Thu 10am-12pm",
+        "full_address": "4188 Wheeler Springs",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.414725,
+          34.411752
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Wheeler Springs",
+        "rules": "4 Parking Fri 8am-10am Except by Permit",
+        "full_address": "3851 Wheeler Springs",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.410544,
+          34.41074
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Anderson Course",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "2732 Anderson Course",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.399329,
+          34.41702
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Bolton Junctions",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "6553 Bolton Junctions",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.399358,
+          34.416903
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Bolton Junctions",
+        "rules": "4 Parking Fri 7am-9am Except by Permit",
+        "full_address": "3172 Bolton Junctions",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.402195,
+          34.416396
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Oak Springs Canyon Road",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 10am-12pm",
+        "full_address": "6125 Oak Springs Canyon Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.404516,
+          34.416891
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Oak Springs Canyon Road",
+        "rules": "2 Parking Mon 8am-10am Except by Permit",
+        "full_address": "6508 Oak Springs Canyon Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.399364,
+          34.416865
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Jennifer Passage",
+        "rules": "2 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "9283 Jennifer Passage",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    }
+  ]
+}

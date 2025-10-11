@@ -1,0 +1,870 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.388783,
+          34.072362
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Burton Way",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "6577 Burton Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.388775,
+          34.072362
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Burton Way",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "4747 Burton Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.388746,
+          34.072894
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "South Wetherly Drive",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "3483 South Wetherly Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.388746,
+          34.072737
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "South Wetherly Drive",
+        "rules": "No Parking \u2014 Street Cleaning East side Mon or Tue 8am-10am",
+        "full_address": "6432 South Wetherly Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.389734,
+          34.073005
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "South Doheny Drive",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "1400 South Doheny Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.389733,
+          34.072744
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "South Doheny Drive",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "5013 South Doheny Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.389184,
+          34.072363
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Burton Way",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "3606 Burton Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.389735,
+          34.074608
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "South Doheny Drive",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "3972 South Doheny Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.389735,
+          34.074606
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "South Doheny Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "5819 South Doheny Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.389052,
+          34.075294
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Alden Drive",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 10am-12pm",
+        "full_address": "265 Alden Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.389735,
+          34.073197
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "South Doheny Drive",
+        "rules": "2 Parking Tue 8am-10am Except by Permit",
+        "full_address": "2463 South Doheny Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.389735,
+          34.07322
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "South Doheny Drive",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 8am-10am",
+        "full_address": "9372 South Doheny Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.389735,
+          34.0746
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "South Doheny Drive",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 10am-12pm",
+        "full_address": "7121 South Doheny Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.389735,
+          34.074526
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "South Doheny Drive",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "1603 South Doheny Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.389159,
+          34.073597
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 3rd Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "4039 West 3rd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.389112,
+          34.073597
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 3rd Street",
+        "rules": "2 Parking Thu 9am-11am Except by Permit",
+        "full_address": "4222 West 3rd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.388165,
+          34.075293
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Alden Drive",
+        "rules": "4 Parking Fri 9am-11am Except by Permit",
+        "full_address": "3799 Alden Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.388231,
+          34.075293
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Alden Drive",
+        "rules": "4 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "488 Alden Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.388743,
+          34.074584
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "South Wetherly Drive",
+        "rules": "2 Parking Mon 7am-9am Except by Permit",
+        "full_address": "5761 South Wetherly Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.388743,
+          34.074633
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "South Wetherly Drive",
+        "rules": "2 Parking Mon 8am-10am Except by Permit",
+        "full_address": "7222 South Wetherly Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.389426,
+          34.075294
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Alden Drive",
+        "rules": "No Parking \u2014 Street Cleaning East side Wed or Thu 8am-10am",
+        "full_address": "5254 Alden Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.387371,
+          34.073596
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "West 3rd Street",
+        "rules": "1 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "9263 West 3rd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.387757,
+          34.073189
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "South Almont Drive",
+        "rules": "No Parking \u2014 Street Cleaning South side Mon or Tue 10am-12pm",
+        "full_address": "2634 South Almont Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.387748,
+          34.074629
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "South Almont Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8609 South Almont Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.388371,
+          34.073597
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "West 3rd Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "2046 West 3rd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.387338,
+          34.073596
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West 3rd Street",
+        "rules": "4 Parking Wed 8am-10am Except by Permit",
+        "full_address": "1307 West 3rd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.388412,
+          34.075294
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Alden Drive",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "8022 Alden Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.388359,
+          34.075294
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Alden Drive",
+        "rules": "4 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "5659 Alden Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.38733,
+          34.075289
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Alden Drive",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "6569 Alden Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.387747,
+          34.074755
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "South Almont Drive",
+        "rules": "4 Parking Wed 9am-11am Except by Permit",
+        "full_address": "2325 South Almont Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.387748,
+          34.074615
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "South Almont Drive",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "6425 South Almont Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.388442,
+          34.072362
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Burton Way",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "9408 Burton Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.387758,
+          34.073049
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "South Almont Drive",
+        "rules": "1 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "4543 South Almont Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.387758,
+          34.072848
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "South Almont Drive",
+        "rules": "2 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "1821 South Almont Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.388747,
+          34.073126
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "South Wetherly Drive",
+        "rules": "No Parking \u2014 Street Cleaning West side Thu or Fri 10am-12pm",
+        "full_address": "7455 South Wetherly Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.388746,
+          34.072791
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "South Wetherly Drive",
+        "rules": "4 Parking Thu 8am-10am Except by Permit",
+        "full_address": "712 South Wetherly Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.388744,
+          34.07445
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "South Wetherly Drive",
+        "rules": "1 Parking Fri 8am-10am Except by Permit",
+        "full_address": "7966 South Wetherly Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.388745,
+          34.07418
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "South Wetherly Drive",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "2626 South Wetherly Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.389413,
+          34.073596
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 3rd Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "8519 West 3rd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.388278,
+          34.073597
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 3rd Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "8283 West 3rd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.387245,
+          34.075289
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Alden Drive",
+        "rules": "No Parking \u2014 Street Cleaning East side Tue or Wed 10am-12pm",
+        "full_address": "5830 Alden Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.387369,
+          34.07529
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Alden Drive",
+        "rules": "4 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "3369 Alden Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.387425,
+          34.072367
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Burton Way",
+        "rules": "1 Parking Fri 9am-11am Except by Permit",
+        "full_address": "9877 Burton Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    }
+  ]
+}
