@@ -1,0 +1,1546 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.347921,
+          34.218571
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Lanark Street",
+        "rules": "1 Parking Tue 8am-10am Except by Permit",
+        "full_address": "6265 Lanark Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.347865,
+          34.218604
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Lanark Street",
+        "rules": "4 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "2141 Lanark Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.346082,
+          34.217833
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Edmore Place",
+        "rules": "4 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "152 Edmore Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.345715,
+          34.217645
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Edmore Place",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 8am-10am",
+        "full_address": "1636 Edmore Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.347803,
+          34.218641
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Lanark Street",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "9504 Lanark Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.347401,
+          34.218864
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Lanark Street",
+        "rules": "2 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "1853 Lanark Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.347472,
+          34.218826
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Lanark Street",
+        "rules": "4 Parking Thu 9am-11am Except by Permit",
+        "full_address": "4529 Lanark Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.346168,
+          34.217877
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Edmore Place",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "778 Edmore Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.34743,
+          34.218849
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Lanark Street",
+        "rules": "1 Parking Wed 7am-9am Except by Permit",
+        "full_address": "4217 Lanark Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.347435,
+          34.220023
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Edmore Place",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "8228 Edmore Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.346198,
+          34.218985
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Lanark Street",
+        "rules": "4 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "3071 Lanark Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.345854,
+          34.218845
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Lanark Street",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "605 Lanark Street",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.344231,
+          34.218366
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Hollywood Way",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8567 Hollywood Way",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.344205,
+          34.218389
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Hollywood Way",
+        "rules": "No Parking \u2014 Street Cleaning West side Wed or Thu 10am-12pm",
+        "full_address": "3746 Hollywood Way",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.344393,
+          34.218254
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Hollywood Way",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1515 Hollywood Way",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.349777,
+          34.22231
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Roscoe Boulevard",
+        "rules": "4 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "8336 Roscoe Boulevard",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.348371,
+          34.222639
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Roscoe Boulevard",
+        "rules": "2 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "2066 Roscoe Boulevard",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.348733,
+          34.22253
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Roscoe Boulevard",
+        "rules": "4 Parking Fri 8am-10am Except by Permit",
+        "full_address": "5129 Roscoe Boulevard",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.335068,
+          34.236806
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Elben Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "2954 Elben Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.333005,
+          34.236443
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "2 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "2289 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.340654,
+          34.235564
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 10am-12pm",
+        "full_address": "683 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.346033,
+          34.234841
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "4 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "4988 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.346022,
+          34.234842
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "1662 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.346545,
+          34.235178
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Matranga Place",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 8am-10am",
+        "full_address": "1569 Matranga Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.347874,
+          34.234654
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "1 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "2405 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.347636,
+          34.234676
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "No Parking \u2014 Street Cleaning East side Tue or Wed 10am-12pm",
+        "full_address": "8179 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.347656,
+          34.234674
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "2719 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.335608,
+          34.238006
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Elben Avenue",
+        "rules": "1 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "1198 Elben Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.335726,
+          34.238319
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Elben Avenue",
+        "rules": "4 Parking Mon 7am-9am Except by Permit",
+        "full_address": "9785 Elben Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.335063,
+          34.237112
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Elben Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9891 Elben Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.335041,
+          34.237503
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Elben Place",
+        "rules": "No Parking \u2014 Street Cleaning South side Wed or Thu 8am-10am",
+        "full_address": "8656 Elben Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.335836,
+          34.238437
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Elben Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "7427 Elben Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.335622,
+          34.238054
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Elben Avenue",
+        "rules": "2 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "1959 Elben Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.344451,
+          34.231855
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Sunglow Way",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "7961 Sunglow Way",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.345173,
+          34.231393
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Morning Glow Way",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "1309 Morning Glow Way",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.345604,
+          34.233887
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Morning Glow Way",
+        "rules": "4 Parking Tue 8am-10am Except by Permit",
+        "full_address": "6964 Morning Glow Way",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.344566,
+          34.231861
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Sunglow Way",
+        "rules": "2 Parking Mon 9am-11am Except by Permit",
+        "full_address": "2466 Sunglow Way",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.344289,
+          34.231682
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Cox Heights",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "3904 Cox Heights",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.344297,
+          34.232248
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Matthew Loaf",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 8am-10am",
+        "full_address": "5790 Matthew Loaf",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.335064,
+          34.237489
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Elben Place",
+        "rules": "4 Parking Thu 9am-11am Except by Permit",
+        "full_address": "7076 Elben Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.346265,
+          34.234817
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "2 Parking Mon 7am-9am Except by Permit",
+        "full_address": "7361 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.345487,
+          34.233508
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Morning Glow Way",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "9564 Morning Glow Way",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.345035,
+          34.232981
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Morning Glow Way",
+        "rules": "4 Parking Thu 7am-9am Except by Permit",
+        "full_address": "6588 Morning Glow Way",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.345024,
+          34.234955
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "8479 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.345168,
+          34.231395
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Morning Glow Way",
+        "rules": "2 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "5493 Morning Glow Way",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.346535,
+          34.235383
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Matranga Place",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "6908 Matranga Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.346541,
+          34.235258
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Matranga Place",
+        "rules": "4 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "9237 Matranga Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.316301,
+          34.23543
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "4513 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.316571,
+          34.235684
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "2 Parking Mon 9am-11am Except by Permit",
+        "full_address": "2307 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.347978,
+          34.220139
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Edmore Place",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6905 Edmore Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.347397,
+          34.219967
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Edmore Place",
+        "rules": "2 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "342 Edmore Place",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.344289,
+          34.231721
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Fischer Haven",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "1642 Fischer Haven",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.344288,
+          34.231641
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Fischer Haven",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "8051 Fischer Haven",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.343211,
+          34.232068
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Nelson Greens",
+        "rules": "No Parking \u2014 Street Cleaning East side Mon or Tue 10am-12pm",
+        "full_address": "550 Nelson Greens",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.343338,
+          34.232109
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Nelson Greens",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "2401 Nelson Greens",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.344295,
+          34.232065
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Garza Road",
+        "rules": "4 Parking Mon 8am-10am Except by Permit",
+        "full_address": "4602 Garza Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.344295,
+          34.232124
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Garza Road",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8139 Garza Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.34429,
+          34.233632
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Keith Village",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 8am-10am",
+        "full_address": "739 Keith Village",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.344284,
+          34.234265
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Keith Village",
+        "rules": "4 Parking Fri 8am-10am Except by Permit",
+        "full_address": "7221 Keith Village",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.342951,
+          34.231984
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Berry Cliff",
+        "rules": "1 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "2356 Berry Cliff",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.344289,
+          34.233683
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Castillo Hills",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5413 Castillo Hills",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.344285,
+          34.234107
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Castillo Hills",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "6290 Castillo Hills",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.340739,
+          34.235552
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "2 Parking Tue 8am-10am Except by Permit",
+        "full_address": "5991 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.344958,
+          34.234963
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "2 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "9972 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.345036,
+          34.234954
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "No Parking \u2014 Street Cleaning West side Fri or Mon 8am-10am",
+        "full_address": "6993 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.329897,
+          34.236554
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Sarah Way",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "8196 Sarah Way",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.329861,
+          34.236556
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Sarah Way",
+        "rules": "2 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "5952 Sarah Way",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.309221,
+          34.233528
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "7895 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.332706,
+          34.23645
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "No Parking \u2014 Street Cleaning West side Wed or Thu 8am-10am",
+        "full_address": "8356 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.330246,
+          34.236531
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Martin Village",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "3469 Martin Village",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.330866,
+          34.236503
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Martin Village",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "7646 Martin Village",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    }
+  ]
+}

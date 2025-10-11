@@ -1,0 +1,5120 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287963,
+          33.918945
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 126th Street",
+        "rules": "2 Parking Mon 8am-10am Except by Permit",
+        "full_address": "6478 West 126th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288032,
+          33.918914
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West 126th Street",
+        "rules": "4 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "2048 West 126th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288058,
+          33.918903
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 126th Street",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "2340 West 126th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288323,
+          33.918473
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Ainsworth Street",
+        "rules": "No Parking \u2014 Street Cleaning North side Wed or Thu 8am-10am",
+        "full_address": "1022 Ainsworth Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288251,
+          33.918411
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Ainsworth Street",
+        "rules": "2 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "7318 Ainsworth Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288898,
+          33.918913
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Ainsworth Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "2464 Ainsworth Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288915,
+          33.91893
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Ainsworth Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "1007 Ainsworth Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290626,
+          33.9179
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 126th Street",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "5164 West 126th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289889,
+          33.918152
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "West 126th Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9706 West 126th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287604,
+          33.933374
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West 112th Street",
+        "rules": "4 Parking Wed 9am-11am Except by Permit",
+        "full_address": "3198 West 112th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.28747,
+          33.933374
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 112th Street",
+        "rules": "2 Parking Mon 9am-11am Except by Permit",
+        "full_address": "7555 West 112th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290127,
+          33.933367
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West 112th Street",
+        "rules": "4 Parking Thu 8am-10am Except by Permit",
+        "full_address": "7730 West 112th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291601,
+          33.933968
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "South Vermont Avenue",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "4360 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291601,
+          33.934181
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "South Vermont Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "556 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287845,
+          33.920061
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "West 124th Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "8078 West 124th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288114,
+          33.920057
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 124th Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "722 West 124th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289116,
+          33.920053
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West 124th Street",
+        "rules": "4 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "7600 West 124th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288033,
+          33.920058
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "West 124th Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "795 West 124th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287998,
+          33.920059
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 124th Street",
+        "rules": "2 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "136 West 124th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288691,
+          33.919741
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Menlo Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "1438 Menlo Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288691,
+          33.92063
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Menlo Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "6331 Menlo Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288732,
+          33.920801
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Menlo Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9804 Menlo Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289115,
+          33.920053
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West 124th Street",
+        "rules": "4 Parking Mon 7am-9am Except by Permit",
+        "full_address": "7859 West 124th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289359,
+          33.919486
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Ainsworth Street",
+        "rules": "No Parking \u2014 Street Cleaning East side Fri or Mon 10am-12pm",
+        "full_address": "3524 Ainsworth Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289493,
+          33.919671
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Ainsworth Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1276 Ainsworth Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289913,
+          33.920573
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Ainsworth Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "2094 Ainsworth Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290419,
+          33.920057
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 124th Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "5612 West 124th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.29048,
+          33.920057
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 124th Street",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "7131 West 124th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291569,
+          33.920235
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "South Vermont Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "3868 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291569,
+          33.920276
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "South Vermont Avenue",
+        "rules": "4 Parking Fri 7am-9am Except by Permit",
+        "full_address": "5910 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290554,
+          33.920057
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West 124th Street",
+        "rules": "No Parking \u2014 Street Cleaning East side Wed or Thu 8am-10am",
+        "full_address": "4234 West 124th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290462,
+          33.931836
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Southwest Boulevard",
+        "rules": "1 Parking Fri 7am-9am Except by Permit",
+        "full_address": "425 Southwest Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291425,
+          33.931227
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Cox Drive",
+        "rules": "2 Parking Wed 8am-10am Except by Permit",
+        "full_address": "1931 Cox Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291352,
+          33.931227
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Cox Drive",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "8417 Cox Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287566,
+          33.926514
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 118th Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "134 West 118th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288794,
+          33.92651
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West 118th Street",
+        "rules": "4 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "9396 West 118th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288667,
+          33.92651
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West 118th Street",
+        "rules": "4 Parking Thu 7am-9am Except by Permit",
+        "full_address": "8556 West 118th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287449,
+          33.926515
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 118th Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "3259 West 118th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288116,
+          33.92508
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Orchard Avenue",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 10am-12pm",
+        "full_address": "8947 Orchard Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290192,
+          33.925028
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Ainsworth Street",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "2544 Ainsworth Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288556,
+          33.92651
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "West 118th Street",
+        "rules": "1 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "3178 West 118th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288902,
+          33.92651
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 118th Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "6864 West 118th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289186,
+          33.925408
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Menlo Avenue",
+        "rules": "2 Parking Tue 9am-11am Except by Permit",
+        "full_address": "2762 Menlo Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289272,
+          33.92704
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Menlo Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "3819 Menlo Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288275,
+          33.93646
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 109th Place",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "7639 West 109th Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288537,
+          33.936457
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West 109th Place",
+        "rules": "No Parking \u2014 Street Cleaning East side Wed or Thu 8am-10am",
+        "full_address": "4594 West 109th Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289382,
+          33.936085
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Baring Cross Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "3252 Baring Cross Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289378,
+          33.937027
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Baring Cross Street",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 10am-12pm",
+        "full_address": "8022 Baring Cross Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289378,
+          33.93704
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Baring Cross Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "7127 Baring Cross Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290613,
+          33.936447
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West 109th Place",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 10am-12pm",
+        "full_address": "587 West 109th Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288281,
+          33.93646
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West 109th Place",
+        "rules": "4 Parking Wed 7am-9am Except by Permit",
+        "full_address": "130 West 109th Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288246,
+          33.936461
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "West 109th Place",
+        "rules": "1 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "3572 West 109th Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291607,
+          33.936911
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "South Vermont Avenue",
+        "rules": "No Parking \u2014 Street Cleaning West side Fri or Mon 10am-12pm",
+        "full_address": "9989 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290717,
+          33.936447
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "West 109th Place",
+        "rules": "1 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "6638 West 109th Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290304,
+          33.925879
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Ainsworth Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "6128 Ainsworth Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.29092,
+          33.923683
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West 120th Street",
+        "rules": "4 Parking Thu 8am-10am Except by Permit",
+        "full_address": "9280 West 120th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290728,
+          33.923689
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 120th Street",
+        "rules": "2 Parking Mon 7am-9am Except by Permit",
+        "full_address": "6101 West 120th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289812,
+          33.9237
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 120th Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "5347 West 120th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289605,
+          33.923702
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West 120th Street",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 10am-12pm",
+        "full_address": "2281 West 120th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290083,
+          33.923205
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Ainsworth Street",
+        "rules": "2 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "5369 Ainsworth Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290084,
+          33.923158
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Ainsworth Street",
+        "rules": "1 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "8044 Ainsworth Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289369,
+          33.92287
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West Athens Boulevard",
+        "rules": "No Parking \u2014 Street Cleaning North side Wed or Thu 10am-12pm",
+        "full_address": "8199 West Athens Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289661,
+          33.922971
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West Athens Boulevard",
+        "rules": "No Parking \u2014 Street Cleaning South side Mon or Tue 8am-10am",
+        "full_address": "7474 West Athens Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290092,
+          33.922339
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Ainsworth Street",
+        "rules": "No Parking \u2014 Street Cleaning North side Thu or Fri 8am-10am",
+        "full_address": "2591 Ainsworth Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290095,
+          33.922114
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Ainsworth Street",
+        "rules": "1 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "3715 Ainsworth Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289229,
+          33.921127
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "West 123rd Street",
+        "rules": "1 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "7488 West 123rd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289847,
+          33.920379
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Ainsworth Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "7547 Ainsworth Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289968,
+          33.920739
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Ainsworth Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "6737 Ainsworth Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290093,
+          33.922295
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Ainsworth Street",
+        "rules": "4 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "8547 Ainsworth Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290773,
+          33.921121
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West 123rd Street",
+        "rules": "No Parking \u2014 Street Cleaning East side Fri or Mon 10am-12pm",
+        "full_address": "3783 West 123rd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288893,
+          33.918908
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Ainsworth Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "6174 Ainsworth Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288982,
+          33.918998
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Ainsworth Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "3496 Ainsworth Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289502,
+          33.919684
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Ainsworth Street",
+        "rules": "No Parking \u2014 Street Cleaning North side Mon or Tue 10am-12pm",
+        "full_address": "3183 Ainsworth Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289348,
+          33.919471
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Ainsworth Street",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "8475 Ainsworth Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288817,
+          33.91957
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Menlo Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "2174 Menlo Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288873,
+          33.919492
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Menlo Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "8197 Menlo Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.29012,
+          33.918892
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 125th Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "5147 West 125th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290259,
+          33.918845
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "West 125th Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5380 West 125th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287981,
+          33.917969
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Ainsworth Street",
+        "rules": "2 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "363 Ainsworth Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287999,
+          33.918059
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Ainsworth Street",
+        "rules": "4 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "5821 Ainsworth Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288375,
+          33.918519
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Ainsworth Street",
+        "rules": "No Parking \u2014 Street Cleaning West side Mon or Tue 10am-12pm",
+        "full_address": "7813 Ainsworth Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287526,
+          33.918143
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Laconia Place",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "2794 Laconia Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287978,
+          33.917874
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Ainsworth Street",
+        "rules": "1 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "1010 Ainsworth Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289016,
+          33.921741
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Menlo Avenue",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "6095 Menlo Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288742,
+          33.922657
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West Athens Boulevard",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 10am-12pm",
+        "full_address": "7394 West Athens Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288851,
+          33.922694
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West Athens Boulevard",
+        "rules": "No Parking \u2014 Street Cleaning South side Fri or Mon 10am-12pm",
+        "full_address": "3569 West Athens Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288201,
+          33.929759
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "West 115th Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "7267 West 115th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288127,
+          33.92976
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West 115th Street",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 8am-10am",
+        "full_address": "7290 West 115th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287889,
+          33.929762
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 115th Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "778 West 115th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289269,
+          33.929557
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Menlo Avenue",
+        "rules": "2 Parking Tue 8am-10am Except by Permit",
+        "full_address": "2873 Menlo Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289269,
+          33.929536
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Menlo Avenue",
+        "rules": "2 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "4530 Menlo Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289276,
+          33.929902
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Menlo Avenue",
+        "rules": "2 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "3225 Menlo Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290879,
+          33.930061
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West 115th Street",
+        "rules": "4 Parking Mon 9am-11am Except by Permit",
+        "full_address": "2602 West 115th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290679,
+          33.930061
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 115th Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "446 West 115th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289277,
+          33.929965
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Menlo Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "751 Menlo Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289272,
+          33.930539
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Menlo Avenue",
+        "rules": "4 Parking Thu 7am-9am Except by Permit",
+        "full_address": "9444 Menlo Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289375,
+          33.93792
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Baring Cross Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "3559 Baring Cross Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289376,
+          33.93778
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Baring Cross Street",
+        "rules": "2 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "7045 Baring Cross Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290422,
+          33.938212
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 108th Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "1449 West 108th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290519,
+          33.938211
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 108th Street",
+        "rules": "2 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "8139 West 108th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289378,
+          33.936897
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Baring Cross Street",
+        "rules": "4 Parking Thu 8am-10am Except by Permit",
+        "full_address": "8916 Baring Cross Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289378,
+          33.936973
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Baring Cross Street",
+        "rules": "4 Parking Fri 9am-11am Except by Permit",
+        "full_address": "4489 Baring Cross Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289376,
+          33.937743
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Baring Cross Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "8631 Baring Cross Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290152,
+          33.937321
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West 109th Street",
+        "rules": "4 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "6008 West 109th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288053,
+          33.937336
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West 109th Street",
+        "rules": "No Parking \u2014 Street Cleaning South side Fri or Mon 8am-10am",
+        "full_address": "7421 West 109th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289385,
+          33.935105
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Baring Cross Street",
+        "rules": "4 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "6405 Baring Cross Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289385,
+          33.935265
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Baring Cross Street",
+        "rules": "2 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "6893 Baring Cross Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289383,
+          33.935965
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Baring Cross Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9460 Baring Cross Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289381,
+          33.936169
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Baring Cross Street",
+        "rules": "No Parking \u2014 Street Cleaning South side Mon or Tue 10am-12pm",
+        "full_address": "1018 Baring Cross Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290273,
+          33.935584
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 110th Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "7310 West 110th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288414,
+          33.935598
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 110th Street",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "2342 West 110th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289385,
+          33.934944
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Baring Cross Street",
+        "rules": "2 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "2593 Baring Cross Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290735,
+          33.934583
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West 111th Street",
+        "rules": "No Parking \u2014 Street Cleaning West side Mon or Tue 8am-10am",
+        "full_address": "8851 West 111th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288486,
+          33.934602
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 111th Street",
+        "rules": "2 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "131 West 111th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.28791,
+          33.934606
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 111th Street",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "3192 West 111th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.28774,
+          33.921125
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 123rd Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "6250 West 123rd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287991,
+          33.921127
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 123rd Street",
+        "rules": "2 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "9063 West 123rd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.28946,
+          33.921124
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 123rd Street",
+        "rules": "2 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "5089 West 123rd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.2879,
+          33.921126
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West 123rd Street",
+        "rules": "No Parking \u2014 Street Cleaning East side Tue or Wed 8am-10am",
+        "full_address": "3648 West 123rd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288655,
+          33.920477
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Menlo Avenue",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "9278 Menlo Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288725,
+          33.920775
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Menlo Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4314 Menlo Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289022,
+          33.921758
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Menlo Avenue",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "8289 Menlo Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289132,
+          33.922083
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Menlo Avenue",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "8530 Menlo Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291606,
+          33.938796
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "South Vermont Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "745 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291601,
+          33.938554
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "South Vermont Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "4043 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290102,
+          33.938215
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West 108th Street",
+        "rules": "4 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "4903 West 108th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290772,
+          33.938209
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West 108th Street",
+        "rules": "4 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "5223 West 108th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291595,
+          33.937915
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "South Vermont Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "4081 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291597,
+          33.937699
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "South Vermont Avenue",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "779 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.29024,
+          33.93732
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 109th Street",
+        "rules": "2 Parking Mon 7am-9am Except by Permit",
+        "full_address": "4585 West 109th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290704,
+          33.935771
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "West 110th Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5109 West 110th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291596,
+          33.936105
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "South Vermont Avenue",
+        "rules": "4 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "1567 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290749,
+          33.934583
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 111th Street",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "5586 West 111th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291599,
+          33.934991
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "South Vermont Avenue",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "1943 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291599,
+          33.935085
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "South Vermont Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8859 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291579,
+          33.918529
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "South Vermont Avenue",
+        "rules": "4 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "8791 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291581,
+          33.918567
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "South Vermont Avenue",
+        "rules": "No Parking \u2014 Street Cleaning West side Thu or Fri 10am-12pm",
+        "full_address": "9274 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290314,
+          33.918826
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "West 125th Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "7907 West 125th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287919,
+          33.927342
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "West 117th Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8861 West 117th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289271,
+          33.927051
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Menlo Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "1602 Menlo Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289274,
+          33.92685
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Menlo Avenue",
+        "rules": "4 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "2179 Menlo Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289272,
+          33.927503
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Menlo Avenue",
+        "rules": "4 Parking Wed 8am-10am Except by Permit",
+        "full_address": "1719 Menlo Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290117,
+          33.92733
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "West 117th Street",
+        "rules": "1 Parking Fri 7am-9am Except by Permit",
+        "full_address": "3745 West 117th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289158,
+          33.925142
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Menlo Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "7384 Menlo Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289131,
+          33.924723
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Menlo Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4040 Menlo Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289467,
+          33.923703
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 120th Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "9159 West 120th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288708,
+          33.923706
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 120th Street",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "6252 West 120th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289271,
+          33.929641
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Menlo Avenue",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "2565 Menlo Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288456,
+          33.935598
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 110th Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "3902 West 110th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288107,
+          33.924999
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Orchard Avenue",
+        "rules": "4 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "2466 Orchard Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288135,
+          33.925259
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Orchard Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "6478 Orchard Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288771,
+          33.923706
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 120th Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "9654 West 120th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287358,
+          33.923707
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "West 120th Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "8595 West 120th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287472,
+          33.923707
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West 120th Street",
+        "rules": "4 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "7908 West 120th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.28818,
+          33.937336
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 109th Street",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "8361 West 109th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288334,
+          33.937335
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 109th Street",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "6761 West 109th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287667,
+          33.927344
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "West 117th Street",
+        "rules": "1 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "7170 West 117th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288304,
+          33.927339
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 117th Street",
+        "rules": "2 Parking Mon 9am-11am Except by Permit",
+        "full_address": "4646 West 117th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287312,
+          33.923707
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "West 120th Street",
+        "rules": "1 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "8909 West 120th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289128,
+          33.928908
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Century Freeway",
+        "rules": "2 Parking Mon 8am-10am Except by Permit",
+        "full_address": "1594 Century Freeway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289205,
+          33.929135
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Farley Vista",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9589 Farley Vista",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289606,
+          33.929186
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Farley Vista",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 8am-10am",
+        "full_address": "7130 Farley Vista",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291616,
+          33.929558
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "South Vermont Avenue",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "4037 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.28837,
+          33.928085
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 116th Place",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "9429 West 116th Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289211,
+          33.928087
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 116th Place",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "8124 West 116th Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291608,
+          33.928621
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "South Vermont Avenue",
+        "rules": "4 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "6234 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290232,
+          33.928479
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Century Freeway",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "5370 Century Freeway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.283237,
+          33.928714
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Cain Circles",
+        "rules": "4 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "8144 Cain Circles",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.28321,
+          33.92872
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Cain Circles",
+        "rules": "4 Parking Mon 9am-11am Except by Permit",
+        "full_address": "5403 Cain Circles",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291568,
+          33.921252
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "South Vermont Avenue",
+        "rules": "4 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "8695 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291569,
+          33.921243
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "South Vermont Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "5976 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.29099,
+          33.921123
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West 123rd Street",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 10am-12pm",
+        "full_address": "2362 West 123rd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.29067,
+          33.92112
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 123rd Street",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "6492 West 123rd Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.29156,
+          33.922437
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "South Vermont Avenue",
+        "rules": "2 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "7587 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291015,
+          33.92368
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West 120th Street",
+        "rules": "4 Parking Thu 8am-10am Except by Permit",
+        "full_address": "7963 West 120th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291541,
+          33.924285
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "South Vermont Avenue",
+        "rules": "No Parking \u2014 Street Cleaning East side Mon or Tue 8am-10am",
+        "full_address": "9727 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291533,
+          33.924616
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "South Vermont Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "4496 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.28927,
+          33.930639
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Menlo Avenue",
+        "rules": "No Parking \u2014 Street Cleaning North side Mon or Tue 8am-10am",
+        "full_address": "4446 Menlo Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290249,
+          33.930972
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Imperial Highway",
+        "rules": "2 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "2869 West Imperial Highway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290351,
+          33.930972
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Imperial Highway",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "3661 West Imperial Highway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287741,
+          33.930983
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "West Imperial Highway",
+        "rules": "1 Parking Wed 8am-10am Except by Permit",
+        "full_address": "1457 West Imperial Highway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288174,
+          33.93098
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West Imperial Highway",
+        "rules": "No Parking \u2014 Street Cleaning North side Thu or Fri 8am-10am",
+        "full_address": "4389 West Imperial Highway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288485,
+          33.930978
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West Imperial Highway",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "9747 West Imperial Highway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287697,
+          33.930983
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Imperial Highway",
+        "rules": "2 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "3259 West Imperial Highway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291612,
+          33.931177
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "South Vermont Avenue",
+        "rules": "4 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "3443 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291612,
+          33.931169
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "South Vermont Avenue",
+        "rules": "1 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "8557 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.29138,
+          33.930973
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "West Imperial Highway",
+        "rules": "1 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "2104 West Imperial Highway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291374,
+          33.930973
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "West Imperial Highway",
+        "rules": "1 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "1110 West Imperial Highway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291591,
+          33.926298
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "South Vermont Avenue",
+        "rules": "4 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "6475 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290117,
+          33.918074
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West 126th Street",
+        "rules": "4 Parking Wed 7am-9am Except by Permit",
+        "full_address": "7999 West 126th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.29061,
+          33.917905
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West 126th Street",
+        "rules": "4 Parking Thu 9am-11am Except by Permit",
+        "full_address": "2488 West 126th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291574,
+          33.918005
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "South Vermont Avenue",
+        "rules": "4 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "9179 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291574,
+          33.918098
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "South Vermont Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9732 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291589,
+          33.927645
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "South Vermont Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "6622 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290141,
+          33.92733
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West 117th Street",
+        "rules": "4 Parking Wed 9am-11am Except by Permit",
+        "full_address": "8237 West 117th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.2916,
+          33.933073
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "South Vermont Avenue",
+        "rules": "1 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "8921 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289859,
+          33.933368
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "West 112th Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "5019 West 112th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290151,
+          33.933367
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 112th Street",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "3638 West 112th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287479,
+          33.933374
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 112th Street",
+        "rules": "2 Parking Mon 8am-10am Except by Permit",
+        "full_address": "4833 West 112th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287634,
+          33.933374
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "West 112th Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "6021 West 112th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289402,
+          33.932675
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Southwest Boulevard",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "4794 Southwest Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289355,
+          33.932712
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Southwest Boulevard",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "3209 Southwest Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288147,
+          33.932204
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 113th Street",
+        "rules": "2 Parking Tue 9am-11am Except by Permit",
+        "full_address": "3043 West 113th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288549,
+          33.932206
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West 113th Street",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "238 West 113th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290508,
+          33.931801
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Southwest Boulevard",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 10am-12pm",
+        "full_address": "9928 Southwest Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289118,
+          33.932901
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Southwest Boulevard",
+        "rules": "4 Parking Fri 9am-11am Except by Permit",
+        "full_address": "1101 Southwest Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288008,
+          33.932203
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "West 113th Street",
+        "rules": "1 Parking Thu 9am-11am Except by Permit",
+        "full_address": "353 West 113th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288164,
+          33.932204
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West 113th Street",
+        "rules": "2 Parking Tue 8am-10am Except by Permit",
+        "full_address": "9794 West 113th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289274,
+          33.92756
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Menlo Avenue",
+        "rules": "4 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "3274 Menlo Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291596,
+          33.935653
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "South Vermont Avenue",
+        "rules": "4 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "1822 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291597,
+          33.935603
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "South Vermont Avenue",
+        "rules": "4 Parking Tue 9am-11am Except by Permit",
+        "full_address": "8130 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288342,
+          33.934603
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West 111th Street",
+        "rules": "4 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "3099 West 111th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287764,
+          33.922461
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West Athens Boulevard",
+        "rules": "4 Parking Thu 9am-11am Except by Permit",
+        "full_address": "8805 West Athens Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287769,
+          33.922462
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Athens Boulevard",
+        "rules": "2 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "551 West Athens Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290083,
+          33.923198
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Ainsworth Street",
+        "rules": "No Parking \u2014 Street Cleaning West side Mon or Tue 8am-10am",
+        "full_address": "2153 Ainsworth Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290083,
+          33.923186
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Ainsworth Street",
+        "rules": "4 Parking Mon 7am-9am Except by Permit",
+        "full_address": "3365 Ainsworth Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290568,
+          33.923284
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "West Athens Boulevard",
+        "rules": "1 Parking Mon 9am-11am Except by Permit",
+        "full_address": "6387 West Athens Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.29061,
+          33.923299
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West Athens Boulevard",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "9752 West Athens Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291251,
+          33.931154
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Tina Creek",
+        "rules": "4 Parking Tue 9am-11am Except by Permit",
+        "full_address": "3015 Tina Creek",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291219,
+          33.931212
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Tina Creek",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "231 Tina Creek",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290529,
+          33.930972
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Imperial Highway",
+        "rules": "2 Parking Tue 9am-11am Except by Permit",
+        "full_address": "8550 West Imperial Highway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290271,
+          33.930972
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West Imperial Highway",
+        "rules": "4 Parking Fri 8am-10am Except by Permit",
+        "full_address": "6584 West Imperial Highway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291431,
+          33.930973
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Imperial Highway",
+        "rules": "2 Parking Wed 8am-10am Except by Permit",
+        "full_address": "8987 West Imperial Highway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.28755,
+          33.918143
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Laconia Place",
+        "rules": "2 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "1184 Laconia Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287662,
+          33.91815
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Laconia Place",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "2404 Laconia Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291605,
+          33.931774
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "South Vermont Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4071 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290889,
+          33.930061
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West 115th Street",
+        "rules": "No Parking \u2014 Street Cleaning West side Thu or Fri 8am-10am",
+        "full_address": "5305 West 115th Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291617,
+          33.930531
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "South Vermont Avenue",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 8am-10am",
+        "full_address": "8907 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287312,
+          33.928326
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Hines Road",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9731 Hines Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288642,
+          33.928386
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Hines Road",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 10am-12pm",
+        "full_address": "9752 Hines Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.286559,
+          33.928478
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Century Freeway",
+        "rules": "2 Parking Mon 9am-11am Except by Permit",
+        "full_address": "3533 Century Freeway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291607,
+          33.937206
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "South Vermont Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "2018 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.29157,
+          33.920679
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "South Vermont Avenue",
+        "rules": "No Parking \u2014 Street Cleaning South side Tue or Wed 8am-10am",
+        "full_address": "6145 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291578,
+          33.918986
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "South Vermont Avenue",
+        "rules": "1 Parking Fri 8am-10am Except by Permit",
+        "full_address": "2770 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291578,
+          33.919043
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "South Vermont Avenue",
+        "rules": "1 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "1889 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291578,
+          33.919459
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "South Vermont Avenue",
+        "rules": "No Parking \u2014 Street Cleaning South side Tue or Wed 10am-12pm",
+        "full_address": "5447 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291578,
+          33.919378
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "South Vermont Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "9175 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291568,
+          33.921599
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "South Vermont Avenue",
+        "rules": "No Parking \u2014 Street Cleaning West side Wed or Thu 10am-12pm",
+        "full_address": "3221 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291572,
+          33.91991
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "South Vermont Avenue",
+        "rules": "4 Parking Wed 8am-10am Except by Permit",
+        "full_address": "8783 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288518,
+          33.922633
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Hill Mountain",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "4016 Hill Mountain",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288517,
+          33.922634
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Hill Mountain",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 8am-10am",
+        "full_address": "8912 Hill Mountain",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289028,
+          33.922887
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "West Athens Boulevard",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "3972 West Athens Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289319,
+          33.922985
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West Athens Boulevard",
+        "rules": "No Parking \u2014 Street Cleaning South side Mon or Tue 10am-12pm",
+        "full_address": "8079 West Athens Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287791,
+          33.922334
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West Athens Boulevard",
+        "rules": "4 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "9007 West Athens Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287964,
+          33.922393
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West Athens Boulevard",
+        "rules": "No Parking \u2014 Street Cleaning North side Wed or Thu 8am-10am",
+        "full_address": "8074 West Athens Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288513,
+          33.922643
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Miller Freeway",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "1879 Miller Freeway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291559,
+          33.923392
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "South Vermont Avenue",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "3632 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.29156,
+          33.923252
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "South Vermont Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "9794 South Vermont Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.280553,
+          33.931142
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Stephanie Lane",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5639 Stephanie Lane",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    }
+  ]
+}

@@ -1,0 +1,1377 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.278646,
+          34.2381
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Elmhurst Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9098 Elmhurst Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.278731,
+          34.238166
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Elmhurst Drive",
+        "rules": "No Parking \u2014 Street Cleaning West side Thu or Fri 10am-12pm",
+        "full_address": "7101 Elmhurst Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.270078,
+          34.236913
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Hamilton Drive",
+        "rules": "2 Parking Thu 9am-11am Except by Permit",
+        "full_address": "7951 Hamilton Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.270178,
+          34.236974
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Hamilton Drive",
+        "rules": "No Parking \u2014 Street Cleaning West side Mon or Tue 10am-12pm",
+        "full_address": "9662 Hamilton Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.270493,
+          34.2375
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Pali Avenue",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 10am-12pm",
+        "full_address": "2272 Pali Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.270497,
+          34.2376
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Pali Avenue",
+        "rules": "No Parking \u2014 Street Cleaning East side Tue or Wed 10am-12pm",
+        "full_address": "1957 Pali Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.270511,
+          34.23718
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Pali Avenue",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "2709 Pali Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.270524,
+          34.237166
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Pali Avenue",
+        "rules": "2 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "4009 Pali Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.270035,
+          34.236887
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Hamilton Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6889 Hamilton Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.272301,
+          34.239118
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Tujunga Canyon Boulevard",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "6068 Tujunga Canyon Boulevard",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.276041,
+          34.237895
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "La Shell Drive",
+        "rules": "4 Parking Mon 7am-9am Except by Permit",
+        "full_address": "7640 La Shell Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.27699,
+          34.237636
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Scotmont Drive",
+        "rules": "1 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "5152 Scotmont Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.277158,
+          34.237862
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Scotmont Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "2414 Scotmont Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.277652,
+          34.23811
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Elmhurst Drive",
+        "rules": "2 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "7315 Elmhurst Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.277652,
+          34.23811
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Elmhurst Drive",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "5988 Elmhurst Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.277897,
+          34.237413
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Cathwell Lane",
+        "rules": "1 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "1420 Cathwell Lane",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.278546,
+          34.238068
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Elmhurst Drive",
+        "rules": "4 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "6894 Elmhurst Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.277715,
+          34.23806
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Elmhurst Drive",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "2180 Elmhurst Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.277697,
+          34.23807
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Elmhurst Drive",
+        "rules": "No Parking \u2014 Street Cleaning West side Thu or Fri 10am-12pm",
+        "full_address": "3338 Elmhurst Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.277902,
+          34.23739
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Cathwell Lane",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "2729 Cathwell Lane",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.277908,
+          34.237362
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Cathwell Lane",
+        "rules": "1 Parking Thu 7am-9am Except by Permit",
+        "full_address": "9984 Cathwell Lane",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.27051,
+          34.23565
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Tujunga Canyon Boulevard",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "4538 Tujunga Canyon Boulevard",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.269558,
+          34.233383
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Honolulu Avenue",
+        "rules": "4 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "5803 Honolulu Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.269644,
+          34.233437
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Honolulu Avenue",
+        "rules": "No Parking \u2014 Street Cleaning West side Thu or Fri 10am-12pm",
+        "full_address": "1857 Honolulu Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.276728,
+          34.234029
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5822 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287774,
+          34.235315
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 10am-12pm",
+        "full_address": "3316 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.28325,
+          34.23795
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Crystal View Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "7432 Crystal View Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.269326,
+          34.238285
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Creemore Drive",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "8548 Creemore Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.267883,
+          34.232084
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "David Camp",
+        "rules": "2 Parking Tue 9am-11am Except by Permit",
+        "full_address": "8082 David Camp",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.267916,
+          34.23234
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Honolulu Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "8291 Honolulu Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.270507,
+          34.238253
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Pali Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "1735 Pali Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.270493,
+          34.237479
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Pali Avenue",
+        "rules": "1 Parking Mon 8am-10am Except by Permit",
+        "full_address": "4808 Pali Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.269966,
+          34.237764
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Harman Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "7054 Harman Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.276402,
+          34.238006
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "La Shell Drive",
+        "rules": "4 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "5899 La Shell Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.277067,
+          34.237747
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Scotmont Drive",
+        "rules": "4 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "1551 Scotmont Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.276945,
+          34.237442
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Scotmont Drive",
+        "rules": "1 Parking Mon 7am-9am Except by Permit",
+        "full_address": "8479 Scotmont Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.270131,
+          34.237866
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Harman Drive",
+        "rules": "2 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "6868 Harman Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.270205,
+          34.237912
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Harman Drive",
+        "rules": "2 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "2860 Harman Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.28321,
+          34.23804
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Crystal View Drive",
+        "rules": "4 Parking Wed 7am-9am Except by Permit",
+        "full_address": "7791 Crystal View Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287626,
+          34.235244
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Jones Bypass",
+        "rules": "4 Parking Thu 7am-9am Except by Permit",
+        "full_address": "5273 Jones Bypass",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287686,
+          34.235253
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Jones Bypass",
+        "rules": "2 Parking Mon 9am-11am Except by Permit",
+        "full_address": "7507 Jones Bypass",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289051,
+          34.2346
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Foothill Freeway",
+        "rules": "4 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "6084 Foothill Freeway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.269038,
+          34.233061
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Honolulu Avenue",
+        "rules": "1 Parking Thu 8am-10am Except by Permit",
+        "full_address": "5317 Honolulu Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.267764,
+          34.232242
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Honolulu Avenue",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "198 Honolulu Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.2681,
+          34.232216
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Justin Expressway",
+        "rules": "No Parking \u2014 Street Cleaning East side Fri or Mon 10am-12pm",
+        "full_address": "7063 Justin Expressway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.268107,
+          34.232198
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Justin Expressway",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4454 Justin Expressway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.271773,
+          34.232669
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Sosa Turnpike",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "5342 Sosa Turnpike",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.280294,
+          34.234435
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Foothill Freeway",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "3909 Foothill Freeway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.279424,
+          34.234286
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Foothill Freeway",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9574 Foothill Freeway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.286009,
+          34.234584
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Jeffrey Prairie",
+        "rules": "4 Parking Tue 9am-11am Except by Permit",
+        "full_address": "4810 Jeffrey Prairie",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287118,
+          34.234551
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Foothill Freeway",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "3897 Foothill Freeway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.270543,
+          34.237147
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Pali Avenue",
+        "rules": "2 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "5297 Pali Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.270512,
+          34.237179
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Pali Avenue",
+        "rules": "No Parking \u2014 Street Cleaning North side Thu or Fri 10am-12pm",
+        "full_address": "2684 Pali Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.271807,
+          34.238535
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Tujunga Canyon Boulevard",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "2658 Tujunga Canyon Boulevard",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.270495,
+          34.236113
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Tujunga Canyon Boulevard",
+        "rules": "4 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "6481 Tujunga Canyon Boulevard",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.270496,
+          34.235968
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Tujunga Canyon Boulevard",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "189 Tujunga Canyon Boulevard",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.270884,
+          34.23686
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Anthony Highway",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1736 Anthony Highway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.277323,
+          34.234138
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "4 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "3092 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.276466,
+          34.233981
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "1 Parking Thu 9am-11am Except by Permit",
+        "full_address": "9251 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.286515,
+          34.235157
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "9427 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.286329,
+          34.235053
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8648 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.270505,
+          34.238478
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Pali Avenue",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 10am-12pm",
+        "full_address": "5142 Pali Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.270504,
+          34.23849
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Pali Avenue",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 10am-12pm",
+        "full_address": "5306 Pali Avenue",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.26971,
+          34.238527
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Creemore Drive",
+        "rules": "4 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "7189 Creemore Drive",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.273241,
+          34.23267
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Foothill Freeway",
+        "rules": "4 Parking Thu 8am-10am Except by Permit",
+        "full_address": "3642 Foothill Freeway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.27741,
+          34.233615
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Foothill Freeway",
+        "rules": "2 Parking Mon 8am-10am Except by Permit",
+        "full_address": "1706 Foothill Freeway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288043,
+          34.234285
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Megan Crossroad",
+        "rules": "1 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "3009 Megan Crossroad",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.270857,
+          34.236888
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Thomas Land",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "3510 Thomas Land",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    }
+  ]
+}

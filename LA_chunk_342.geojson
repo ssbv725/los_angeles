@@ -1,0 +1,772 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.28763,
+          34.23529
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "No Parking \u2014 Street Cleaning East side Wed or Thu 10am-12pm",
+        "full_address": "8689 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288585,
+          34.235541
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Jessica Locks",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "7470 Jessica Locks",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.308444,
+          34.240385
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Foothill Freeway",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "5209 Foothill Freeway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287897,
+          34.235285
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Brittany Row",
+        "rules": "1 Parking Fri 8am-10am Except by Permit",
+        "full_address": "8428 Brittany Row",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.287848,
+          34.235278
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Brittany Row",
+        "rules": "No Parking \u2014 Street Cleaning South side Tue or Wed 10am-12pm",
+        "full_address": "3900 Brittany Row",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288363,
+          34.235199
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Michael Ranch",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9334 Michael Ranch",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288362,
+          34.235193
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Michael Ranch",
+        "rules": "4 Parking Fri 7am-9am Except by Permit",
+        "full_address": "2443 Michael Ranch",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.294218,
+          34.234574
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Barber Orchard",
+        "rules": "2 Parking Wed 8am-10am Except by Permit",
+        "full_address": "6174 Barber Orchard",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288478,
+          34.234521
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Foothill Freeway",
+        "rules": "4 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "4933 Foothill Freeway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289444,
+          34.234654
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Foothill Freeway",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "5664 Foothill Freeway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.31671,
+          34.242771
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Foothill Freeway",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "3277 Foothill Freeway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.30691,
+          34.239034
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Foothill Freeway",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "1736 Foothill Freeway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.286801,
+          34.234711
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Hobbs Roads",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "1344 Hobbs Roads",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.286274,
+          34.234621
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Hobbs Roads",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "4090 Hobbs Roads",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288739,
+          34.234771
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Foothill Freeway",
+        "rules": "No Parking \u2014 Street Cleaning South side Wed or Thu 10am-12pm",
+        "full_address": "9134 Foothill Freeway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.293786,
+          34.235029
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Foothill Freeway",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "9469 Foothill Freeway",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291705,
+          34.234034
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "2412 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.309876,
+          34.233371
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "4489 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.307326,
+          34.233519
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "1 Parking Thu 7am-9am Except by Permit",
+        "full_address": "769 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.286948,
+          34.235245
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8162 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.292095,
+          34.233949
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4528 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291946,
+          34.234018
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "4 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "8204 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289036,
+          34.235559
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "9696 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288986,
+          34.235564
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "161 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.292985,
+          34.235221
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Jonathan Park",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "6131 Jonathan Park",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290441,
+          34.235144
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "Permit Parking Only \u2014 Zone 55 (6pm\u20138am, daily)",
+        "full_address": "912 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289972,
+          34.235367
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "4 Parking Tue 9am-11am Except by Permit",
+        "full_address": "986 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290166,
+          34.235076
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Lindsey Prairie",
+        "rules": "No Parking \u2014 Street Cleaning West side Wed or Thu 10am-12pm",
+        "full_address": "4243 Lindsey Prairie",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.289935,
+          34.235058
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Lindsey Prairie",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "7037 Lindsey Prairie",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288932,
+          34.235453
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "1056 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.291175,
+          34.234574
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "2 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "1780 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.29096,
+          34.234695
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Cunningham Keys",
+        "rules": "1 Parking Thu 8am-10am Except by Permit",
+        "full_address": "7148 Cunningham Keys",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290964,
+          34.234673
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Cunningham Keys",
+        "rules": "4 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "8841 Cunningham Keys",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.288812,
+          34.234339
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Williams Keys",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "574 Williams Keys",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290346,
+          34.235071
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "2 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "5444 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.290581,
+          34.23491
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "4212 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.318378,
+          34.236369
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "La Tuna Canyon Road",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "6683 La Tuna Canyon Road",
+        "permit_zone": "Zone 3",
+        "permit_number": 55,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    }
+  ]
+}
