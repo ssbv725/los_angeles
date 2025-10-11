@@ -1,0 +1,7468 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.548475,
+          34.057253
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Turquesa Lane",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "583 Turquesa Lane",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.548475,
+          34.057042
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Turquesa Lane",
+        "rules": "4 Parking Mon 7am-9am Except by Permit",
+        "full_address": "7436 Turquesa Lane",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.549328,
+          34.058113
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Charmel Lane",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 10am-12pm",
+        "full_address": "1907 Charmel Lane",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.549376,
+          34.058134
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Charmel Lane",
+        "rules": "4 Parking Fri 8am-10am Except by Permit",
+        "full_address": "2787 Charmel Lane",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.546826,
+          34.058276
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Charmel Lane",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "4679 Charmel Lane",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.565411,
+          34.043401
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Tramonto Drive",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "5464 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.565529,
+          34.043349
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Tramonto Drive",
+        "rules": "1 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "2028 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.564796,
+          34.043987
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Tramonto Drive",
+        "rules": "4 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "7800 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.564924,
+          34.043932
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Tramonto Drive",
+        "rules": "1 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "5177 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.564508,
+          34.042902
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Vicino Way",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "7485 Vicino Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.565436,
+          34.04339
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Tramonto Drive",
+        "rules": "4 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "1789 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.5638,
+          34.042554
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Castellammare Drive",
+        "rules": "No Parking \u2014 Street Cleaning North side Thu or Fri 8am-10am",
+        "full_address": "6855 Castellammare Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.564829,
+          34.042421
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Castellammare Drive",
+        "rules": "1 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "4175 Castellammare Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.565997,
+          34.042059
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Porto Marina Way",
+        "rules": "1 Parking Fri 8am-10am Except by Permit",
+        "full_address": "3755 Porto Marina Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.55806,
+          34.041144
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Tramonto Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "4116 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.558305,
+          34.041236
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Tramonto Drive",
+        "rules": "4 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "7921 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.556385,
+          34.041998
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Tramonto Drive",
+        "rules": "No Parking \u2014 Street Cleaning East side Fri or Mon 8am-10am",
+        "full_address": "2881 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.556064,
+          34.040784
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Revello Drive",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "7441 Revello Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.557014,
+          34.040289
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Revello Drive",
+        "rules": "2 Parking Tue 8am-10am Except by Permit",
+        "full_address": "5917 Revello Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.559275,
+          34.041877
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Tramonto Drive",
+        "rules": "No Parking \u2014 Street Cleaning West side Wed or Thu 8am-10am",
+        "full_address": "9971 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.559237,
+          34.041872
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Tramonto Drive",
+        "rules": "1 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "2403 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.558394,
+          34.041326
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Tramonto Drive",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "7083 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.558331,
+          34.041255
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Tramonto Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9431 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.558696,
+          34.041949
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Coperto Drive",
+        "rules": "4 Parking Wed 8am-10am Except by Permit",
+        "full_address": "6755 Coperto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.559991,
+          34.04194
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Tramonto Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "6521 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.559091,
+          34.041838
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Tramonto Drive",
+        "rules": "No Parking \u2014 Street Cleaning South side Mon or Tue 10am-12pm",
+        "full_address": "8826 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.559325,
+          34.041881
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Tramonto Drive",
+        "rules": "4 Parking Fri 9am-11am Except by Permit",
+        "full_address": "9682 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.559356,
+          34.042856
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Quadro Vecchio Drive",
+        "rules": "No Parking \u2014 Street Cleaning East side Fri or Mon 8am-10am",
+        "full_address": "8684 Quadro Vecchio Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.55988,
+          34.04193
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Tramonto Drive",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "2269 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.559829,
+          34.041925
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Tramonto Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9300 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.560321,
+          34.042682
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Bellino Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "8269 Bellino Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.560351,
+          34.042849
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Bellino Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "5707 Bellino Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.560841,
+          34.042441
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Tramonto Drive",
+        "rules": "No Parking \u2014 Street Cleaning East side Fri or Mon 10am-12pm",
+        "full_address": "8186 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.560641,
+          34.042254
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Tramonto Drive",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "4816 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.561981,
+          34.042831
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Tramonto Drive",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "4719 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.561003,
+          34.042555
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Tramonto Drive",
+        "rules": "No Parking \u2014 Street Cleaning West side Mon or Tue 8am-10am",
+        "full_address": "8871 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.56079,
+          34.042393
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Tramonto Drive",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "9870 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.561439,
+          34.043312
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Notteargenta Road",
+        "rules": "1 Parking Mon 9am-11am Except by Permit",
+        "full_address": "4052 Notteargenta Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.563041,
+          34.042836
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Tramonto Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "828 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.563121,
+          34.04286
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Tramonto Drive",
+        "rules": "No Parking \u2014 Street Cleaning North side Wed or Thu 10am-12pm",
+        "full_address": "7433 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.561933,
+          34.04282
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Tramonto Drive",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "3535 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.562121,
+          34.042838
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Tramonto Drive",
+        "rules": "4 Parking Mon 7am-9am Except by Permit",
+        "full_address": "4756 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.562304,
+          34.043916
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Tranquillo Road",
+        "rules": "No Parking \u2014 Street Cleaning West side Thu or Fri 8am-10am",
+        "full_address": "4586 Tranquillo Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.562341,
+          34.043761
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Tranquillo Road",
+        "rules": "4 Parking Tue 8am-10am Except by Permit",
+        "full_address": "3281 Tranquillo Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.564113,
+          34.043376
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Tramonto Drive",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "1727 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.564059,
+          34.043333
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Tramonto Drive",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "4740 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.56325,
+          34.042899
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Tramonto Drive",
+        "rules": "2 Parking Tue 9am-11am Except by Permit",
+        "full_address": "3286 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.563133,
+          34.042864
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Tramonto Drive",
+        "rules": "1 Parking Thu 7am-9am Except by Permit",
+        "full_address": "5326 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.564635,
+          34.042902
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Vicino Way",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "1344 Vicino Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.564821,
+          34.043006
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Vicino Way",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "1075 Vicino Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.563061,
+          34.044281
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Monte Grigo Drive",
+        "rules": "No Parking \u2014 Street Cleaning East side Wed or Thu 10am-12pm",
+        "full_address": "2176 Monte Grigo Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.555411,
+          34.041972
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Tramonto Drive",
+        "rules": "4 Parking Tue 9am-11am Except by Permit",
+        "full_address": "660 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.559059,
+          34.045223
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Los Liones Drive",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "4757 Los Liones Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.558676,
+          34.044867
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Los Liones Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "5151 Los Liones Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.554629,
+          34.041938
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Los Liones Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5252 Los Liones Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.547793,
+          34.046788
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Lachman Lane",
+        "rules": "No Parking \u2014 Street Cleaning South side Mon or Tue 8am-10am",
+        "full_address": "8543 Lachman Lane",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.548247,
+          34.053707
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Jacon Way",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "8708 Jacon Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.547574,
+          34.051995
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "El Oro Lane",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 8am-10am",
+        "full_address": "7789 El Oro Lane",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.547605,
+          34.051671
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "El Oro Lane",
+        "rules": "4 Parking Wed 9am-11am Except by Permit",
+        "full_address": "3677 El Oro Lane",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.548166,
+          34.053599
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Jacon Way",
+        "rules": "2 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "7361 Jacon Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.558713,
+          34.041886
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Coperto Drive",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "4053 Coperto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.558802,
+          34.040253
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Posetano Road",
+        "rules": "4 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "7295 Posetano Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.558908,
+          34.040258
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Posetano Road",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "6269 Posetano Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.557544,
+          34.039723
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Posetano Road",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "1591 Posetano Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.558358,
+          34.040106
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Stretto Way",
+        "rules": "2 Parking Thu 9am-11am Except by Permit",
+        "full_address": "632 Stretto Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.561146,
+          34.044662
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Sabbiadoro Way",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "7592 Sabbiadoro Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.561438,
+          34.043465
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Notteargenta Road",
+        "rules": "2 Parking Tue 8am-10am Except by Permit",
+        "full_address": "8636 Notteargenta Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.561917,
+          34.044516
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Sabbiadoro Way",
+        "rules": "4 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "4361 Sabbiadoro Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.561905,
+          34.044515
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Sabbiadoro Way",
+        "rules": "2 Parking Fri 9am-11am Except by Permit",
+        "full_address": "436 Sabbiadoro Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.561109,
+          34.044671
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Sabbiadoro Way",
+        "rules": "4 Parking Wed 7am-9am Except by Permit",
+        "full_address": "7145 Sabbiadoro Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.560664,
+          34.044446
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Bellino Drive",
+        "rules": "4 Parking Thu 7am-9am Except by Permit",
+        "full_address": "8757 Bellino Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.560645,
+          34.04436
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Bellino Drive",
+        "rules": "4 Parking Thu 8am-10am Except by Permit",
+        "full_address": "1293 Bellino Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.561586,
+          34.045354
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Bellino Drive",
+        "rules": "2 Parking Wed 8am-10am Except by Permit",
+        "full_address": "5754 Bellino Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.562471,
+          34.04483
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Sabbiadoro Way",
+        "rules": "No Parking \u2014 Street Cleaning East side Tue or Wed 8am-10am",
+        "full_address": "2312 Sabbiadoro Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.561666,
+          34.044532
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Sabbiadoro Way",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5165 Sabbiadoro Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.561797,
+          34.045281
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Bellino Drive",
+        "rules": "4 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "3640 Bellino Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.56233,
+          34.043807
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Tranquillo Road",
+        "rules": "2 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "8206 Tranquillo Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.562694,
+          34.045019
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Monte Grigo Drive",
+        "rules": "1 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "5797 Monte Grigo Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.562694,
+          34.045019
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Monte Grigo Drive",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "8466 Monte Grigo Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.562494,
+          34.044847
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Sabbiadoro Way",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 8am-10am",
+        "full_address": "4347 Sabbiadoro Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.562485,
+          34.044841
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Sabbiadoro Way",
+        "rules": "No Parking \u2014 Street Cleaning North side Mon or Tue 8am-10am",
+        "full_address": "4487 Sabbiadoro Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.563035,
+          34.044333
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Monte Grigo Drive",
+        "rules": "2 Parking Tue 8am-10am Except by Permit",
+        "full_address": "5043 Monte Grigo Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.56322,
+          34.04396
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Monte Grigo Drive",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "4208 Monte Grigo Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.547734,
+          34.043238
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Livorno Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "2161 Livorno Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.548204,
+          34.04307
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Livorno Drive",
+        "rules": "No Parking \u2014 Street Cleaning South side Tue or Wed 8am-10am",
+        "full_address": "6422 Livorno Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.547836,
+          34.043201
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Livorno Drive",
+        "rules": "4 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "9358 Livorno Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.550671,
+          34.042577
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Bollinger Drive",
+        "rules": "2 Parking Thu 9am-11am Except by Permit",
+        "full_address": "8842 Bollinger Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.550497,
+          34.041812
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Bollinger Drive",
+        "rules": "4 Parking Thu 8am-10am Except by Permit",
+        "full_address": "8341 Bollinger Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.548819,
+          34.043394
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Marquez Avenue",
+        "rules": "No Parking \u2014 Street Cleaning North side Wed or Thu 10am-12pm",
+        "full_address": "385 Marquez Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.549184,
+          34.042355
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Marquez Avenue",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "1854 Marquez Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.549239,
+          34.042277
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Marquez Avenue",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "5658 Marquez Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.560663,
+          34.044439
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Bellino Drive",
+        "rules": "No Parking \u2014 Street Cleaning North side Wed or Thu 10am-12pm",
+        "full_address": "8941 Bellino Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.560393,
+          34.04308
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Bellino Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "3787 Bellino Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.560426,
+          34.043265
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Bellino Drive",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "1799 Bellino Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.559468,
+          34.043112
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Quadro Vecchio Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8447 Quadro Vecchio Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.547755,
+          34.044094
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Bollinger Drive",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "373 Bollinger Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.548267,
+          34.043913
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Bollinger Drive",
+        "rules": "4 Parking Tue 9am-11am Except by Permit",
+        "full_address": "4261 Bollinger Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.54759,
+          34.044157
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Bollinger Drive",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "7379 Bollinger Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.548219,
+          34.04393
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Bollinger Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "5971 Bollinger Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.548662,
+          34.044385
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Marquez Avenue",
+        "rules": "4 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "8181 Marquez Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.54854,
+          34.044513
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Marquez Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "2960 Marquez Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.550505,
+          34.04181
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Livorno Drive",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "1077 Livorno Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.550969,
+          34.04173
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Livorno Drive",
+        "rules": "2 Parking Wed 8am-10am Except by Permit",
+        "full_address": "8817 Livorno Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.548852,
+          34.043173
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Marquez Avenue",
+        "rules": "No Parking \u2014 Street Cleaning West side Fri or Mon 10am-12pm",
+        "full_address": "6049 Marquez Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.54927,
+          34.047581
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Via Santa Ynez",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5976 Via Santa Ynez",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.548207,
+          34.046973
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Lachman Lane",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "2776 Lachman Lane",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.548017,
+          34.046802
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Lachman Lane",
+        "rules": "No Parking \u2014 Street Cleaning South side Mon or Tue 10am-12pm",
+        "full_address": "2125 Lachman Lane",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.549758,
+          34.046976
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Dulce Ynez Lane",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "4464 Dulce Ynez Lane",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.549632,
+          34.047077
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Dulce Ynez Lane",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 8am-10am",
+        "full_address": "8409 Dulce Ynez Lane",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.550174,
+          34.048257
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Via Santa Ynez",
+        "rules": "4 Parking Mon 7am-9am Except by Permit",
+        "full_address": "5896 Via Santa Ynez",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.5502,
+          34.048323
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Via Santa Ynez",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5556 Via Santa Ynez",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.549287,
+          34.047584
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Via Santa Ynez",
+        "rules": "2 Parking Tue 9am-11am Except by Permit",
+        "full_address": "8265 Via Santa Ynez",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.549407,
+          34.047602
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Via Santa Ynez",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "4989 Via Santa Ynez",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.550158,
+          34.047583
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Donna Ynez Lane",
+        "rules": "4 Parking Fri 8am-10am Except by Permit",
+        "full_address": "7645 Donna Ynez Lane",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.550229,
+          34.048437
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Via Santa Ynez",
+        "rules": "2 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "8550 Via Santa Ynez",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.550224,
+          34.04841
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Via Santa Ynez",
+        "rules": "2 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "9910 Via Santa Ynez",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.547394,
+          34.045666
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Marquez Avenue",
+        "rules": "4 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "4988 Marquez Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.548633,
+          34.044415
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Marquez Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "1401 Marquez Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.548618,
+          34.044431
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Marquez Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "605 Marquez Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.547734,
+          34.045327
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Marquez Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "242 Marquez Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.547418,
+          34.045107
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Edgar Street",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 8am-10am",
+        "full_address": "3725 Edgar Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.546814,
+          34.045322
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Edgar Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "4508 Edgar Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.558311,
+          34.03997
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Stretto Way",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "1069 Stretto Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.558311,
+          34.039983
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Stretto Way",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "740 Stretto Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.555882,
+          34.039411
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Castellammare Drive",
+        "rules": "2 Parking Tue 8am-10am Except by Permit",
+        "full_address": "615 Castellammare Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.556032,
+          34.039343
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Castellammare Drive",
+        "rules": "4 Parking Mon 9am-11am Except by Permit",
+        "full_address": "1365 Castellammare Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.558761,
+          34.039917
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Castellammare Drive",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "9913 Castellammare Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.558457,
+          34.039773
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Castellammare Drive",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "3358 Castellammare Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.554214,
+          34.04679
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Lucero Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "474 Lucero Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.554187,
+          34.046764
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Lucero Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "5456 Lucero Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.553678,
+          34.046271
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Lucero Place",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "7105 Lucero Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.553761,
+          34.046582
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Lucero Place",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4681 Lucero Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.554606,
+          34.046086
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Lucero Avenue",
+        "rules": "4 Parking Mon 9am-11am Except by Permit",
+        "full_address": "758 Lucero Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.554742,
+          34.046093
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Lucero Avenue",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "2077 Lucero Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.549284,
+          34.048721
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Enchanted Way",
+        "rules": "2 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "9969 Enchanted Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.548498,
+          34.048522
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Enchanted Way",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "6646 Enchanted Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.548846,
+          34.05109
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Enchanted Way",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "9596 Enchanted Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.548853,
+          34.051133
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Enchanted Way",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "6379 Enchanted Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.548593,
+          34.048451
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Enchanted Way",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "6581 Enchanted Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.549281,
+          34.048913
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Enchanted Way",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "820 Enchanted Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.547946,
+          34.050989
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "El Oro Lane",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "4605 El Oro Lane",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.548629,
+          34.051519
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Enchanted Place",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "9747 Enchanted Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.549074,
+          34.051783
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Enchanted Way",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "1890 Enchanted Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.549076,
+          34.052006
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Enchanted Way",
+        "rules": "4 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "6423 Enchanted Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.548848,
+          34.051106
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Enchanted Way",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "5651 Enchanted Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.548927,
+          34.054042
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Enchanted Way",
+        "rules": "No Parking \u2014 Street Cleaning East side Wed or Thu 8am-10am",
+        "full_address": "2981 Enchanted Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.54913,
+          34.054546
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Enchanted Way",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "4488 Enchanted Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.54907,
+          34.051763
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Enchanted Way",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "5031 Enchanted Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.548691,
+          34.052325
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Scenic Place",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "4643 Scenic Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.548706,
+          34.052325
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Scenic Place",
+        "rules": "1 Parking Mon 7am-9am Except by Permit",
+        "full_address": "6918 Scenic Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.548894,
+          34.053841
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Enchanted Way",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "1757 Enchanted Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.546603,
+          34.058432
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Charmel Lane",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "7185 Charmel Lane",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.55475,
+          34.041983
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Los Liones Drive",
+        "rules": "2 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "6322 Los Liones Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.554726,
+          34.041973
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Los Liones Drive",
+        "rules": "2 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "1384 Los Liones Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.554014,
+          34.042323
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West Sunset Boulevard",
+        "rules": "4 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "2875 West Sunset Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.55403,
+          34.042151
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Sunset Boulevard",
+        "rules": "2 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "7549 West Sunset Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.553681,
+          34.040676
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Sunset Boulevard",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "2817 West Sunset Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.553985,
+          34.04018
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "West Sunset Boulevard",
+        "rules": "1 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "147 West Sunset Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.557826,
+          34.050384
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Paseo Miramar",
+        "rules": "1 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "6938 Paseo Miramar",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.5577,
+          34.049933
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Paseo Miramar",
+        "rules": "No Parking \u2014 Street Cleaning South side Wed or Thu 8am-10am",
+        "full_address": "9959 Paseo Miramar",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.557033,
+          34.048727
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Paseo Miramar",
+        "rules": "2 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "8715 Paseo Miramar",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.557399,
+          34.049533
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Alondra Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "7880 Alondra Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.547453,
+          34.042416
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West Sunset Boulevard",
+        "rules": "4 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "132 West Sunset Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.54923,
+          34.041764
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West Sunset Boulevard",
+        "rules": "4 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "9761 West Sunset Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.549216,
+          34.041769
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "West Sunset Boulevard",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "3256 West Sunset Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.548935,
+          34.041472
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Marquez Place",
+        "rules": "4 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "4347 Marquez Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.548921,
+          34.041464
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Marquez Place",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "8347 Marquez Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.547602,
+          34.042363
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West Sunset Boulevard",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "5144 West Sunset Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.547861,
+          34.042268
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Sunset Boulevard",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "718 West Sunset Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.552944,
+          34.043882
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "West Sunset Boulevard",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5033 West Sunset Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.553842,
+          34.04275
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West Sunset Boulevard",
+        "rules": "No Parking \u2014 Street Cleaning South side Tue or Wed 10am-12pm",
+        "full_address": "7456 West Sunset Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.553821,
+          34.042784
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "West Sunset Boulevard",
+        "rules": "1 Parking Wed 8am-10am Except by Permit",
+        "full_address": "8113 West Sunset Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.554179,
+          34.042856
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Paseo Miramar",
+        "rules": "2 Parking Fri 9am-11am Except by Permit",
+        "full_address": "6460 Paseo Miramar",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.556083,
+          34.039321
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Castellammare Drive",
+        "rules": "4 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "5141 Castellammare Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.556255,
+          34.039236
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Castellammare Drive",
+        "rules": "4 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "6028 Castellammare Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.555308,
+          34.039002
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West Sunset Boulevard",
+        "rules": "No Parking \u2014 Street Cleaning East side Mon or Tue 8am-10am",
+        "full_address": "3988 West Sunset Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.553649,
+          34.041014
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "West Sunset Boulevard",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9762 West Sunset Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.552401,
+          34.046845
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Jackson Motorway",
+        "rules": "1 Parking Mon 7am-9am Except by Permit",
+        "full_address": "6471 Jackson Motorway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.552417,
+          34.046838
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Jackson Motorway",
+        "rules": "2 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "9002 Jackson Motorway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.552589,
+          34.046757
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Flores Coves",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "5388 Flores Coves",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.55256,
+          34.046771
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Flores Coves",
+        "rules": "1 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "4008 Flores Coves",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.552619,
+          34.049134
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Palisades Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "2931 Palisades Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.549094,
+          34.058013
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Charmel Lane",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "4413 Charmel Lane",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.551039,
+          34.057029
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Vistagrande Drive",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "2507 Vistagrande Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.547535,
+          34.045066
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Edgar Street",
+        "rules": "No Parking \u2014 Street Cleaning East side Tue or Wed 10am-12pm",
+        "full_address": "6614 Edgar Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.547183,
+          34.045191
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Edgar Street",
+        "rules": "4 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "5023 Edgar Street",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.554448,
+          34.044223
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Via Nicolas",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "5357 Via Nicolas",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.554493,
+          34.044279
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Via Nicolas",
+        "rules": "No Parking \u2014 Street Cleaning West side Fri or Mon 8am-10am",
+        "full_address": "2060 Via Nicolas",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.555976,
+          34.045603
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Paseo Miramar",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 10am-12pm",
+        "full_address": "2902 Paseo Miramar",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.557138,
+          34.045117
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Paseo Miramar",
+        "rules": "1 Parking Fri 7am-9am Except by Permit",
+        "full_address": "9178 Paseo Miramar",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.555389,
+          34.044651
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Paseo Miramar",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "7734 Paseo Miramar",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.548759,
+          34.052322
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Scenic Place",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "2895 Scenic Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.548747,
+          34.052323
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Scenic Place",
+        "rules": "4 Parking Tue 8am-10am Except by Permit",
+        "full_address": "5224 Scenic Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.551013,
+          34.057367
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Vistagrande Drive",
+        "rules": "4 Parking Wed 9am-11am Except by Permit",
+        "full_address": "9048 Vistagrande Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.556109,
+          34.043798
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Via Florence",
+        "rules": "No Parking \u2014 Street Cleaning West side Fri or Mon 10am-12pm",
+        "full_address": "2647 Via Florence",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.556527,
+          34.04388
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Via Florence",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "9156 Via Florence",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.555245,
+          34.044582
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Paseo Miramar",
+        "rules": "4 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "6799 Paseo Miramar",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.555357,
+          34.043214
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Paseo Miramar",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "4793 Paseo Miramar",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.55532,
+          34.04311
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Paseo Miramar",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 8am-10am",
+        "full_address": "6517 Paseo Miramar",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.55688,
+          34.044258
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Via Florence",
+        "rules": "No Parking \u2014 Street Cleaning West side Mon or Tue 10am-12pm",
+        "full_address": "8539 Via Florence",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.556313,
+          34.043811
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Via Florence",
+        "rules": "4 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "1402 Via Florence",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.556391,
+          34.044376
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Via Maria",
+        "rules": "No Parking \u2014 Street Cleaning West side Fri or Mon 10am-12pm",
+        "full_address": "9241 Via Maria",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.556842,
+          34.044228
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Via Florence",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "1052 Via Florence",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.556897,
+          34.044272
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Via Florence",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "4696 Via Florence",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.559174,
+          34.039621
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Pacific Coast Highway",
+        "rules": "4 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "1133 Pacific Coast Highway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.558908,
+          34.039518
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Pacific Coast Highway",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 10am-12pm",
+        "full_address": "454 Pacific Coast Highway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.562361,
+          34.040682
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Pacific Coast Highway",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "6294 Pacific Coast Highway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.56119,
+          34.040443
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Porto Marina Way",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "7646 Porto Marina Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.557817,
+          34.050512
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Paseo Miramar",
+        "rules": "2 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "2907 Paseo Miramar",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.561892,
+          34.041778
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Revello Drive",
+        "rules": "4 Parking Wed 7am-9am Except by Permit",
+        "full_address": "6254 Revello Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.561983,
+          34.041149
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Castellammare Drive",
+        "rules": "2 Parking Fri 9am-11am Except by Permit",
+        "full_address": "4896 Castellammare Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.56477,
+          34.042438
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Castellammare Drive",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "6536 Castellammare Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.563746,
+          34.042526
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Castellammare Drive",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "3942 Castellammare Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.557199,
+          34.046887
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Paseo Miramar",
+        "rules": "4 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "9826 Paseo Miramar",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.556779,
+          34.047437
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Resolano Drive",
+        "rules": "No Parking \u2014 Street Cleaning South side Wed or Thu 10am-12pm",
+        "full_address": "3124 Resolano Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.558503,
+          34.048925
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Resolano Drive",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "1358 Resolano Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.557439,
+          34.048378
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Paseo Miramar",
+        "rules": "4 Parking Mon 7am-9am Except by Permit",
+        "full_address": "2499 Paseo Miramar",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.557022,
+          34.048687
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Paseo Miramar",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "2272 Paseo Miramar",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.55608,
+          34.047812
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Resolano Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "1269 Resolano Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.556477,
+          34.047767
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Resolano Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "6495 Resolano Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.554645,
+          34.046079
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Lucero Avenue",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "6861 Lucero Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.554478,
+          34.046135
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Lucero Avenue",
+        "rules": "4 Parking Tue 7am-9am Except by Permit",
+        "full_address": "1502 Lucero Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.555956,
+          34.046731
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Paseo Miramar",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4793 Paseo Miramar",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.55594,
+          34.046643
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Paseo Miramar",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "7420 Paseo Miramar",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.55717,
+          34.045169
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Paseo Miramar",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "6114 Paseo Miramar",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.554145,
+          34.046721
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Lucero Avenue",
+        "rules": "No Parking \u2014 Street Cleaning South side Fri or Mon 10am-12pm",
+        "full_address": "2478 Lucero Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.550098,
+          34.046674
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Dulce Ynez Lane",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "2390 Dulce Ynez Lane",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.549796,
+          34.04694
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Dulce Ynez Lane",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8764 Dulce Ynez Lane",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.562691,
+          34.045025
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Monte Grigo Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5750 Monte Grigo Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.55538,
+          34.043279
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Paseo Miramar",
+        "rules": "4 Parking Fri 8am-10am Except by Permit",
+        "full_address": "1781 Paseo Miramar",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.555076,
+          34.042848
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Paseo Miramar",
+        "rules": "2 Parking Wed 8am-10am Except by Permit",
+        "full_address": "6957 Paseo Miramar",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.554187,
+          34.042736
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Paseo Miramar",
+        "rules": "No Parking \u2014 Street Cleaning East side Tue or Wed 8am-10am",
+        "full_address": "1699 Paseo Miramar",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.556725,
+          34.046812
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Paseo Miramar",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9899 Paseo Miramar",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.555955,
+          34.046728
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Paseo Miramar",
+        "rules": "1 Parking Thu 8am-10am Except by Permit",
+        "full_address": "3994 Paseo Miramar",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.555433,
+          34.046932
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Catalonia Avenue",
+        "rules": "No Parking \u2014 Street Cleaning South side Fri or Mon 10am-12pm",
+        "full_address": "5420 Catalonia Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.555553,
+          34.046921
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Catalonia Avenue",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 10am-12pm",
+        "full_address": "9709 Catalonia Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.561814,
+          34.040881
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Breve Way",
+        "rules": "1 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "7269 Breve Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.562882,
+          34.041527
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Porto Marina Way",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "2590 Porto Marina Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.562718,
+          34.04141
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Porto Marina Way",
+        "rules": "2 Parking Wed 8am-10am Except by Permit",
+        "full_address": "1666 Porto Marina Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.561723,
+          34.040609
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Porto Marina Way",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "4589 Porto Marina Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.564373,
+          34.041778
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Lecco Lane",
+        "rules": "4 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "4974 Lecco Lane",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.564414,
+          34.042065
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Porto Marina Way",
+        "rules": "4 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "3575 Porto Marina Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.564403,
+          34.042068
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Porto Marina Way",
+        "rules": "4 Parking Fri 7am-9am Except by Permit",
+        "full_address": "5677 Porto Marina Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.562702,
+          34.041399
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Porto Marina Way",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6683 Porto Marina Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.548706,
+          34.041436
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Marquez Place",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "5571 Marquez Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.564011,
+          34.044153
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Giardino Way",
+        "rules": "1 Parking Fri 7am-9am Except by Permit",
+        "full_address": "9029 Giardino Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.556465,
+          34.04431
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Via Maria",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "1298 Via Maria",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.556525,
+          34.044267
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Via Maria",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "4862 Via Maria",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.550147,
+          34.047584
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Donna Ynez Lane",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "3739 Donna Ynez Lane",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.548625,
+          34.051519
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Enchanted Place",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "5481 Enchanted Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.548634,
+          34.051517
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Enchanted Place",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "7753 Enchanted Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.555084,
+          34.047058
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Catalonia Avenue",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "9215 Catalonia Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.555742,
+          34.04691
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Catalonia Avenue",
+        "rules": "No Parking \u2014 Street Cleaning South side Fri or Mon 8am-10am",
+        "full_address": "3381 Catalonia Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.555555,
+          34.046921
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Catalonia Avenue",
+        "rules": "4 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "1068 Catalonia Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.555108,
+          34.047363
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Catalonia Avenue",
+        "rules": "No Parking \u2014 Street Cleaning West side Fri or Mon 8am-10am",
+        "full_address": "9934 Catalonia Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.55514,
+          34.047438
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Catalonia Avenue",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 10am-12pm",
+        "full_address": "3893 Catalonia Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.563025,
+          34.041014
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Pacific Coast Highway",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "5545 Pacific Coast Highway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.563449,
+          34.041178
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Pacific Coast Highway",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "179 Pacific Coast Highway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.561381,
+          34.041906
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Posetano Road",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 10am-12pm",
+        "full_address": "2191 Posetano Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.55702,
+          34.040286
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Revello Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "8849 Revello Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.557293,
+          34.048337
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Paseo Miramar",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "601 Paseo Miramar",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.553788,
+          34.042838
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Sunset Boulevard",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "6058 West Sunset Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.554022,
+          34.042247
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West Sunset Boulevard",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "916 West Sunset Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.560638,
+          34.040612
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Castellammare Drive",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "4943 Castellammare Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.560775,
+          34.040626
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Castellammare Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "7750 Castellammare Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.558639,
+          34.039864
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Castellammare Drive",
+        "rules": "4 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "744 Castellammare Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.558854,
+          34.039951
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Castellammare Drive",
+        "rules": "1 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "7582 Castellammare Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.564836,
+          34.043974
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Tramonto Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "5933 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.564047,
+          34.043324
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Tramonto Drive",
+        "rules": "1 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "7671 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.564029,
+          34.044122
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Giardino Way",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "4146 Giardino Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.563873,
+          34.04433
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Giardino Way",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "1805 Giardino Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.557125,
+          34.043522
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Los Liones Drive",
+        "rules": "2 Parking Fri 9am-11am Except by Permit",
+        "full_address": "9116 Los Liones Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.554985,
+          34.057645
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Palisades Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4357 Palisades Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.554321,
+          34.044056
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Via Nicolas",
+        "rules": "No Parking \u2014 Street Cleaning West side Wed or Thu 10am-12pm",
+        "full_address": "7669 Via Nicolas",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.554334,
+          34.044076
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Via Nicolas",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "910 Via Nicolas",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.557391,
+          34.049551
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Alondra Drive",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "2986 Alondra Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.557343,
+          34.04969
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Alondra Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4902 Alondra Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.553755,
+          34.046578
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Lucero Place",
+        "rules": "4 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "7342 Lucero Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.553666,
+          34.046309
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Lucero Place",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 10am-12pm",
+        "full_address": "9938 Lucero Place",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.555117,
+          34.047043
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Catalonia Avenue",
+        "rules": "4 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "3557 Catalonia Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.552702,
+          34.05079
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Mendez Meadow",
+        "rules": "2 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "1339 Mendez Meadow",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.552684,
+          34.050791
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Mendez Meadow",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 8am-10am",
+        "full_address": "1389 Mendez Meadow",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.552748,
+          34.049388
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Palisades Drive",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "781 Palisades Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.555618,
+          34.058881
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Palisades Drive",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "5201 Palisades Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.552925,
+          34.051542
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Palisades Drive",
+        "rules": "4 Parking Thu 9am-11am Except by Permit",
+        "full_address": "9327 Palisades Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.552921,
+          34.051526
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Palisades Drive",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "9702 Palisades Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.557995,
+          34.048633
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Resolano Drive",
+        "rules": "4 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "9616 Resolano Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.552389,
+          34.046851
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Jonathan River",
+        "rules": "4 Parking Mon 7am-9am Except by Permit",
+        "full_address": "7615 Jonathan River",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.552457,
+          34.046819
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Jonathan River",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "9033 Jonathan River",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.555085,
+          34.041488
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Garcia Glen",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "6720 Garcia Glen",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.557343,
+          34.042461
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Tramonto Drive",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "2813 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.55542,
+          34.042065
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Tramonto Drive",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "2729 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.55542,
+          34.042069
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Tramonto Drive",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "1132 Tramonto Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.554483,
+          34.044265
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Via Nicolas",
+        "rules": "2 Parking Mon 7am-9am Except by Permit",
+        "full_address": "5546 Via Nicolas",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.554486,
+          34.044269
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Via Nicolas",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "5566 Via Nicolas",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.554332,
+          34.044073
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Via Nicolas",
+        "rules": "2 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "9992 Via Nicolas",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.554334,
+          34.044075
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Via Nicolas",
+        "rules": "4 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "8555 Via Nicolas",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.554409,
+          34.043832
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Shannon Estates",
+        "rules": "No Parking \u2014 Street Cleaning South side Fri or Mon 8am-10am",
+        "full_address": "2984 Shannon Estates",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.554388,
+          34.043899
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Grant Pine",
+        "rules": "2 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "4640 Grant Pine",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.558923,
+          34.039525
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Pacific Coast Highway",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "443 Pacific Coast Highway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.556788,
+          34.0386
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Pacific Coast Highway",
+        "rules": "1 Parking Mon 7am-9am Except by Permit",
+        "full_address": "7826 Pacific Coast Highway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.555619,
+          34.038533
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "West Sunset Boulevard",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "5653 West Sunset Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.555421,
+          34.03874
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West Sunset Boulevard",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 10am-12pm",
+        "full_address": "5106 West Sunset Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.556949,
+          34.038758
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Pacific Coast Highway",
+        "rules": "2 Parking Fri 9am-11am Except by Permit",
+        "full_address": "4892 Pacific Coast Highway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.556977,
+          34.038766
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Pacific Coast Highway",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 8am-10am",
+        "full_address": "9765 Pacific Coast Highway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.552145,
+          34.046054
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Palisades Drive",
+        "rules": "4 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "7871 Palisades Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.551945,
+          34.045194
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Palisades Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1223 Palisades Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.551814,
+          34.042281
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Sunset Boulevard",
+        "rules": "2 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "4492 West Sunset Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.551737,
+          34.0425
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Sunset Boulevard",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "307 West Sunset Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.552014,
+          34.044425
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West Sunset Boulevard",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "7378 West Sunset Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.551976,
+          34.044427
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Sunset Boulevard",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "1718 West Sunset Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.552901,
+          34.043921
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Sunset Boulevard",
+        "rules": "2 Parking Fri 9am-11am Except by Permit",
+        "full_address": "4762 West Sunset Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.551982,
+          34.044427
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West Sunset Boulevard",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "6786 West Sunset Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.552586,
+          34.046758
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Brittany Via",
+        "rules": "2 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "2182 Brittany Via",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.552086,
+          34.045369
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Palisades Drive",
+        "rules": "No Parking \u2014 Street Cleaning East side Mon or Tue 10am-12pm",
+        "full_address": "696 Palisades Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.552086,
+          34.04535
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Palisades Drive",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "2079 Palisades Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.552484,
+          34.050798
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Conway Inlet",
+        "rules": "No Parking \u2014 Street Cleaning East side Mon or Tue 8am-10am",
+        "full_address": "9758 Conway Inlet",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.552463,
+          34.050799
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Conway Inlet",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "5015 Conway Inlet",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.5527,
+          34.05079
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Janice Meadow",
+        "rules": "No Parking \u2014 Street Cleaning West side Wed or Thu 8am-10am",
+        "full_address": "4639 Janice Meadow",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.552665,
+          34.050791
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Janice Meadow",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "816 Janice Meadow",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.552712,
+          34.051319
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Palisades Drive",
+        "rules": "4 Parking Thu 9am-11am Except by Permit",
+        "full_address": "4912 Palisades Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.552496,
+          34.050798
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Jenkins Extension",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "8031 Jenkins Extension",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.552502,
+          34.050797
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Jenkins Extension",
+        "rules": "1 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "3878 Jenkins Extension",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.55562,
+          34.038518
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West Sunset Boulevard",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 8am-10am",
+        "full_address": "9011 West Sunset Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.555621,
+          34.038492
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West Sunset Boulevard",
+        "rules": "No Parking \u2014 Street Cleaning South side Mon or Tue 10am-12pm",
+        "full_address": "6222 West Sunset Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.552242,
+          34.038983
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Pacific Coast Highway",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "6576 Pacific Coast Highway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.554806,
+          34.039337
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Sunset Boulevard",
+        "rules": "2 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "7744 West Sunset Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.555163,
+          34.038717
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Michael Throughway",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "8425 Michael Throughway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.555369,
+          34.038573
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Pacific Coast Highway",
+        "rules": "1 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "5879 Pacific Coast Highway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.555328,
+          34.038573
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Pacific Coast Highway",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "4818 Pacific Coast Highway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.545495,
+          34.039588
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Pacific Coast Highway",
+        "rules": "4 Parking Fri 8am-10am Except by Permit",
+        "full_address": "3161 Pacific Coast Highway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.54624,
+          34.0396
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Pacific Coast Highway",
+        "rules": "No Parking \u2014 Street Cleaning South side Mon or Tue 10am-12pm",
+        "full_address": "4681 Pacific Coast Highway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.551931,
+          34.039178
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Pacific Coast Highway",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "1473 Pacific Coast Highway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.552109,
+          34.039135
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Pacific Coast Highway",
+        "rules": "1 Parking Tue 9am-11am Except by Permit",
+        "full_address": "6440 Pacific Coast Highway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.561694,
+          34.041585
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Revello Drive",
+        "rules": "No Parking \u2014 Street Cleaning North side Thu or Fri 10am-12pm",
+        "full_address": "5742 Revello Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.561626,
+          34.041425
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Revello Drive",
+        "rules": "2 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "6959 Revello Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.560595,
+          34.041268
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Revello Drive",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "8938 Revello Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.561303,
+          34.041845
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Posetano Road",
+        "rules": "2 Parking Mon 9am-11am Except by Permit",
+        "full_address": "6619 Posetano Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.561273,
+          34.04182
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Posetano Road",
+        "rules": "No Parking \u2014 Street Cleaning North side Mon or Tue 8am-10am",
+        "full_address": "1230 Posetano Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.560785,
+          34.040899
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Posetano Road",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "3824 Posetano Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.560643,
+          34.041279
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Revello Drive",
+        "rules": "4 Parking Wed 8am-10am Except by Permit",
+        "full_address": "3505 Revello Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.546676,
+          34.039567
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Pacific Coast Highway",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 10am-12pm",
+        "full_address": "4978 Pacific Coast Highway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.547425,
+          34.039467
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Pacific Coast Highway",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "6751 Pacific Coast Highway",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.549214,
+          34.041769
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West Sunset Boulevard",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "4342 West Sunset Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.55167,
+          34.042606
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "West Sunset Boulevard",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4463 West Sunset Boulevard",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.549244,
+          34.042271
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Marquez Avenue",
+        "rules": "No Parking \u2014 Street Cleaning South side Mon or Tue 10am-12pm",
+        "full_address": "9081 Marquez Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.558897,
+          34.040257
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Posetano Road",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 8am-10am",
+        "full_address": "346 Posetano Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.564307,
+          34.041788
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Lecco Lane",
+        "rules": "1 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "5448 Lecco Lane",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.564513,
+          34.041757
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Lecco Lane",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "8887 Lecco Lane",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.564211,
+          34.042071
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Porto Marina Way",
+        "rules": "No Parking \u2014 Street Cleaning North side Mon or Tue 8am-10am",
+        "full_address": "8609 Porto Marina Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.564032,
+          34.042045
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Porto Marina Way",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "1586 Porto Marina Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.566055,
+          34.042077
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Porto Marina Way",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 8am-10am",
+        "full_address": "1681 Porto Marina Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.566146,
+          34.04212
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Porto Marina Way",
+        "rules": "No Parking \u2014 Street Cleaning East side Mon or Tue 8am-10am",
+        "full_address": "9946 Porto Marina Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.562058,
+          34.040989
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Breve Way",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "9908 Breve Way",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.560821,
+          34.04063
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Castellammare Drive",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "6651 Castellammare Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.562216,
+          34.041535
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Castellammare Drive",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "9501 Castellammare Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.562148,
+          34.041397
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Castellammare Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "184 Castellammare Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.560489,
+          34.040901
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Posetano Road",
+        "rules": "4 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "5098 Posetano Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.555152,
+          34.047463
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Catalonia Avenue",
+        "rules": "No Parking \u2014 Street Cleaning East side Mon or Tue 10am-12pm",
+        "full_address": "2973 Catalonia Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.555108,
+          34.047364
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Catalonia Avenue",
+        "rules": "No Parking \u2014 Street Cleaning South side Tue or Wed 10am-12pm",
+        "full_address": "940 Catalonia Avenue",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.556643,
+          34.0399
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Posetano Road",
+        "rules": "4 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "8684 Posetano Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.556594,
+          34.039821
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Posetano Road",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1166 Posetano Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.557672,
+          34.039834
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Posetano Road",
+        "rules": "4 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "9452 Posetano Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.557586,
+          34.039733
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Posetano Road",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "9900 Posetano Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.555088,
+          34.04149
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Fernando Pines",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "7511 Fernando Pines",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    }
+  ]
+}

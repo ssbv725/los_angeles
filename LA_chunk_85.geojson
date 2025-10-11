@@ -1,0 +1,512 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.508162,
+          34.07835
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "La Condessa Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5648 La Condessa Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.508301,
+          34.078455
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "La Condessa Drive",
+        "rules": "2 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "2905 La Condessa Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.50751,
+          34.078503
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Bayliss Road",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6688 Bayliss Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.507002,
+          34.07861
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Bayliss Road",
+        "rules": "No Parking \u2014 Street Cleaning South side Tue or Wed 10am-12pm",
+        "full_address": "5572 Bayliss Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.510004,
+          34.079806
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "La Condessa Drive",
+        "rules": "No Parking \u2014 Street Cleaning North side Wed or Thu 8am-10am",
+        "full_address": "5630 La Condessa Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.509476,
+          34.079548
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "La Condessa Drive",
+        "rules": "1 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "7957 La Condessa Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.508219,
+          34.078393
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "La Condessa Drive",
+        "rules": "No Parking \u2014 Street Cleaning South side Mon or Tue 8am-10am",
+        "full_address": "763 La Condessa Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.508326,
+          34.078478
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "La Condessa Drive",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "3507 La Condessa Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.50915,
+          34.080942
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Pesquera Drive",
+        "rules": "2 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "2808 Pesquera Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.509101,
+          34.080855
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Pesquera Drive",
+        "rules": "4 Parking Wed 8am-10am Except by Permit",
+        "full_address": "5465 Pesquera Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.509533,
+          34.079576
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "La Condessa Drive",
+        "rules": "1 Parking Fri 7am-9am Except by Permit",
+        "full_address": "9974 La Condessa Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.506191,
+          34.084471
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Cordelia Road",
+        "rules": "1 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "8765 Cordelia Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.506486,
+          34.084792
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Cordelia Road",
+        "rules": "No Parking \u2014 Street Cleaning West side Thu or Fri 10am-12pm",
+        "full_address": "968 Cordelia Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.506907,
+          34.084802
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Cordelia Road",
+        "rules": "No Parking \u2014 Street Cleaning East side Wed or Thu 10am-12pm",
+        "full_address": "5612 Cordelia Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.50907,
+          34.084101
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Westridge Road",
+        "rules": "1 Parking Tue 9am-11am Except by Permit",
+        "full_address": "291 Westridge Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.507985,
+          34.082953
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Westridge Road",
+        "rules": "No Parking \u2014 Street Cleaning East side Mon or Tue 10am-12pm",
+        "full_address": "3749 Westridge Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.507912,
+          34.082291
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Westridge Road",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1403 Westridge Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.507254,
+          34.07858
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Bayliss Road",
+        "rules": "No Parking \u2014 Street Cleaning East side Tue or Wed 10am-12pm",
+        "full_address": "3816 Bayliss Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.50754,
+          34.07849
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Bayliss Road",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "2742 Bayliss Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.507823,
+          34.082128
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Westridge Road",
+        "rules": "1 Parking Wed 7am-9am Except by Permit",
+        "full_address": "7253 Westridge Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.507979,
+          34.082894
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Westridge Road",
+        "rules": "1 Parking Mon 7am-9am Except by Permit",
+        "full_address": "5164 Westridge Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.508273,
+          34.07975
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Pesquera Drive",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "8496 Pesquera Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.509158,
+          34.080956
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Pesquera Drive",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "5453 Pesquera Drive",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.509114,
+          34.08421
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Westridge Road",
+        "rules": "Permit Parking Only \u2014 Zone 53 (6pm\u20138am, daily)",
+        "full_address": "4354 Westridge Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.509089,
+          34.084148
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Westridge Road",
+        "rules": "2 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "2112 Westridge Road",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    }
+  ]
+}

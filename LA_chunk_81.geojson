@@ -1,0 +1,845 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.535574,
+          34.478114
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Valley Oak Place",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4996 Valley Oak Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.532788,
+          34.479251
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Black Pine Way",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4408 Black Pine Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.532765,
+          34.479219
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Black Pine Way",
+        "rules": "2 Parking Mon 8am-10am Except by Permit",
+        "full_address": "6714 Black Pine Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.532566,
+          34.478214
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Black Pine Way",
+        "rules": "No Parking \u2014 Street Cleaning East side Wed or Thu 10am-12pm",
+        "full_address": "2210 Black Pine Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.532524,
+          34.478373
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Black Pine Way",
+        "rules": "1 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "9069 Black Pine Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.532376,
+          34.479155
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Silver Oak Court",
+        "rules": "4 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "7164 Silver Oak Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.534015,
+          34.479942
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Black Pine Way",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "7141 Black Pine Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.533588,
+          34.47984
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Black Pine Way",
+        "rules": "1 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "4666 Black Pine Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.532808,
+          34.479279
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Black Pine Way",
+        "rules": "4 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "399 Black Pine Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.533209,
+          34.479223
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Summer Oak Plce",
+        "rules": "1 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "3893 Summer Oak Plce",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.533172,
+          34.47925
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Summer Oak Plce",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "298 Summer Oak Plce",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.534764,
+          34.480142
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Valley Oak Lane",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "2824 Valley Oak Lane",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.534759,
+          34.480108
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Valley Oak Lane",
+        "rules": "2 Parking Mon 8am-10am Except by Permit",
+        "full_address": "5926 Valley Oak Lane",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.533458,
+          34.479789
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Black Pine Way",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "3221 Black Pine Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.53553,
+          34.478753
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Valley Oak Place",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "1195 Valley Oak Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.535398,
+          34.478946
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Valley Oak Place",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "2522 Valley Oak Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.528836,
+          34.477186
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Deodar Place",
+        "rules": "2 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "6525 Deodar Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.532563,
+          34.478225
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Black Pine Way",
+        "rules": "2 Parking Mon 8am-10am Except by Permit",
+        "full_address": "7997 Black Pine Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.532533,
+          34.478534
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Black Pine Way",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "212 Black Pine Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.53433,
+          34.478907
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Starwood Place",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "9884 Starwood Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.534349,
+          34.478888
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Starwood Place",
+        "rules": "2 Parking Mon 9am-11am Except by Permit",
+        "full_address": "1160 Starwood Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.533605,
+          34.478748
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Summer Oak Plce",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "3007 Summer Oak Plce",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.533599,
+          34.478767
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Summer Oak Plce",
+        "rules": "4 Parking Fri 7am-9am Except by Permit",
+        "full_address": "7949 Summer Oak Plce",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.533603,
+          34.478754
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Summer Oak Plce",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "3804 Summer Oak Plce",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.534306,
+          34.478932
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Starwood Place",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "6828 Starwood Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.533213,
+          34.47922
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Summer Oak Plce",
+        "rules": "1 Parking Fri 8am-10am Except by Permit",
+        "full_address": "5336 Summer Oak Plce",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.534764,
+          34.480144
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Valley Oak Lane",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 8am-10am",
+        "full_address": "2528 Valley Oak Lane",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.534753,
+          34.480063
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Valley Oak Lane",
+        "rules": "No Parking \u2014 Street Cleaning West side Thu or Fri 10am-12pm",
+        "full_address": "9471 Valley Oak Lane",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.529179,
+          34.480106
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Deodar Place",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5037 Deodar Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.529014,
+          34.48006
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Deodar Place",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "2026 Deodar Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.529183,
+          34.476211
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Deodar Place",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "6720 Deodar Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.528734,
+          34.477679
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Deodar Place",
+        "rules": "2 Parking Mon 7am-9am Except by Permit",
+        "full_address": "8476 Deodar Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.529097,
+          34.480522
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Deodar Place",
+        "rules": "2 Parking Wed 8am-10am Except by Permit",
+        "full_address": "7535 Deodar Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.52918,
+          34.480109
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Deodar Place",
+        "rules": "2 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "1244 Deodar Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.529011,
+          34.480031
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Deodar Place",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "4433 Deodar Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.52904,
+          34.480212
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Deodar Place",
+        "rules": "4 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "558 Deodar Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.529091,
+          34.480564
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Deodar Place",
+        "rules": "4 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "8512 Deodar Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.529095,
+          34.480532
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Deodar Place",
+        "rules": "4 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "1462 Deodar Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.532281,
+          34.479181
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Silver Oak Court",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7032 Silver Oak Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.532389,
+          34.47915
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Silver Oak Court",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "892 Silver Oak Court",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    }
+  ]
+}

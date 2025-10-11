@@ -1,0 +1,680 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.568344,
+          34.385168
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Golden State Freeway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "715 Golden State Freeway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.568807,
+          34.386327
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Golden State Freeway",
+        "rules": "4 Parking Fri 8am-10am Except by Permit",
+        "full_address": "1754 Golden State Freeway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.571076,
+          34.395529
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Hunter Groves",
+        "rules": "No Parking \u2014 Street Cleaning North side Mon or Tue 8am-10am",
+        "full_address": "3472 Hunter Groves",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.569864,
+          34.394328
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Oconnor Burgs",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 8am-10am",
+        "full_address": "5833 Oconnor Burgs",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.56992,
+          34.394384
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "McBean Parkway",
+        "rules": "2 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "4730 McBean Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.569919,
+          34.394384
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "McBean Parkway",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "7411 McBean Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.567345,
+          34.389291
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Sand Wedge Lane",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "299 Sand Wedge Lane",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.567769,
+          34.389119
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Sand Wedge Lane",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5509 Sand Wedge Lane",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.567782,
+          34.389114
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Sand Wedge Lane",
+        "rules": "1 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "296 Sand Wedge Lane",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.570642,
+          34.392409
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Golden State Freeway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "3309 Golden State Freeway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.571078,
+          34.394188
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Golden State Freeway",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5778 Golden State Freeway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.570023,
+          34.393227
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Mark Harbor",
+        "rules": "No Parking \u2014 Street Cleaning South side Wed or Thu 10am-12pm",
+        "full_address": "304 Mark Harbor",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.570061,
+          34.393147
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Mark Harbor",
+        "rules": "No Parking \u2014 Street Cleaning South side Mon or Tue 10am-12pm",
+        "full_address": "1989 Mark Harbor",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.573016,
+          34.401292
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Golden State Freeway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "3235 Golden State Freeway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.571587,
+          34.396294
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Golden State Freeway",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9933 Golden State Freeway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.569716,
+          34.394373
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Hanson Forest",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 8am-10am",
+        "full_address": "8948 Hanson Forest",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.568985,
+          34.394429
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "McBean Parkway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "9298 McBean Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.568948,
+          34.394435
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "McBean Parkway",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 8am-10am",
+        "full_address": "7547 McBean Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.565971,
+          34.394727
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "McBean Parkway",
+        "rules": "No Parking \u2014 Street Cleaning West side Wed or Thu 10am-12pm",
+        "full_address": "8886 McBean Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.566828,
+          34.394717
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "McBean Parkway",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "4372 McBean Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.569762,
+          34.394308
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "McBean Parkway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "1747 McBean Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.569783,
+          34.394305
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "McBean Parkway",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "8841 McBean Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.570963,
+          34.394213
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Sanders Divide",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "882 Sanders Divide",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.569804,
+          34.394401
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "McBean Parkway",
+        "rules": "2 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "6807 McBean Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.569821,
+          34.394399
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "McBean Parkway",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "5140 McBean Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.567589,
+          34.394722
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Taylor Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "2697 Taylor Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.568691,
+          34.394592
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "McBean Parkway",
+        "rules": "4 Parking Tue 7am-9am Except by Permit",
+        "full_address": "5356 McBean Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.56778,
+          34.389115
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Sand Wedge Lane",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8469 Sand Wedge Lane",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.567755,
+          34.389125
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Sand Wedge Lane",
+        "rules": "4 Parking Wed 9am-11am Except by Permit",
+        "full_address": "3185 Sand Wedge Lane",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.567495,
+          34.38923
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Sand Wedge Lane",
+        "rules": "4 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "8153 Sand Wedge Lane",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.567412,
+          34.389264
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Sand Wedge Lane",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "3478 Sand Wedge Lane",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.567945,
+          34.389479
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Robert Point",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7815 Robert Point",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.567958,
+          34.389497
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Edwards Union",
+        "rules": "4 Parking Thu 8am-10am Except by Permit",
+        "full_address": "5026 Edwards Union",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    }
+  ]
+}

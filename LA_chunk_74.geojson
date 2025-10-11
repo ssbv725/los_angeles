@@ -1,0 +1,62 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.533218,
+          34.29897
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Sesnon Boulevard",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "864 Sesnon Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.532023,
+          34.298633
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Sesnon Boulevard",
+        "rules": "4 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "5358 Sesnon Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.53366,
+          34.299041
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Sesnon Boulevard",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4077 Sesnon Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    }
+  ]
+}

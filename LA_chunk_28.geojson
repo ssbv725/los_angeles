@@ -1,0 +1,62 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.567632,
+          34.078144
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Camino De Yatasto",
+        "rules": "No Parking \u2014 Street Cleaning North side Wed or Thu 10am-12pm",
+        "full_address": "5500 Camino De Yatasto",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.567679,
+          34.078123
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Camino De Yatasto",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "5644 Camino De Yatasto",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.567691,
+          34.078118
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Camino De Yatasto",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8630 Camino De Yatasto",
+        "permit_zone": "Zone 1",
+        "permit_number": 53,
+        "range_m": 100
+      }
+    }
+  ]
+}

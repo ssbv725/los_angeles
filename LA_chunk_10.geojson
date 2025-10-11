@@ -1,0 +1,24 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.617135,
+          34.276408
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Ronald Reagan Freeway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "3858 Ronald Reagan Freeway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    }
+  ]
+}
