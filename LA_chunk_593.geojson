@@ -1,0 +1,2214 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.588264,
+          33.447752
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Calle Iglesia",
+        "rules": "No Parking \u2014 Street Cleaning North side Wed or Thu 8am-10am",
+        "full_address": "422 Calle Iglesia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.588238,
+          33.447788
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Calle Iglesia",
+        "rules": "No Parking \u2014 Street Cleaning South side Tue or Wed 10am-12pm",
+        "full_address": "6167 Calle Iglesia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.581646,
+          33.442968
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Calle Extremo",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5395 Calle Extremo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.582153,
+          33.441928
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Calle Extremo",
+        "rules": "1 Parking Mon 7am-9am Except by Permit",
+        "full_address": "174 Calle Extremo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.587637,
+          33.448327
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Calle Iglesia",
+        "rules": "1 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "3274 Calle Iglesia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.587613,
+          33.448342
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Calle Iglesia",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "3614 Calle Iglesia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.588715,
+          33.447507
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Calle Iglesia",
+        "rules": "2 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "9974 Calle Iglesia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.588238,
+          33.447788
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Calle Iglesia",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "8514 Calle Iglesia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.584401,
+          33.445946
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Avenida la Pata",
+        "rules": "4 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "3238 Avenida la Pata",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.5819,
+          33.442394
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Calle Extremo",
+        "rules": "4 Parking Fri 8am-10am Except by Permit",
+        "full_address": "2869 Calle Extremo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.582274,
+          33.440661
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Calle Extremo",
+        "rules": "4 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "6995 Calle Extremo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.584681,
+          33.446125
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Avenida la Pata",
+        "rules": "2 Parking Tue 8am-10am Except by Permit",
+        "full_address": "8869 Avenida la Pata",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.585975,
+          33.446749
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Avenida la Pata",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "5442 Avenida la Pata",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.581217,
+          33.456761
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Camino Celosia",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "4892 Camino Celosia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.581037,
+          33.456984
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Camino Celosia",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "8965 Camino Celosia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.583635,
+          33.457888
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Avenida Pico",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 8am-10am",
+        "full_address": "6710 Avenida Pico",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.576068,
+          33.456899
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Camino La Padriza",
+        "rules": "1 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "2274 Camino La Padriza",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.579695,
+          33.456271
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Avenida Pico",
+        "rules": "2 Parking Mon 9am-11am Except by Permit",
+        "full_address": "6259 Avenida Pico",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.57792,
+          33.456025
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Avenida Pico",
+        "rules": "No Parking \u2014 Street Cleaning East side Wed or Thu 10am-12pm",
+        "full_address": "6408 Avenida Pico",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.590251,
+          33.450079
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Avenida la Pata",
+        "rules": "1 Parking Thu 7am-9am Except by Permit",
+        "full_address": "6178 Avenida la Pata",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.576594,
+          33.45791
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Corte Cristianitos",
+        "rules": "2 Parking Wed 8am-10am Except by Permit",
+        "full_address": "4086 Corte Cristianitos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.575818,
+          33.458435
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Camino La Padriza",
+        "rules": "4 Parking Tue 7am-9am Except by Permit",
+        "full_address": "7502 Camino La Padriza",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.576183,
+          33.457263
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Camino La Padriza",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "6690 Camino La Padriza",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.57621,
+          33.456605
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Camino La Padriza",
+        "rules": "No Parking \u2014 Street Cleaning North side Mon or Tue 8am-10am",
+        "full_address": "1799 Camino La Padriza",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.574187,
+          33.457668
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Cristianitos Road",
+        "rules": "4 Parking Mon 7am-9am Except by Permit",
+        "full_address": "969 Cristianitos Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.575681,
+          33.458782
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Camino La Padriza",
+        "rules": "2 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "2202 Camino La Padriza",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.575723,
+          33.458677
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Camino La Padriza",
+        "rules": "No Parking \u2014 Street Cleaning West side Mon or Tue 10am-12pm",
+        "full_address": "1311 Camino La Padriza",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.580946,
+          33.457202
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Camino Celosia",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "1048 Camino Celosia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.580947,
+          33.457203
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Camino Celosia",
+        "rules": "2 Parking Mon 9am-11am Except by Permit",
+        "full_address": "9146 Camino Celosia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.580702,
+          33.457317
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Camino Celosia",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "6912 Camino Celosia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.580612,
+          33.457419
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Camino Celosia",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "374 Camino Celosia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.580606,
+          33.45741
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Camino Celosia",
+        "rules": "4 Parking Mon 9am-11am Except by Permit",
+        "full_address": "5939 Camino Celosia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.580382,
+          33.457549
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Camino Celosia",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "3138 Camino Celosia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.580341,
+          33.457728
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Camino Silla",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "7399 Camino Silla",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.579725,
+          33.457455
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Camino Silla",
+        "rules": "2 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "7299 Camino Silla",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.579673,
+          33.457432
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Camino Silla",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "7983 Camino Silla",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.578711,
+          33.457883
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Camino Azulejo",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "6136 Camino Azulejo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.579629,
+          33.456863
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Calle Boveda",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9785 Calle Boveda",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.579896,
+          33.456916
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Calle Boveda",
+        "rules": "4 Parking Thu 7am-9am Except by Permit",
+        "full_address": "1347 Calle Boveda",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.579802,
+          33.45749
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Camino Silla",
+        "rules": "4 Parking Thu 7am-9am Except by Permit",
+        "full_address": "7610 Camino Silla",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.579966,
+          33.457564
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Camino Silla",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "2211 Camino Silla",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.579225,
+          33.458126
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Corte Abertura",
+        "rules": "No Parking \u2014 Street Cleaning East side Wed or Thu 10am-12pm",
+        "full_address": "2616 Corte Abertura",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.57883,
+          33.45754
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Camino Azulejo",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "7290 Camino Azulejo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.57886,
+          33.457514
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Camino Azulejo",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "8395 Camino Azulejo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.580541,
+          33.457807
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Camino Silla",
+        "rules": "No Parking \u2014 Street Cleaning North side Mon or Tue 8am-10am",
+        "full_address": "9376 Camino Silla",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.58114,
+          33.457708
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Corte Pasillo",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "9177 Corte Pasillo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.581277,
+          33.45763
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Corte Pasillo",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7705 Corte Pasillo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.581284,
+          33.458548
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Camino Azulejo",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 10am-12pm",
+        "full_address": "6439 Camino Azulejo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.579931,
+          33.456929
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Calle Boveda",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "7803 Calle Boveda",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.581484,
+          33.457601
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Corte Pasillo",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "8640 Corte Pasillo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.581399,
+          33.457577
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Corte Pasillo",
+        "rules": "1 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "5978 Corte Pasillo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.579208,
+          33.458143
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Corte Abertura",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "771 Corte Abertura",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.576591,
+          33.457911
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Corte Cristianitos",
+        "rules": "4 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "8925 Corte Cristianitos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.577186,
+          33.45659
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Calle Viveza",
+        "rules": "4 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "3158 Calle Viveza",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.577358,
+          33.457473
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Avenida Brio",
+        "rules": "1 Parking Thu 7am-9am Except by Permit",
+        "full_address": "8063 Avenida Brio",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.577617,
+          33.457407
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Avenida Brio",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "6433 Avenida Brio",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.578162,
+          33.457078
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Avenida Brio",
+        "rules": "No Parking \u2014 Street Cleaning South side Fri or Mon 10am-12pm",
+        "full_address": "8826 Avenida Brio",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.577563,
+          33.457427
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Avenida Brio",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "1650 Avenida Brio",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.577354,
+          33.457474
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Avenida Brio",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "6968 Avenida Brio",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.576874,
+          33.456774
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Calle Viveza",
+        "rules": "4 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "4944 Calle Viveza",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.57811,
+          33.457114
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Avenida Brio",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "7109 Avenida Brio",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.578017,
+          33.457177
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Avenida Brio",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1393 Avenida Brio",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.578526,
+          33.456855
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Avenida Brio",
+        "rules": "4 Parking Mon 8am-10am Except by Permit",
+        "full_address": "4687 Avenida Brio",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.578162,
+          33.456591
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Calle Calurosa",
+        "rules": "2 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "5523 Calle Calurosa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.578207,
+          33.456525
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Calle Calurosa",
+        "rules": "4 Parking Mon 7am-9am Except by Permit",
+        "full_address": "5452 Calle Calurosa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.578481,
+          33.45688
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Avenida Brio",
+        "rules": "No Parking \u2014 Street Cleaning West side Wed or Thu 8am-10am",
+        "full_address": "9501 Avenida Brio",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.578413,
+          33.456919
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Avenida Brio",
+        "rules": "No Parking \u2014 Street Cleaning West side Mon or Tue 8am-10am",
+        "full_address": "5669 Avenida Brio",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.5894,
+          33.457465
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Calle Alicanta",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "9923 Calle Alicanta",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.581165,
+          33.458703
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Camino Azulejo",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 10am-12pm",
+        "full_address": "299 Camino Azulejo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.581212,
+          33.456771
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Camino Celosia",
+        "rules": "4 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "8909 Camino Celosia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.579647,
+          33.456097
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Avenida Pico",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "2342 Avenida Pico",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.577766,
+          33.455851
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Avenida Pico",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "3291 Avenida Pico",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.581511,
+          33.456285
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Camino Celosia",
+        "rules": "4 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "2264 Camino Celosia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.58382,
+          33.457786
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Avenida Pico",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "9965 Avenida Pico",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.585299,
+          33.458376
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Avenida Pico",
+        "rules": "2 Parking Wed 8am-10am Except by Permit",
+        "full_address": "2854 Avenida Pico",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.589764,
+          33.45761
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Calle Alicanta",
+        "rules": "4 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "768 Calle Alicanta",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.588459,
+          33.456986
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Calle Alicanta",
+        "rules": "4 Parking Fri 8am-10am Except by Permit",
+        "full_address": "1935 Calle Alicanta",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.580746,
+          33.455244
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Calle Avanzado",
+        "rules": "No Parking \u2014 Street Cleaning East side Mon or Tue 8am-10am",
+        "full_address": "6201 Calle Avanzado",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.581079,
+          33.4553
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Calle Avanzado",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7572 Calle Avanzado",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.580524,
+          33.455219
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Calle Avanzado",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "2324 Calle Avanzado",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.58079,
+          33.455251
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Calle Avanzado",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "3692 Calle Avanzado",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.583408,
+          33.456329
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Calle Avanzado",
+        "rules": "4 Parking Thu 8am-10am Except by Permit",
+        "full_address": "9969 Calle Avanzado",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.581663,
+          33.456046
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Camino Celosia",
+        "rules": "1 Parking Fri 9am-11am Except by Permit",
+        "full_address": "7075 Camino Celosia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.5815,
+          33.456302
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Camino Celosia",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "4938 Camino Celosia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.583018,
+          33.456173
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Calle Avanzado",
+        "rules": "4 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "3277 Calle Avanzado",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.587608,
+          33.448345
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Calle Iglesia",
+        "rules": "No Parking \u2014 Street Cleaning East side Tue or Wed 8am-10am",
+        "full_address": "5031 Calle Iglesia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.587631,
+          33.448331
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Calle Iglesia",
+        "rules": "4 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "5564 Calle Iglesia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.58982,
+          33.450018
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Avenida la Pata",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "6325 Avenida la Pata",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.58921,
+          33.449751
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Avenida la Pata",
+        "rules": "1 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "7330 Avenida la Pata",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.580946,
+          33.457202
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Camino Celosia",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "6642 Camino Celosia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.580955,
+          33.45721
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Camino Celosia",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "6000 Camino Celosia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.581074,
+          33.457099
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Camino Celosia",
+        "rules": "1 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "7871 Camino Celosia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.581112,
+          33.457025
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Camino Celosia",
+        "rules": "1 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "7677 Camino Celosia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.580611,
+          33.457417
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Camino Celosia",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "6049 Camino Celosia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.580608,
+          33.457413
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Camino Celosia",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 8am-10am",
+        "full_address": "7037 Camino Celosia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.580773,
+          33.457367
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Camino Celosia",
+        "rules": "No Parking \u2014 Street Cleaning East side Wed or Thu 10am-12pm",
+        "full_address": "3437 Camino Celosia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.580336,
+          33.457726
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Camino Silla",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "2353 Camino Silla",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.580605,
+          33.457832
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Camino Silla",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 10am-12pm",
+        "full_address": "9381 Camino Silla",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.580647,
+          33.457848
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Camino Silla",
+        "rules": "4 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "6748 Camino Silla",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.580453,
+          33.457607
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Camino Celosia",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "3228 Camino Celosia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.578325,
+          33.456489
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Calle Calurosa",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "4062 Calle Calurosa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.578374,
+          33.456491
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Calle Calurosa",
+        "rules": "No Parking \u2014 Street Cleaning West side Mon or Tue 10am-12pm",
+        "full_address": "4048 Calle Calurosa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.57352,
+          33.457469
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Cristianitos Road",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "5544 Cristianitos Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.57363,
+          33.457534
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Cristianitos Road",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "4866 Cristianitos Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.573616,
+          33.457558
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Cristianitos Road",
+        "rules": "1 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "971 Cristianitos Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.574304,
+          33.457652
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Cristianitos Road",
+        "rules": "4 Parking Wed 7am-9am Except by Permit",
+        "full_address": "7688 Cristianitos Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.574157,
+          33.457676
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Cristianitos Road",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9105 Cristianitos Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    }
+  ]
+}
