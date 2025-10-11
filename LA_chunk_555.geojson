@@ -1,0 +1,385 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.701465,
+          33.659761
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Hammond",
+        "rules": "4 Parking Thu 9am-11am Except by Permit",
+        "full_address": "2907 Hammond",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.708898,
+          33.653052
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Parker",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "2699 Parker",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.708746,
+          33.653135
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Parker",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5516 Parker",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.707118,
+          33.652932
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Goodyear",
+        "rules": "No Parking \u2014 Street Cleaning North side Mon or Tue 10am-12pm",
+        "full_address": "2304 Goodyear",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.707068,
+          33.654251
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Cromwell",
+        "rules": "4 Parking Wed 8am-10am Except by Permit",
+        "full_address": "6281 Cromwell",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.70663,
+          33.655313
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Parker",
+        "rules": "2 Parking Tue 9am-11am Except by Permit",
+        "full_address": "6530 Parker",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.706032,
+          33.656015
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Parker",
+        "rules": "4 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "3121 Parker",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.708734,
+          33.653141
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Parker",
+        "rules": "No Parking \u2014 Street Cleaning North side Wed or Thu 10am-12pm",
+        "full_address": "9191 Parker",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.708878,
+          33.653063
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Parker",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "8943 Parker",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.704684,
+          33.656893
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Parker",
+        "rules": "2 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "3644 Parker",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.706143,
+          33.655884
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Parker",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "1768 Parker",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.705985,
+          33.656068
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Parker",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "7107 Parker",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.704707,
+          33.656883
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Parker",
+        "rules": "4 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "9814 Parker",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.705468,
+          33.659463
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Irvine Boulevard",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "5376 Irvine Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.701532,
+          33.659808
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Hammond",
+        "rules": "4 Parking Thu 8am-10am Except by Permit",
+        "full_address": "5524 Hammond",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.701546,
+          33.659818
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Hammond",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9068 Hammond",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.706846,
+          33.654121
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Cromwell",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "8523 Cromwell",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.707543,
+          33.65231
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Goodyear",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "4746 Goodyear",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.705538,
+          33.659024
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Irvine Boulevard",
+        "rules": "2 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "5148 Irvine Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.705612,
+          33.659381
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Irvine Boulevard",
+        "rules": "2 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "8319 Irvine Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    }
+  ]
+}

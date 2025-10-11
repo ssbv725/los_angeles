@@ -1,0 +1,1431 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.728309,
+          33.636479
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "San Diego Freeway",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "1135 San Diego Freeway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.728895,
+          33.637247
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "San Diego Freeway",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "8317 San Diego Freeway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.731919,
+          33.640714
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Dennis Heights",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "1329 Dennis Heights",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.722332,
+          33.630941
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Auto Center Drive",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "9597 Auto Center Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.723658,
+          33.63207
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Auto Center Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5170 Auto Center Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.721735,
+          33.634184
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Auto Center Drive",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 8am-10am",
+        "full_address": "3300 Auto Center Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.721722,
+          33.634154
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Auto Center Drive",
+        "rules": "2 Parking Mon 8am-10am Except by Permit",
+        "full_address": "7573 Auto Center Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.721671,
+          33.635129
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Oldfield",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 10am-12pm",
+        "full_address": "7641 Oldfield",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.723284,
+          33.631751
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Auto Center Drive",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "4690 Auto Center Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.719879,
+          33.631399
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Revson",
+        "rules": "4 Parking Fri 7am-9am Except by Permit",
+        "full_address": "1677 Revson",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.719917,
+          33.631402
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Revson",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "4474 Revson",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.720864,
+          33.632517
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Auto Center Drive",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "1275 Auto Center Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.720607,
+          33.632104
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Auto Center Drive",
+        "rules": "2 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "7405 Auto Center Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.721225,
+          33.633099
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Auto Center Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "9002 Auto Center Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.721521,
+          33.633696
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Auto Center Drive",
+        "rules": "4 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "542 Auto Center Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.721643,
+          33.633975
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Auto Center Drive",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 8am-10am",
+        "full_address": "7004 Auto Center Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.71951,
+          33.633633
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "McLaren",
+        "rules": "1 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "1486 McLaren",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.718967,
+          33.633936
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "McLaren",
+        "rules": "No Parking \u2014 Street Cleaning North side Wed or Thu 8am-10am",
+        "full_address": "4711 McLaren",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.717589,
+          33.635979
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "McLaren",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "3115 McLaren",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.717748,
+          33.635695
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "McLaren",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "8658 McLaren",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.719566,
+          33.635184
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Oldfield",
+        "rules": "4 Parking Tue 7am-9am Except by Permit",
+        "full_address": "728 Oldfield",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.719638,
+          33.635209
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Oldfield",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5982 Oldfield",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.720569,
+          33.634194
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Rockfield Boulevard",
+        "rules": "No Parking \u2014 Street Cleaning West side Mon or Tue 10am-12pm",
+        "full_address": "1304 Rockfield Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.720519,
+          33.634003
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Rockfield Boulevard",
+        "rules": "2 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "7394 Rockfield Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.719544,
+          33.632129
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Rockfield Boulevard",
+        "rules": "1 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "3758 Rockfield Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.719709,
+          33.632343
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Rockfield Boulevard",
+        "rules": "4 Parking Tue 7am-9am Except by Permit",
+        "full_address": "7084 Rockfield Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.720816,
+          33.633321
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "McLaren",
+        "rules": "1 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "5864 McLaren",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.71914,
+          33.633816
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "McLaren",
+        "rules": "1 Parking Fri 8am-10am Except by Permit",
+        "full_address": "5847 McLaren",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.728918,
+          33.63308
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Research Drive",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "531 Research Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.719256,
+          33.63507
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Oldfield",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "3135 Oldfield",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.720868,
+          33.636271
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Rockfield Boulevard",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "873 Rockfield Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.720564,
+          33.634176
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Rockfield Boulevard",
+        "rules": "4 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "5348 Rockfield Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.721404,
+          33.635222
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Oldfield",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "1853 Oldfield",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.71935,
+          33.636815
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Whatney",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "1580 Whatney",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.717506,
+          33.636244
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "McLaren",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5187 McLaren",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.717716,
+          33.635753
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "McLaren",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "9700 McLaren",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.718155,
+          33.637403
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Burroughs",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4859 Burroughs",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.722276,
+          33.636827
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Whatney",
+        "rules": "1 Parking Tue 7am-9am Except by Permit",
+        "full_address": "2256 Whatney",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.722319,
+          33.636826
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Whatney",
+        "rules": "No Parking \u2014 Street Cleaning East side Wed or Thu 8am-10am",
+        "full_address": "4926 Whatney",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.719359,
+          33.636816
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Whatney",
+        "rules": "4 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "9365 Whatney",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.721031,
+          33.637452
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Rockfield Boulevard",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "3512 Rockfield Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.721042,
+          33.637516
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Rockfield Boulevard",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "3095 Rockfield Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.720857,
+          33.636193
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Rockfield Boulevard",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "254 Rockfield Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.722137,
+          33.636829
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Whatney",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 8am-10am",
+        "full_address": "1880 Whatney",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.721131,
+          33.63815
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Rockfield Boulevard",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "3798 Rockfield Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.721147,
+          33.638257
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Rockfield Boulevard",
+        "rules": "1 Parking Wed 8am-10am Except by Permit",
+        "full_address": "7881 Rockfield Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.719596,
+          33.632197
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Rockfield Boulevard",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7967 Rockfield Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.719796,
+          33.632462
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Rockfield Boulevard",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7394 Rockfield Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.71966,
+          33.631399
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Revson",
+        "rules": "2 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "3361 Revson",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.719496,
+          33.631443
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Revson",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "1199 Revson",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.727366,
+          33.634151
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Cunningham Orchard",
+        "rules": "4 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "1785 Cunningham Orchard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.727128,
+          33.63386
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Cunningham Orchard",
+        "rules": "4 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "1719 Cunningham Orchard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.730783,
+          33.638786
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "San Diego Freeway",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "5265 San Diego Freeway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.718131,
+          33.637426
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Burroughs",
+        "rules": "1 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "4733 Burroughs",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.718208,
+          33.637344
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Burroughs",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "2965 Burroughs",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.728951,
+          33.633099
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Research Drive",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 10am-12pm",
+        "full_address": "8420 Research Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.724912,
+          33.63214
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "San Diego Freeway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "6249 San Diego Freeway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.725246,
+          33.632427
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "San Diego Freeway",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "3099 San Diego Freeway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.724496,
+          33.631477
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Rachel Grove",
+        "rules": "1 Parking Wed 7am-9am Except by Permit",
+        "full_address": "9518 Rachel Grove",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.728197,
+          33.636753
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Lewis Walks",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9544 Lewis Walks",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.727935,
+          33.637111
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Stephanie Place",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "9438 Stephanie Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.727934,
+          33.637171
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Stephanie Place",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "8305 Stephanie Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.721147,
+          33.638258
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Rockfield Boulevard",
+        "rules": "1 Parking Fri 9am-11am Except by Permit",
+        "full_address": "3616 Rockfield Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.721007,
+          33.637303
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Rockfield Boulevard",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "9181 Rockfield Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.720959,
+          33.638224
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Douglas Common",
+        "rules": "No Parking \u2014 Street Cleaning West side Mon or Tue 8am-10am",
+        "full_address": "2566 Douglas Common",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.721219,
+          33.63309
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Auto Center Drive",
+        "rules": "4 Parking Tue 7am-9am Except by Permit",
+        "full_address": "6998 Auto Center Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.720743,
+          33.632323
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Auto Center Drive",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "4097 Auto Center Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.720554,
+          33.633243
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "McLaren",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "3882 McLaren",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.739247,
+          33.64575
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Christopher Street",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "6361 Christopher Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.721695,
+          33.638333
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Billy Ramp",
+        "rules": "No Parking \u2014 Street Cleaning East side Wed or Thu 8am-10am",
+        "full_address": "6651 Billy Ramp",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    }
+  ]
+}

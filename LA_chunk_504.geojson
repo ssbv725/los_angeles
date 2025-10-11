@@ -1,0 +1,43 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.866673,
+          33.688557
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "McDurmott West",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 10am-12pm",
+        "full_address": "2252 McDurmott West",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.867774,
+          33.68903
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "McDurmott West",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "4985 McDurmott West",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    }
+  ]
+}

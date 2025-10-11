@@ -1,0 +1,97 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.80836,
+          33.609706
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "San Joaquin Hills Transportation Corridor",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "2431 San Joaquin Hills Transportation Corridor",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.792257,
+          33.604664
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Melanie Heights",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "888 Melanie Heights",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.791399,
+          33.604314
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Melanie Heights",
+        "rules": "4 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "4091 Melanie Heights",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.794007,
+          33.604957
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "San Joaquin Hills Transportation Corridor",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "1120 San Joaquin Hills Transportation Corridor",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    }
+  ]
+}

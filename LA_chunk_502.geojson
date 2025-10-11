@@ -1,0 +1,176 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.067966,
+          33.821815
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "East Tula Street",
+        "rules": "2 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "6651 East Tula Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.067343,
+          33.821842
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "East Tula Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "4922 East Tula Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.067407,
+          33.821832
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "East Tula Street",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7726 East Tula Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.06789,
+          33.821816
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "East Tula Street",
+        "rules": "4 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "1698 East Tula Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.068009,
+          33.821815
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "East Tula Street",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7432 East Tula Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.068584,
+          33.819853
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "North Thornlake Avenue",
+        "rules": "2 Parking Mon 8am-10am Except by Permit",
+        "full_address": "9697 North Thornlake Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.067378,
+          33.821837
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "East Tula Street",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "2453 East Tula Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.067404,
+          33.821833
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "East Tula Street",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 10am-12pm",
+        "full_address": "8397 East Tula Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.069686,
+          33.819313
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Kemble Avenue",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "5330 Kemble Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    }
+  ]
+}

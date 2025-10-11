@@ -1,0 +1,5193 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.803478,
+          33.637785
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Sunrose",
+        "rules": "4 Parking Thu 9am-11am Except by Permit",
+        "full_address": "6733 Sunrose",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.803319,
+          33.637986
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Sunrose",
+        "rules": "2 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "6401 Sunrose",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.803662,
+          33.639044
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Purple Sage",
+        "rules": "1 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "4825 Purple Sage",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.803646,
+          33.639128
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Purple Sage",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "8419 Purple Sage",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.801194,
+          33.63871
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Willowleaf",
+        "rules": "1 Parking Wed 7am-9am Except by Permit",
+        "full_address": "9939 Willowleaf",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.801136,
+          33.638717
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Willowleaf",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5887 Willowleaf",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.800297,
+          33.638844
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Willowleaf",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "8958 Willowleaf",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.800331,
+          33.638839
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Willowleaf",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "9945 Willowleaf",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.80122,
+          33.636881
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Turtle Rock Drive",
+        "rules": "No Parking \u2014 Street Cleaning North side Mon or Tue 8am-10am",
+        "full_address": "9893 Turtle Rock Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.801059,
+          33.637139
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Turtle Rock Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4664 Turtle Rock Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.801299,
+          33.639645
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Turtle Rock Drive",
+        "rules": "4 Parking Tue 8am-10am Except by Permit",
+        "full_address": "5860 Turtle Rock Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.801155,
+          33.639443
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Turtle Rock Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5056 Turtle Rock Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.799995,
+          33.63904
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Daylight",
+        "rules": "No Parking \u2014 Street Cleaning North side Mon or Tue 8am-10am",
+        "full_address": "5669 Daylight",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.800035,
+          33.63918
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Daylight",
+        "rules": "2 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "2041 Daylight",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.800469,
+          33.638819
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Willowleaf",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "8848 Willowleaf",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.800429,
+          33.638825
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Willowleaf",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "3658 Willowleaf",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.79971,
+          33.638942
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Willowleaf",
+        "rules": "No Parking \u2014 Street Cleaning West side Fri or Mon 8am-10am",
+        "full_address": "5505 Willowleaf",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.799654,
+          33.638947
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Willowleaf",
+        "rules": "4 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "304 Willowleaf",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.799583,
+          33.638943
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Willowleaf",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "3352 Willowleaf",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.799774,
+          33.638932
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Willowleaf",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5232 Willowleaf",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.798895,
+          33.638665
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Willowleaf",
+        "rules": "No Parking \u2014 Street Cleaning West side Fri or Mon 10am-12pm",
+        "full_address": "9485 Willowleaf",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.799274,
+          33.639857
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Morning Sun",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4475 Morning Sun",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.798695,
+          33.638264
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Willowleaf",
+        "rules": "4 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "7466 Willowleaf",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.800878,
+          33.637545
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Turtle Rock Drive",
+        "rules": "4 Parking Fri 8am-10am Except by Permit",
+        "full_address": "7852 Turtle Rock Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.800058,
+          33.640868
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Morning Breeze",
+        "rules": "No Parking \u2014 Street Cleaning South side Wed or Thu 10am-12pm",
+        "full_address": "1110 Morning Breeze",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.800052,
+          33.640866
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Morning Breeze",
+        "rules": "No Parking \u2014 Street Cleaning South side Wed or Thu 10am-12pm",
+        "full_address": "2459 Morning Breeze",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.799836,
+          33.640787
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Morning Breeze",
+        "rules": "No Parking \u2014 Street Cleaning North side Thu or Fri 8am-10am",
+        "full_address": "9493 Morning Breeze",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.799667,
+          33.640719
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Morning Breeze",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6846 Morning Breeze",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.800035,
+          33.639178
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Daylight",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "8539 Daylight",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.798515,
+          33.641041
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Morning Sun",
+        "rules": "1 Parking Fri 8am-10am Except by Permit",
+        "full_address": "8646 Morning Sun",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.798438,
+          33.640859
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Morning Sun",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 10am-12pm",
+        "full_address": "4389 Morning Sun",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.798407,
+          33.640873
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Morning Sun",
+        "rules": "No Parking \u2014 Street Cleaning North side Wed or Thu 8am-10am",
+        "full_address": "3385 Morning Sun",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.799296,
+          33.639672
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Morning Sun",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "8325 Morning Sun",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.807384,
+          33.643791
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Brigmore Aisle",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "8529 Brigmore Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.807416,
+          33.64376
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Brigmore Aisle",
+        "rules": "4 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "7153 Brigmore Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.807424,
+          33.643751
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Brigmore Aisle",
+        "rules": "1 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "4615 Brigmore Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.807561,
+          33.644263
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Haggerston Aisle",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "4680 Haggerston Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.807621,
+          33.644399
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Haggerston Aisle",
+        "rules": "No Parking \u2014 Street Cleaning South side Mon or Tue 8am-10am",
+        "full_address": "4388 Haggerston Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806949,
+          33.644213
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Brigmore Aisle",
+        "rules": "No Parking \u2014 Street Cleaning West side Fri or Mon 10am-12pm",
+        "full_address": "1551 Brigmore Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806979,
+          33.644189
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Brigmore Aisle",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 8am-10am",
+        "full_address": "6794 Brigmore Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.80692,
+          33.644765
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Tullivers Aisle",
+        "rules": "1 Parking Fri 9am-11am Except by Permit",
+        "full_address": "2190 Tullivers Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806398,
+          33.644471
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Brigmore Aisle",
+        "rules": "4 Parking Fri 8am-10am Except by Permit",
+        "full_address": "5078 Brigmore Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806358,
+          33.644482
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Brigmore Aisle",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "3345 Brigmore Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.807101,
+          33.644072
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Brigmore Aisle",
+        "rules": "No Parking \u2014 Street Cleaning West side Wed or Thu 8am-10am",
+        "full_address": "9036 Brigmore Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.807003,
+          33.644165
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Brigmore Aisle",
+        "rules": "1 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "9502 Brigmore Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.80614,
+          33.644734
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Longbourn Aisle",
+        "rules": "2 Parking Tue 9am-11am Except by Permit",
+        "full_address": "3883 Longbourn Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806133,
+          33.644693
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Longbourn Aisle",
+        "rules": "1 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "3387 Longbourn Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.805904,
+          33.644557
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Brigmore Aisle",
+        "rules": "No Parking \u2014 Street Cleaning South side Wed or Thu 10am-12pm",
+        "full_address": "3605 Brigmore Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.805865,
+          33.644561
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Brigmore Aisle",
+        "rules": "1 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "6985 Brigmore Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806335,
+          33.644489
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Brigmore Aisle",
+        "rules": "1 Parking Tue 8am-10am Except by Permit",
+        "full_address": "8722 Brigmore Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.80632,
+          33.644493
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Brigmore Aisle",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 10am-12pm",
+        "full_address": "7642 Brigmore Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.805428,
+          33.644695
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Brigmore Aisle",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7782 Brigmore Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.805427,
+          33.644696
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Brigmore Aisle",
+        "rules": "2 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "2968 Brigmore Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.805854,
+          33.644562
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Brigmore Aisle",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "1742 Brigmore Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.805532,
+          33.64412
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Canyon Park",
+        "rules": "1 Parking Mon 8am-10am Except by Permit",
+        "full_address": "6702 Canyon Park",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.805022,
+          33.644774
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Brigmore Aisle",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "703 Brigmore Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.805031,
+          33.644774
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Brigmore Aisle",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "4866 Brigmore Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.805237,
+          33.644752
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Brigmore Aisle",
+        "rules": "1 Parking Mon 9am-11am Except by Permit",
+        "full_address": "8130 Brigmore Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.805195,
+          33.644759
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Brigmore Aisle",
+        "rules": "4 Parking Tue 8am-10am Except by Permit",
+        "full_address": "7620 Brigmore Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.80521,
+          33.645066
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Brigmore Aisle",
+        "rules": "1 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "9320 Brigmore Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.804961,
+          33.644777
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Brigmore Aisle",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 8am-10am",
+        "full_address": "3080 Brigmore Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.805039,
+          33.644773
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Brigmore Aisle",
+        "rules": "No Parking \u2014 Street Cleaning East side Fri or Mon 8am-10am",
+        "full_address": "4932 Brigmore Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.805889,
+          33.64024
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Galaxy",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "2394 Galaxy",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806316,
+          33.639917
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Andromeda",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "906 Andromeda",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806113,
+          33.639689
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Andromeda",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 10am-12pm",
+        "full_address": "9169 Andromeda",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806108,
+          33.639617
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Andromeda",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "6234 Andromeda",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.805922,
+          33.639978
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Galaxy",
+        "rules": "2 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "7621 Galaxy",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.807252,
+          33.640395
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Andromeda",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "2626 Andromeda",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.807257,
+          33.640396
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Andromeda",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "227 Andromeda",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.807214,
+          33.640313
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Mira",
+        "rules": "No Parking \u2014 Street Cleaning West side Thu or Fri 8am-10am",
+        "full_address": "4782 Mira",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806867,
+          33.640314
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Andromeda",
+        "rules": "1 Parking Thu 9am-11am Except by Permit",
+        "full_address": "3698 Andromeda",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806844,
+          33.640302
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Andromeda",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 10am-12pm",
+        "full_address": "7760 Andromeda",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.807223,
+          33.640257
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Mira",
+        "rules": "4 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "2282 Mira",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.804514,
+          33.642524
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Paddington Aisle",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "665 Paddington Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.802636,
+          33.643995
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Hillsborough",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "951 Hillsborough",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.802546,
+          33.643917
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Hillsborough",
+        "rules": "2 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "6102 Hillsborough",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.802985,
+          33.644337
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Hillsborough",
+        "rules": "1 Parking Fri 8am-10am Except by Permit",
+        "full_address": "6743 Hillsborough",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.803037,
+          33.644402
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Hillsborough",
+        "rules": "4 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "6898 Hillsborough",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.802896,
+          33.643179
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Ridgeline Drive",
+        "rules": "1 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "1832 Ridgeline Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.800967,
+          33.644909
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Ridgeline Drive",
+        "rules": "4 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "849 Ridgeline Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.802596,
+          33.64396
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Hillsborough",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "9502 Hillsborough",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.802612,
+          33.643974
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Hillsborough",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "117 Hillsborough",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.804488,
+          33.64253
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Paddington Aisle",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "999 Paddington Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.805542,
+          33.644175
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Canyon Park",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "7139 Canyon Park",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.805564,
+          33.644256
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Canyon Park",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "3029 Canyon Park",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.805816,
+          33.643371
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Canyon Park",
+        "rules": "No Parking \u2014 Street Cleaning North side Thu or Fri 10am-12pm",
+        "full_address": "1356 Canyon Park",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.807144,
+          33.639415
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Ridgeline Drive",
+        "rules": "2 Parking Mon 9am-11am Except by Permit",
+        "full_address": "3003 Ridgeline Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.807127,
+          33.639404
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Ridgeline Drive",
+        "rules": "1 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "1364 Ridgeline Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.807883,
+          33.640232
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Andromeda",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "2651 Andromeda",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.807901,
+          33.640213
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Andromeda",
+        "rules": "2 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "4815 Andromeda",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806231,
+          33.639307
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Andromeda",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7623 Andromeda",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.80627,
+          33.639232
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Andromeda",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "7179 Andromeda",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.80504,
+          33.639135
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Ridgeline Drive",
+        "rules": "2 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "1264 Ridgeline Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.805145,
+          33.639078
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Ridgeline Drive",
+        "rules": "1 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "3573 Ridgeline Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.807069,
+          33.639366
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Ridgeline Drive",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 8am-10am",
+        "full_address": "8655 Ridgeline Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.804436,
+          33.640661
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Ridgeline Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "3963 Ridgeline Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.804433,
+          33.640665
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Ridgeline Drive",
+        "rules": "4 Parking Fri 7am-9am Except by Permit",
+        "full_address": "9012 Ridgeline Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.804088,
+          33.641278
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Ridgeline Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5997 Ridgeline Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.805543,
+          33.641962
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Turtle Rock Drive",
+        "rules": "No Parking \u2014 Street Cleaning South side Fri or Mon 8am-10am",
+        "full_address": "8035 Turtle Rock Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.803943,
+          33.64092
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Turtle Rock Drive",
+        "rules": "4 Parking Wed 8am-10am Except by Permit",
+        "full_address": "2740 Turtle Rock Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806858,
+          33.644621
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Tullivers Aisle",
+        "rules": "1 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "1946 Tullivers Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806892,
+          33.644696
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Tullivers Aisle",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8273 Tullivers Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806222,
+          33.639323
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Andromeda",
+        "rules": "No Parking \u2014 Street Cleaning West side Fri or Mon 8am-10am",
+        "full_address": "6098 Andromeda",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806264,
+          33.639243
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Andromeda",
+        "rules": "4 Parking Wed 7am-9am Except by Permit",
+        "full_address": "1765 Andromeda",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.805312,
+          33.639968
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Delphinus",
+        "rules": "No Parking \u2014 Street Cleaning South side Fri or Mon 8am-10am",
+        "full_address": "740 Delphinus",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806108,
+          33.639614
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Andromeda",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5737 Andromeda",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806108,
+          33.639612
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Andromeda",
+        "rules": "2 Parking Mon 9am-11am Except by Permit",
+        "full_address": "7266 Andromeda",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.805326,
+          33.639873
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Delphinus",
+        "rules": "1 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "3113 Delphinus",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.801597,
+          33.639059
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Tumbleweed",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "1205 Tumbleweed",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.801549,
+          33.638989
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Tumbleweed",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "5167 Tumbleweed",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.801863,
+          33.638573
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Willowleaf",
+        "rules": "2 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "3439 Willowleaf",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.80176,
+          33.638601
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Willowleaf",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 8am-10am",
+        "full_address": "7652 Willowleaf",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.801057,
+          33.638727
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Willowleaf",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "9790 Willowleaf",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.801585,
+          33.639047
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Tumbleweed",
+        "rules": "No Parking \u2014 Street Cleaning South side Mon or Tue 8am-10am",
+        "full_address": "7190 Tumbleweed",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.801542,
+          33.638976
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Tumbleweed",
+        "rules": "No Parking \u2014 Street Cleaning West side Thu or Fri 8am-10am",
+        "full_address": "431 Tumbleweed",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.799997,
+          33.638325
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Rainbow Ridge",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8591 Rainbow Ridge",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.799994,
+          33.638329
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Rainbow Ridge",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "249 Rainbow Ridge",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806137,
+          33.644716
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Longbourn Aisle",
+        "rules": "4 Parking Wed 7am-9am Except by Permit",
+        "full_address": "5911 Longbourn Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806205,
+          33.64523
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Longbourn Aisle",
+        "rules": "4 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "3428 Longbourn Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806115,
+          33.645218
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Longbourn Aisle",
+        "rules": "1 Parking Fri 8am-10am Except by Permit",
+        "full_address": "6635 Longbourn Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.803881,
+          33.638393
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Purple Sage",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "2799 Purple Sage",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.804162,
+          33.638145
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Purple Sage",
+        "rules": "No Parking \u2014 Street Cleaning North side Wed or Thu 8am-10am",
+        "full_address": "8131 Purple Sage",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.804077,
+          33.638196
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Purple Sage",
+        "rules": "1 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "7144 Purple Sage",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.803657,
+          33.639071
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Purple Sage",
+        "rules": "4 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "8408 Purple Sage",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.803305,
+          33.638664
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Willowleaf",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5116 Willowleaf",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.80349,
+          33.638742
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Willowleaf",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "1543 Willowleaf",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.801938,
+          33.640183
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Highland View",
+        "rules": "No Parking \u2014 Street Cleaning South side Wed or Thu 8am-10am",
+        "full_address": "265 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.801955,
+          33.640166
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Highland View",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "4805 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.801204,
+          33.639518
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Turtle Rock Drive",
+        "rules": "1 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "2448 Turtle Rock Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.80218,
+          33.640405
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Turtle Rock Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "300 Turtle Rock Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.802174,
+          33.640402
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Turtle Rock Drive",
+        "rules": "2 Parking Thu 9am-11am Except by Permit",
+        "full_address": "3641 Turtle Rock Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.802944,
+          33.639785
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Highland View",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9244 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.802916,
+          33.639741
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Highland View",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "3317 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.802502,
+          33.639585
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Highland View",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "8469 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.802502,
+          33.639585
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Highland View",
+        "rules": "2 Parking Tue 8am-10am Except by Permit",
+        "full_address": "7921 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.802732,
+          33.639075
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Tommy Points",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4917 Tommy Points",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.804358,
+          33.640349
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Highland View",
+        "rules": "No Parking \u2014 Street Cleaning East side Mon or Tue 8am-10am",
+        "full_address": "1345 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.804354,
+          33.640356
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Highland View",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "1555 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.804273,
+          33.640184
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Highland View",
+        "rules": "4 Parking Fri 8am-10am Except by Permit",
+        "full_address": "1152 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.804121,
+          33.640717
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Highland View",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9277 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.8038,
+          33.640665
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Highland View",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "7284 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.807593,
+          33.643519
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Turtle Rock Drive",
+        "rules": "No Parking \u2014 Street Cleaning East side Fri or Mon 10am-12pm",
+        "full_address": "5157 Turtle Rock Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.805836,
+          33.643351
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Canyon Park",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "7445 Canyon Park",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.805751,
+          33.643437
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Canyon Park",
+        "rules": "No Parking \u2014 Street Cleaning North side Thu or Fri 8am-10am",
+        "full_address": "292 Canyon Park",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.805063,
+          33.641496
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Turtle Rock Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "2469 Turtle Rock Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.807398,
+          33.643371
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Turtle Rock Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8958 Turtle Rock Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.802264,
+          33.640453
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Turtle Rock Drive",
+        "rules": "4 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "1250 Turtle Rock Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.802406,
+          33.640525
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Turtle Rock Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "1316 Turtle Rock Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.803128,
+          33.640803
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Turtle Rock Drive",
+        "rules": "4 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "2528 Turtle Rock Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.803357,
+          33.64085
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Turtle Rock Drive",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "5110 Turtle Rock Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806604,
+          33.6401
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Andromeda",
+        "rules": "4 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "2120 Andromeda",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806616,
+          33.640112
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Andromeda",
+        "rules": "2 Parking Mon 7am-9am Except by Permit",
+        "full_address": "6846 Andromeda",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806371,
+          33.639952
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Andromeda",
+        "rules": "2 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "312 Andromeda",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806671,
+          33.639921
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Altair",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "6448 Altair",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806639,
+          33.640137
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Andromeda",
+        "rules": "4 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "4756 Andromeda",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806955,
+          33.640347
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Andromeda",
+        "rules": "No Parking \u2014 Street Cleaning South side Mon or Tue 8am-10am",
+        "full_address": "7102 Andromeda",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806831,
+          33.640296
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Andromeda",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "779 Andromeda",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.80663,
+          33.640226
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Titan",
+        "rules": "2 Parking Fri 9am-11am Except by Permit",
+        "full_address": "8929 Titan",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806585,
+          33.640255
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Titan",
+        "rules": "4 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "895 Titan",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.807281,
+          33.640397
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Andromeda",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "5264 Andromeda",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.807672,
+          33.640357
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Andromeda",
+        "rules": "4 Parking Thu 8am-10am Except by Permit",
+        "full_address": "1135 Andromeda",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.807277,
+          33.641086
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Capella",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "7426 Capella",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.80728,
+          33.640748
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Capella",
+        "rules": "4 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "6063 Capella",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.802546,
+          33.63751
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Candlebush",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "8748 Candlebush",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.802448,
+          33.637725
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Candlebush",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "9887 Candlebush",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.807536,
+          33.644217
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Haggerston Aisle",
+        "rules": "2 Parking Thu 9am-11am Except by Permit",
+        "full_address": "9222 Haggerston Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.807516,
+          33.644182
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Haggerston Aisle",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "6832 Haggerston Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806575,
+          33.640261
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Titan",
+        "rules": "1 Parking Mon 9am-11am Except by Permit",
+        "full_address": "7224 Titan",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.80663,
+          33.640226
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Titan",
+        "rules": "No Parking \u2014 Street Cleaning South side Tue or Wed 8am-10am",
+        "full_address": "6185 Titan",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.807266,
+          33.640794
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Capella",
+        "rules": "4 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "6532 Capella",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.803443,
+          33.637827
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Sunrose",
+        "rules": "2 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "851 Sunrose",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.803306,
+          33.638664
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Willowleaf",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "2336 Willowleaf",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.802805,
+          33.638389
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Willowleaf",
+        "rules": "1 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "4381 Willowleaf",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.802709,
+          33.638366
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Willowleaf",
+        "rules": "2 Parking Wed 8am-10am Except by Permit",
+        "full_address": "5036 Willowleaf",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.802916,
+          33.638415
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Willowleaf",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4094 Willowleaf",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.80269,
+          33.638361
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Willowleaf",
+        "rules": "2 Parking Mon 9am-11am Except by Permit",
+        "full_address": "5529 Willowleaf",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.801789,
+          33.638595
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Willowleaf",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "4947 Willowleaf",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.801954,
+          33.638538
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Willowleaf",
+        "rules": "4 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "4158 Willowleaf",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.802423,
+          33.637795
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Candlebush",
+        "rules": "4 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "728 Candlebush",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806621,
+          33.639988
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Altair",
+        "rules": "No Parking \u2014 Street Cleaning North side Wed or Thu 8am-10am",
+        "full_address": "5259 Altair",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.80663,
+          33.639978
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Altair",
+        "rules": "2 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "5982 Altair",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.801954,
+          33.640166
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Highland View",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "5990 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.802114,
+          33.63991
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Highland View",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5725 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.802243,
+          33.639982
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Highland View",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "3690 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.80223,
+          33.639995
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Highland View",
+        "rules": "4 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "205 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.80249,
+          33.639596
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Highland View",
+        "rules": "1 Parking Wed 9am-11am Except by Permit",
+        "full_address": "9917 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.802539,
+          33.639554
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Highland View",
+        "rules": "4 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "1353 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.802115,
+          33.639909
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Highland View",
+        "rules": "4 Parking Fri 7am-9am Except by Permit",
+        "full_address": "8417 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.802171,
+          33.639852
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Highland View",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "2072 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.802309,
+          33.639918
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Highland View",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9186 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.802993,
+          33.643061
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Ridgeline Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "8805 Ridgeline Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.803598,
+          33.642286
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Ridgeline Drive",
+        "rules": "No Parking \u2014 Street Cleaning South side Fri or Mon 8am-10am",
+        "full_address": "8283 Ridgeline Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.803797,
+          33.641932
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Ridgeline Drive",
+        "rules": "4 Parking Mon 9am-11am Except by Permit",
+        "full_address": "731 Ridgeline Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.798409,
+          33.641251
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Morning Sun",
+        "rules": "1 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "386 Morning Sun",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.79839,
+          33.641268
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Morning Sun",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "6623 Morning Sun",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.798534,
+          33.640954
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Morning Sun",
+        "rules": "No Parking \u2014 Street Cleaning East side Fri or Mon 8am-10am",
+        "full_address": "3191 Morning Sun",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.798456,
+          33.640851
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Morning Sun",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "9791 Morning Sun",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.798426,
+          33.640864
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Morning Sun",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "3900 Morning Sun",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.798404,
+          33.641257
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Morning Sun",
+        "rules": "No Parking \u2014 Street Cleaning East side Tue or Wed 10am-12pm",
+        "full_address": "6333 Morning Sun",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.79841,
+          33.64125
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Morning Sun",
+        "rules": "4 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "5104 Morning Sun",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.803291,
+          33.652455
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Ridgeline Drive",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "128 Ridgeline Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806665,
+          33.656789
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Concordia",
+        "rules": "No Parking \u2014 Street Cleaning East side Fri or Mon 8am-10am",
+        "full_address": "5608 Concordia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.80674,
+          33.656721
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Concordia",
+        "rules": "2 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "4687 Concordia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.807193,
+          33.657714
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Ridgeline Drive",
+        "rules": "2 Parking Mon 8am-10am Except by Permit",
+        "full_address": "4985 Ridgeline Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.804118,
+          33.641225
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Ridgeline Drive",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "9798 Ridgeline Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.803653,
+          33.641987
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Ridgeline Drive",
+        "rules": "1 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "3343 Ridgeline Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.805194,
+          33.644759
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Brigmore Aisle",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "4387 Brigmore Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.805222,
+          33.645066
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Brigmore Aisle",
+        "rules": "1 Parking Mon 8am-10am Except by Permit",
+        "full_address": "3212 Brigmore Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.805489,
+          33.644673
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Brigmore Aisle",
+        "rules": "2 Parking Mon 7am-9am Except by Permit",
+        "full_address": "2893 Brigmore Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.80555,
+          33.64465
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Brigmore Aisle",
+        "rules": "4 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "6997 Brigmore Aisle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806939,
+          33.6574
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Ridgeline Drive",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "4953 Ridgeline Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806991,
+          33.657459
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Ridgeline Drive",
+        "rules": "4 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "8875 Ridgeline Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.805517,
+          33.658215
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "University Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "4498 University Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.803948,
+          33.640921
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Turtle Rock Drive",
+        "rules": "4 Parking Mon 9am-11am Except by Permit",
+        "full_address": "5144 Turtle Rock Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.803958,
+          33.640925
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Turtle Rock Drive",
+        "rules": "1 Parking Wed 7am-9am Except by Permit",
+        "full_address": "3346 Turtle Rock Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.803383,
+          33.640784
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Turtle Rock Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1451 Turtle Rock Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.803657,
+          33.658179
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Nicole Centers",
+        "rules": "1 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "2611 Nicole Centers",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.802458,
+          33.658227
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "University Drive",
+        "rules": "2 Parking Thu 9am-11am Except by Permit",
+        "full_address": "9016 University Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.802635,
+          33.658197
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "University Drive",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 10am-12pm",
+        "full_address": "5002 University Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.80436,
+          33.640346
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Highland View",
+        "rules": "4 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "8661 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.804261,
+          33.640232
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Highland View",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9776 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.804356,
+          33.640128
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Highland View",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5168 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.804449,
+          33.640342
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Highland View",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "1739 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.804498,
+          33.640352
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Highland View",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7024 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.804376,
+          33.640766
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Ridgeline Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8178 Ridgeline Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.80469,
+          33.639547
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Ridgeline Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "2963 Ridgeline Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.804867,
+          33.639269
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Ridgeline Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9558 Ridgeline Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.804468,
+          33.640346
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Highland View",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4811 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.804467,
+          33.640346
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Highland View",
+        "rules": "2 Parking Mon 8am-10am Except by Permit",
+        "full_address": "1166 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.802997,
+          33.644352
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Hillsborough",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "3518 Hillsborough",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.803026,
+          33.644387
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Hillsborough",
+        "rules": "1 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "4040 Hillsborough",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.799743,
+          33.638439
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Rainbow Ridge",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7622 Rainbow Ridge",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.803862,
+          33.64068
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Highland View",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "6848 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.803337,
+          33.640398
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Highland View",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "2083 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.803087,
+          33.640476
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Highland View",
+        "rules": "2 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "5845 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.803311,
+          33.640329
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Highland View",
+        "rules": "2 Parking Mon 9am-11am Except by Permit",
+        "full_address": "1721 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.803338,
+          33.640401
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Highland View",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4347 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.803128,
+          33.640523
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Highland View",
+        "rules": "1 Parking Wed 7am-9am Except by Permit",
+        "full_address": "2996 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.803109,
+          33.640515
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Highland View",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "683 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.80305,
+          33.639942
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Highland View",
+        "rules": "4 Parking Fri 9am-11am Except by Permit",
+        "full_address": "5382 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.80299,
+          33.639857
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Highland View",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9826 Highland View",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.807009,
+          33.656361
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Concordia",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "5745 Concordia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.80265,
+          33.639207
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Huber Way",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "4449 Huber Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.802733,
+          33.639074
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Huber Way",
+        "rules": "2 Parking Mon 7am-9am Except by Permit",
+        "full_address": "9809 Huber Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.806671,
+          33.656784
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Concordia",
+        "rules": "2 Parking Mon 9am-11am Except by Permit",
+        "full_address": "3581 Concordia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.8072,
+          33.656267
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Concordia",
+        "rules": "4 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "9842 Concordia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.800598,
+          33.645905
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Ridgeline Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4633 Ridgeline Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.800622,
+          33.645712
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Ridgeline Drive",
+        "rules": "4 Parking Fri 7am-9am Except by Permit",
+        "full_address": "8611 Ridgeline Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.803738,
+          33.652932
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Ridgeline Drive",
+        "rules": "2 Parking Mon 8am-10am Except by Permit",
+        "full_address": "7420 Ridgeline Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.803553,
+          33.652735
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Ridgeline Drive",
+        "rules": "2 Parking Tue 9am-11am Except by Permit",
+        "full_address": "9530 Ridgeline Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.801099,
+          33.64837
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "San Simeon",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "9960 San Simeon",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.801114,
+          33.648373
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "San Simeon",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "5167 San Simeon",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    }
+  ]
+}

@@ -1,0 +1,6426 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.854288,
+          33.66605
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Campus Drive",
+        "rules": "2 Parking Tue 8am-10am Except by Permit",
+        "full_address": "9027 Campus Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.85449,
+          33.665974
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Jamboree Road",
+        "rules": "No Parking \u2014 Street Cleaning West side Fri or Mon 10am-12pm",
+        "full_address": "1605 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.854459,
+          33.666005
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Jamboree Road",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "782 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.852259,
+          33.667579
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Diploma",
+        "rules": "4 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "569 Diploma",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.85226,
+          33.667579
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Diploma",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "964 Diploma",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.852685,
+          33.666359
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Scholarship",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "7720 Scholarship",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.852769,
+          33.666213
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Scholarship",
+        "rules": "1 Parking Fri 9am-11am Except by Permit",
+        "full_address": "3245 Scholarship",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850964,
+          33.667806
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Scholarship",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5833 Scholarship",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.851266,
+          33.667784
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Scholarship",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "2964 Scholarship",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.852205,
+          33.665656
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Graduate",
+        "rules": "No Parking \u2014 Street Cleaning East side Fri or Mon 10am-12pm",
+        "full_address": "7382 Graduate",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.852224,
+          33.665634
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Graduate",
+        "rules": "1 Parking Mon 7am-9am Except by Permit",
+        "full_address": "3260 Graduate",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.852437,
+          33.665412
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Graduate",
+        "rules": "1 Parking Fri 8am-10am Except by Permit",
+        "full_address": "4737 Graduate",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.852566,
+          33.665281
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Graduate",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "2020 Graduate",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.852505,
+          33.666539
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Scholarship",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "3887 Scholarship",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.852404,
+          33.666642
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Scholarship",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "6638 Scholarship",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.855429,
+          33.67181
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Dupont Drive",
+        "rules": "2 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "4005 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.855429,
+          33.67181
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Dupont Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "7832 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.857675,
+          33.673372
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Dupont Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4203 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.858206,
+          33.673938
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Dupont Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7221 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.854558,
+          33.674584
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Von Karman Avenue",
+        "rules": "2 Parking Fri 9am-11am Except by Permit",
+        "full_address": "7349 Von Karman Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.85448,
+          33.674693
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Von Karman Avenue",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5474 Von Karman Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.857193,
+          33.671728
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Von Karman Avenue",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "247 Von Karman Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.856905,
+          33.672022
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Von Karman Avenue",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "5241 Von Karman Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.858275,
+          33.670657
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Von Karman Avenue",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "997 Von Karman Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.858588,
+          33.670344
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Von Karman Avenue",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "6063 Von Karman Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.849707,
+          33.666428
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Buena Vista",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "7893 Buena Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850074,
+          33.666534
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Via Codina",
+        "rules": "2 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "694 Via Codina",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850088,
+          33.666909
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Buena Vista",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1981 Buena Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850087,
+          33.666897
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Buena Vista",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "3050 Buena Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.853949,
+          33.670781
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Dupont Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5401 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.853733,
+          33.670632
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Dupont Drive",
+        "rules": "1 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "5468 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.852275,
+          33.669621
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Dupont Drive",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "2993 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.852561,
+          33.66982
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Dupont Drive",
+        "rules": "No Parking \u2014 Street Cleaning South side Mon or Tue 10am-12pm",
+        "full_address": "9161 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.853916,
+          33.669367
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Teller Avenue",
+        "rules": "No Parking \u2014 Street Cleaning West side Mon or Tue 10am-12pm",
+        "full_address": "2924 Teller Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.853962,
+          33.669322
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Teller Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8333 Teller Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850686,
+          33.672675
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Teller Avenue",
+        "rules": "2 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "6419 Teller Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.85012,
+          33.67432
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Michelson Drive",
+        "rules": "4 Parking Fri 9am-11am Except by Permit",
+        "full_address": "9593 Michelson Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.848979,
+          33.673533
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Michelson Drive",
+        "rules": "No Parking \u2014 Street Cleaning South side Fri or Mon 10am-12pm",
+        "full_address": "2957 Michelson Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.851578,
+          33.671764
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Teller Avenue",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5588 Teller Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.851007,
+          33.672356
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Teller Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9667 Teller Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.849101,
+          33.674152
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Teller",
+        "rules": "2 Parking Fri 9am-11am Except by Permit",
+        "full_address": "5156 Teller",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.859839,
+          33.676378
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Michelson",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "3998 Michelson",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.857612,
+          33.673325
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Dupont Drive",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 8am-10am",
+        "full_address": "1120 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.858154,
+          33.673846
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Dupont Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "7026 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.858097,
+          33.676357
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Dupont Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "219 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.858078,
+          33.676535
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Dupont Drive",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "4159 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.861272,
+          33.673359
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Douglas",
+        "rules": "4 Parking Thu 8am-10am Except by Permit",
+        "full_address": "1730 Douglas",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.858785,
+          33.67213
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Martin",
+        "rules": "No Parking \u2014 Street Cleaning West side Thu or Fri 8am-10am",
+        "full_address": "7655 Martin",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850414,
+          33.668204
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Via Ricasol",
+        "rules": "2 Parking Fri 9am-11am Except by Permit",
+        "full_address": "4956 Via Ricasol",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850436,
+          33.66784
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Dupont Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "4221 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850439,
+          33.667806
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Dupont Drive",
+        "rules": "No Parking \u2014 Street Cleaning South side Wed or Thu 8am-10am",
+        "full_address": "4932 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850002,
+          33.668347
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Via Ricasol",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "383 Via Ricasol",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.847813,
+          33.658354
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Campus Drive",
+        "rules": "4 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "2442 Campus Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850779,
+          33.664535
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Carlson Avenue",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "1660 Carlson Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.851684,
+          33.664342
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Campus Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "6793 Campus Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.855447,
+          33.670524
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Bardeen Avenue",
+        "rules": "4 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "9280 Bardeen Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.85597,
+          33.67
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Bardeen Avenue",
+        "rules": "4 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "3924 Bardeen Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.853979,
+          33.670802
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Dupont Drive",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "8460 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.855678,
+          33.671984
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Dupont Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "1565 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.847492,
+          33.672827
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Jamboree Road",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5093 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.847456,
+          33.672861
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Jamboree Road",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "129 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.848032,
+          33.672317
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Jamboree Road",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "133 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.848198,
+          33.672149
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Jamboree Road",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "3483 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.846953,
+          33.672081
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Michelson Drive",
+        "rules": "4 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "2030 Michelson Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.848092,
+          33.672922
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Michelson Drive",
+        "rules": "2 Parking Fri 9am-11am Except by Permit",
+        "full_address": "3358 Michelson Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.847976,
+          33.672843
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Michelson Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9905 Michelson Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.851328,
+          33.668937
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Dupont Drive",
+        "rules": "2 Parking Mon 9am-11am Except by Permit",
+        "full_address": "3554 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.85133,
+          33.668939
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Dupont Drive",
+        "rules": "2 Parking Wed 8am-10am Except by Permit",
+        "full_address": "8681 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.853359,
+          33.667065
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Jamboree Road",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9211 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.852468,
+          33.669755
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Dupont Drive",
+        "rules": "1 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "5637 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.852173,
+          33.66955
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Dupont Drive",
+        "rules": "4 Parking Thu 7am-9am Except by Permit",
+        "full_address": "6113 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.857976,
+          33.677472
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Dupont Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4174 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.857998,
+          33.67727
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Dupont Drive",
+        "rules": "4 Parking Fri 7am-9am Except by Permit",
+        "full_address": "8606 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.858817,
+          33.678438
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Business Center Drive",
+        "rules": "2 Parking Mon 9am-11am Except by Permit",
+        "full_address": "7102 Business Center Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.856624,
+          33.678693
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Business Center Drive",
+        "rules": "4 Parking Fri 8am-10am Except by Permit",
+        "full_address": "4674 Business Center Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.858079,
+          33.676522
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Dupont Drive",
+        "rules": "4 Parking Thu 7am-9am Except by Permit",
+        "full_address": "9224 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.858088,
+          33.676434
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Dupont Drive",
+        "rules": "4 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "6110 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.856703,
+          33.676945
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Michelson Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7855 Michelson Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.859479,
+          33.677196
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Michelson Drive",
+        "rules": "No Parking \u2014 Street Cleaning East side Wed or Thu 10am-12pm",
+        "full_address": "9580 Michelson Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.858833,
+          33.676989
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Michelson Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "2722 Michelson Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.857992,
+          33.677322
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Dupont Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "4689 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.857964,
+          33.677586
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Dupont Drive",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "2539 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850496,
+          33.667526
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Scholarship",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "2702 Scholarship",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850369,
+          33.667361
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Dupont Drive",
+        "rules": "4 Parking Tue 7am-9am Except by Permit",
+        "full_address": "5213 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850319,
+          33.667813
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Dupont Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4132 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850318,
+          33.667895
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Dupont Drive",
+        "rules": "4 Parking Wed 7am-9am Except by Permit",
+        "full_address": "6946 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.852204,
+          33.665657
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Graduate",
+        "rules": "2 Parking Tue 9am-11am Except by Permit",
+        "full_address": "9255 Graduate",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.860513,
+          33.677641
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Michelson Drive",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "3942 Michelson Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.860497,
+          33.677634
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Michelson Drive",
+        "rules": "No Parking \u2014 Street Cleaning West side Mon or Tue 8am-10am",
+        "full_address": "8983 Michelson Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.860143,
+          33.677978
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "MacArthur Boulevard",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "8432 MacArthur Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.859437,
+          33.677181
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Michelson Drive",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "596 Michelson Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.849093,
+          33.667476
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Via Lucca",
+        "rules": "4 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "2161 Via Lucca",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.849481,
+          33.667275
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Via Lucca",
+        "rules": "2 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "3561 Via Lucca",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.851503,
+          33.675232
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Michelson Drive",
+        "rules": "4 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "761 Michelson Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.851059,
+          33.675185
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Obsidian Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6261 Obsidian Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.851044,
+          33.675201
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Obsidian Street",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "3305 Obsidian Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850369,
+          33.674491
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Michelson Drive",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "7971 Michelson Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850812,
+          33.675445
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Obsidian Street",
+        "rules": "2 Parking Mon 8am-10am Except by Permit",
+        "full_address": "8018 Obsidian Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850826,
+          33.67543
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Obsidian Street",
+        "rules": "4 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "8761 Obsidian Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.851369,
+          33.678067
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Obsidian Street",
+        "rules": "2 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "6792 Obsidian Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850184,
+          33.677817
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Obsidian Street",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 8am-10am",
+        "full_address": "8264 Obsidian Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.85219,
+          33.677239
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Obsidian Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "8063 Obsidian Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850911,
+          33.678159
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Obsidian Street",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "8067 Obsidian Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.847957,
+          33.667388
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Carlson Avenue",
+        "rules": "No Parking \u2014 Street Cleaning North side Mon or Tue 8am-10am",
+        "full_address": "7981 Carlson Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.847167,
+          33.668213
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Carlson Avenue",
+        "rules": "4 Parking Mon 8am-10am Except by Permit",
+        "full_address": "7423 Carlson Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.851348,
+          33.668954
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Dupont Drive",
+        "rules": "4 Parking Tue 8am-10am Except by Permit",
+        "full_address": "6976 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850755,
+          33.669428
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Jamboree Road",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9387 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850358,
+          33.669821
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Jamboree Road",
+        "rules": "1 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "7766 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850768,
+          33.668494
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Dupont Drive",
+        "rules": "4 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "9679 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850738,
+          33.668472
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Dupont Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7195 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.847546,
+          33.672776
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Jamboree Road",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7394 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.847412,
+          33.672903
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Jamboree Road",
+        "rules": "4 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "4895 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.854209,
+          33.666166
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Campus Drive",
+        "rules": "1 Parking Wed 8am-10am Except by Permit",
+        "full_address": "6537 Campus Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.854148,
+          33.666124
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Campus Drive",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "6074 Campus Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.853006,
+          33.667172
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Jamboree Road",
+        "rules": "No Parking \u2014 Street Cleaning East side Wed or Thu 10am-12pm",
+        "full_address": "3742 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.852193,
+          33.667533
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Diploma",
+        "rules": "2 Parking Mon 8am-10am Except by Permit",
+        "full_address": "414 Diploma",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.852111,
+          33.667476
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Diploma",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "7646 Diploma",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.85193,
+          33.668247
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Jamboree Road",
+        "rules": "1 Parking Wed 7am-9am Except by Permit",
+        "full_address": "9682 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.849037,
+          33.671152
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Jamboree Road",
+        "rules": "No Parking \u2014 Street Cleaning East side Mon or Tue 8am-10am",
+        "full_address": "1176 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.848992,
+          33.671202
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Jamboree Road",
+        "rules": "2 Parking Wed 8am-10am Except by Permit",
+        "full_address": "1022 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.858715,
+          33.657483
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Fairchild Road",
+        "rules": "4 Parking Tue 7am-9am Except by Permit",
+        "full_address": "9096 Fairchild Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850094,
+          33.666983
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Buena Vista",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6468 Buena Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850054,
+          33.667181
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Rachael Underpass",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9039 Rachael Underpass",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.849206,
+          33.667365
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Via Lucca",
+        "rules": "4 Parking Fri 8am-10am Except by Permit",
+        "full_address": "1450 Via Lucca",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.849018,
+          33.667549
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Via Lucca",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "3777 Via Lucca",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850048,
+          33.667289
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Livingston Loaf",
+        "rules": "2 Parking Fri 9am-11am Except by Permit",
+        "full_address": "7367 Livingston Loaf",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850076,
+          33.667306
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Livingston Loaf",
+        "rules": "1 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "2181 Livingston Loaf",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850157,
+          33.667172
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Kelley Radial",
+        "rules": "4 Parking Fri 8am-10am Except by Permit",
+        "full_address": "5358 Kelley Radial",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850345,
+          33.667442
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Dupont Drive",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "8664 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850265,
+          33.667388
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Dupont Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4595 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850193,
+          33.667273
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Alexis Vista",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "2841 Alexis Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850182,
+          33.667285
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Alexis Vista",
+        "rules": "2 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "6303 Alexis Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.860976,
+          33.658675
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Eric Square",
+        "rules": "No Parking \u2014 Street Cleaning East side Mon or Tue 10am-12pm",
+        "full_address": "1168 Eric Square",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.860859,
+          33.658595
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Eric Square",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9456 Eric Square",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.856608,
+          33.678709
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Business Center Drive",
+        "rules": "4 Parking Thu 8am-10am Except by Permit",
+        "full_address": "7603 Business Center Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.858607,
+          33.678349
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Business Center Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "7774 Business Center Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.859957,
+          33.676431
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Michelson",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6839 Michelson",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.860731,
+          33.677084
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "MacArthur Boulevard",
+        "rules": "2 Parking Tue 8am-10am Except by Permit",
+        "full_address": "4382 MacArthur Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.860584,
+          33.677308
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "MacArthur Boulevard",
+        "rules": "4 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "3352 MacArthur Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.859359,
+          33.672533
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Martin",
+        "rules": "4 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "2046 Martin",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.858175,
+          33.670757
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Von Karman Avenue",
+        "rules": "4 Parking Wed 9am-11am Except by Permit",
+        "full_address": "5953 Von Karman Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.858303,
+          33.670629
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Von Karman Avenue",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 8am-10am",
+        "full_address": "2467 Von Karman Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.856833,
+          33.672095
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Von Karman Avenue",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 10am-12pm",
+        "full_address": "2428 Von Karman Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.857069,
+          33.671855
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Von Karman Avenue",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "2499 Von Karman Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.853203,
+          33.676113
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Michelson Drive",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "3383 Michelson Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.85329,
+          33.67646
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Von Karman Avenue",
+        "rules": "4 Parking Wed 8am-10am Except by Permit",
+        "full_address": "7882 Von Karman Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.854297,
+          33.674947
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Von Karman Avenue",
+        "rules": "4 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "8718 Von Karman Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.854648,
+          33.674463
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Von Karman Avenue",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "1553 Von Karman Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.853611,
+          33.676306
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Michelson Drive",
+        "rules": "2 Parking Thu 9am-11am Except by Permit",
+        "full_address": "7854 Michelson Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.859869,
+          33.678823
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "MacArthur Boulevard",
+        "rules": "No Parking \u2014 Street Cleaning East side Fri or Mon 10am-12pm",
+        "full_address": "3354 MacArthur Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.859542,
+          33.679331
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "MacArthur Boulevard",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1104 MacArthur Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.860507,
+          33.677639
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Michelson Drive",
+        "rules": "1 Parking Tue 7am-9am Except by Permit",
+        "full_address": "533 Michelson Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.861399,
+          33.676428
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "MacArthur Boulevard",
+        "rules": "4 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "5859 MacArthur Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.849654,
+          33.666393
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Buena Vista",
+        "rules": "No Parking \u2014 Street Cleaning East side Tue or Wed 8am-10am",
+        "full_address": "2144 Buena Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.849554,
+          33.665807
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Carlson Avenue",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7810 Carlson Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.849801,
+          33.665558
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Carlson Avenue",
+        "rules": "4 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "2658 Carlson Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.847629,
+          33.66772
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Carlson Avenue",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4519 Carlson Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850101,
+          33.66651
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Via Codina",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8781 Via Codina",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.846911,
+          33.672052
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Michelson Drive",
+        "rules": "4 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "3239 Michelson Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.848103,
+          33.67293
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Michelson Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "2890 Michelson Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.848762,
+          33.673383
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Michelson Drive",
+        "rules": "4 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "8905 Michelson Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.853159,
+          33.676367
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Robinson Camp",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "7343 Robinson Camp",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.853027,
+          33.676031
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Michelson Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "1241 Michelson Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.853052,
+          33.676043
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Michelson Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "847 Michelson Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.852444,
+          33.675752
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Michelson Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4118 Michelson Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.852451,
+          33.675756
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Michelson Drive",
+        "rules": "1 Parking Thu 8am-10am Except by Permit",
+        "full_address": "3941 Michelson Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.861352,
+          33.658936
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Centerpointe",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "8655 Centerpointe",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.860575,
+          33.659593
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Jamboree Road",
+        "rules": "No Parking \u2014 Street Cleaning East side Tue or Wed 8am-10am",
+        "full_address": "1416 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.860795,
+          33.659376
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Jamboree Road",
+        "rules": "2 Parking Mon 8am-10am Except by Permit",
+        "full_address": "3177 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.860857,
+          33.658593
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Jennings Run",
+        "rules": "1 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "823 Jennings Run",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.860839,
+          33.658581
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Jennings Run",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4962 Jennings Run",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.861382,
+          33.658957
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Centerpointe",
+        "rules": "2 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "1420 Centerpointe",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.861346,
+          33.658932
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Centerpointe",
+        "rules": "No Parking \u2014 Street Cleaning South side Mon or Tue 10am-12pm",
+        "full_address": "128 Centerpointe",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.861953,
+          33.658455
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Jamboree Road",
+        "rules": "4 Parking Tue 7am-9am Except by Permit",
+        "full_address": "5357 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.859915,
+          33.660453
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Fairchild Road",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 8am-10am",
+        "full_address": "2490 Fairchild Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.85987,
+          33.66042
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Fairchild Road",
+        "rules": "No Parking \u2014 Street Cleaning West side Wed or Thu 8am-10am",
+        "full_address": "3361 Fairchild Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.858636,
+          33.661549
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Jamboree Road",
+        "rules": "1 Parking Mon 8am-10am Except by Permit",
+        "full_address": "9310 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.858846,
+          33.655996
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Fairchild Road",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 10am-12pm",
+        "full_address": "5307 Fairchild Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.859857,
+          33.66041
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Fairchild Road",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6862 Fairchild Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.860918,
+          33.659528
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Jamboree Road",
+        "rules": "4 Parking Mon 9am-11am Except by Permit",
+        "full_address": "628 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.856056,
+          33.664316
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Birch Street",
+        "rules": "1 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "5473 Birch Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.855294,
+          33.664887
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Jamboree Road",
+        "rules": "1 Parking Tue 9am-11am Except by Permit",
+        "full_address": "3051 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.855337,
+          33.664843
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Jamboree Road",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4606 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.855288,
+          33.66372
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Birch",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "3089 Birch",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.856027,
+          33.664296
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Birch Street",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "5412 Birch Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.856213,
+          33.664254
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Jamboree Road",
+        "rules": "2 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "9778 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.847868,
+          33.658522
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Campus Drive",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 10am-12pm",
+        "full_address": "4527 Campus Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.848922,
+          33.6616
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Campus Drive",
+        "rules": "4 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "9611 Campus Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.848912,
+          33.674425
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Teller",
+        "rules": "No Parking \u2014 Street Cleaning North side Thu or Fri 10am-12pm",
+        "full_address": "8627 Teller",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.848505,
+          33.674842
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Teller",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7138 Teller",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.848486,
+          33.674862
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Teller",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "2141 Teller",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.847868,
+          33.674343
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Rockefeller",
+        "rules": "No Parking \u2014 Street Cleaning West side Mon or Tue 8am-10am",
+        "full_address": "1710 Rockefeller",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.848035,
+          33.674342
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Rockefeller",
+        "rules": "2 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "5528 Rockefeller",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.849124,
+          33.674981
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Rockefeller",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "9584 Rockefeller",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.848136,
+          33.674346
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Rockefeller",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "5470 Rockefeller",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.847732,
+          33.674354
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Rockefeller",
+        "rules": "No Parking \u2014 Street Cleaning North side Mon or Tue 8am-10am",
+        "full_address": "9601 Rockefeller",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.849716,
+          33.67529
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Delancy",
+        "rules": "No Parking \u2014 Street Cleaning West side Mon or Tue 10am-12pm",
+        "full_address": "1406 Delancy",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.847825,
+          33.675014
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Gramercy",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "2565 Gramercy",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.847799,
+          33.67502
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Gramercy",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "3927 Gramercy",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.84861,
+          33.674736
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Teller",
+        "rules": "No Parking \u2014 Street Cleaning West side Fri or Mon 10am-12pm",
+        "full_address": "9424 Teller",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.848588,
+          33.674757
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Teller",
+        "rules": "4 Parking Fri 8am-10am Except by Permit",
+        "full_address": "2380 Teller",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.848503,
+          33.67592
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Lennox",
+        "rules": "No Parking \u2014 Street Cleaning East side Mon or Tue 8am-10am",
+        "full_address": "1910 Lennox",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.848529,
+          33.676137
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Lennox",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "2499 Lennox",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.847877,
+          33.675005
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Gramercy",
+        "rules": "1 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "553 Gramercy",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.847876,
+          33.675005
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Gramercy",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "7006 Gramercy",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.849003,
+          33.674801
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Rockefeller",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "3517 Rockefeller",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.849283,
+          33.675842
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Rockefeller",
+        "rules": "No Parking \u2014 Street Cleaning North side Thu or Fri 8am-10am",
+        "full_address": "2015 Rockefeller",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.849862,
+          33.675136
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Delancy",
+        "rules": "2 Parking Thu 9am-11am Except by Permit",
+        "full_address": "8408 Delancy",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.849626,
+          33.675358
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Delancy",
+        "rules": "No Parking \u2014 Street Cleaning West side Wed or Thu 8am-10am",
+        "full_address": "1264 Delancy",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.849256,
+          33.67614
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Rockefeller",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6407 Rockefeller",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.84847,
+          33.676885
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Rockefeller",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8780 Rockefeller",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.848352,
+          33.676919
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Rockefeller",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "2170 Rockefeller",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.848463,
+          33.675583
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Lennox",
+        "rules": "4 Parking Thu 9am-11am Except by Permit",
+        "full_address": "1728 Lennox",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.848505,
+          33.675935
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Lennox",
+        "rules": "No Parking \u2014 Street Cleaning South side Tue or Wed 8am-10am",
+        "full_address": "888 Lennox",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.848436,
+          33.676898
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Rockefeller",
+        "rules": "4 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "2069 Rockefeller",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.848414,
+          33.676904
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Rockefeller",
+        "rules": "2 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "3406 Rockefeller",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.851833,
+          33.678726
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Von Karman Avenue",
+        "rules": "4 Parking Mon 8am-10am Except by Permit",
+        "full_address": "898 Von Karman Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.851579,
+          33.679125
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Von Karman Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "1266 Von Karman Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.862227,
+          33.674796
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "MacArthur Boulevard",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "768 MacArthur Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.862903,
+          33.673876
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "MacArthur Boulevard",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "2805 MacArthur Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.863057,
+          33.673634
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "MacArthur Boulevard",
+        "rules": "2 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "1076 MacArthur Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.861703,
+          33.675549
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "MacArthur Boulevard",
+        "rules": "2 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "3584 MacArthur Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.861319,
+          33.676159
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "MacArthur Boulevard",
+        "rules": "No Parking \u2014 Street Cleaning South side Tue or Wed 8am-10am",
+        "full_address": "4118 MacArthur Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.861275,
+          33.673418
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Douglas",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "7005 Douglas",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.862206,
+          33.674819
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "MacArthur Boulevard",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "7217 MacArthur Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850764,
+          33.66455
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Carlson Avenue",
+        "rules": "4 Parking Tue 9am-11am Except by Permit",
+        "full_address": "6268 Carlson Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850212,
+          33.665142
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Carlson Avenue",
+        "rules": "1 Parking Wed 9am-11am Except by Permit",
+        "full_address": "3012 Carlson Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.849668,
+          33.665692
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Carlson Avenue",
+        "rules": "2 Parking Tue 9am-11am Except by Permit",
+        "full_address": "926 Carlson Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850411,
+          33.665326
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Watermarke Place",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7962 Watermarke Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850565,
+          33.665432
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Watermarke Place",
+        "rules": "No Parking \u2014 Street Cleaning North side Mon or Tue 8am-10am",
+        "full_address": "6046 Watermarke Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850201,
+          33.665152
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Carlson Avenue",
+        "rules": "4 Parking Thu 9am-11am Except by Permit",
+        "full_address": "9293 Carlson Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850214,
+          33.665139
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Carlson Avenue",
+        "rules": "2 Parking Thu 9am-11am Except by Permit",
+        "full_address": "2361 Carlson Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.85048,
+          33.66528
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Watermarke Place",
+        "rules": "No Parking \u2014 Street Cleaning North side Mon or Tue 8am-10am",
+        "full_address": "7447 Watermarke Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850805,
+          33.665572
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Watermarke Place",
+        "rules": "2 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "6421 Watermarke Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850951,
+          33.665631
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Watermarke Place",
+        "rules": "4 Parking Fri 9am-11am Except by Permit",
+        "full_address": "4809 Watermarke Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850954,
+          33.665621
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Watermarke Place",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "9523 Watermarke Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.849865,
+          33.670562
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Jamboree Road",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4802 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.849649,
+          33.67078
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Jamboree Road",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "8930 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.848187,
+          33.672161
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Jamboree Road",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "3223 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.85664,
+          33.663536
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Jamboree Road",
+        "rules": "1 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "9763 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.857937,
+          33.662374
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Cynthia Crossing",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 8am-10am",
+        "full_address": "1657 Cynthia Crossing",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.85805,
+          33.662248
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Cynthia Crossing",
+        "rules": "4 Parking Mon 8am-10am Except by Permit",
+        "full_address": "1346 Cynthia Crossing",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.852205,
+          33.664756
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Campus Drive",
+        "rules": "2 Parking Tue 9am-11am Except by Permit",
+        "full_address": "5895 Campus Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.85218,
+          33.66473
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Campus Drive",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "4128 Campus Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.851668,
+          33.66433
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Campus Drive",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "3842 Campus Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.851362,
+          33.675153
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Michelson Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4604 Michelson Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.85245,
+          33.675756
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Michelson Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "2151 Michelson Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.852042,
+          33.675538
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Michelson Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1176 Michelson Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.856659,
+          33.676951
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Michelson Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4866 Michelson Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.856656,
+          33.676951
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Michelson Drive",
+        "rules": "2 Parking Fri 9am-11am Except by Permit",
+        "full_address": "843 Michelson Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.854754,
+          33.676721
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Michelson Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7820 Michelson Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.85333,
+          33.676398
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Von Karman Avenue",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "8253 Von Karman Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.853285,
+          33.676468
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Von Karman Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6906 Von Karman Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.851377,
+          33.679444
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Von Karman Avenue",
+        "rules": "4 Parking Fri 7am-9am Except by Permit",
+        "full_address": "8596 Von Karman Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.851107,
+          33.679867
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Von Karman Avenue",
+        "rules": "2 Parking Tue 8am-10am Except by Permit",
+        "full_address": "3960 Von Karman Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.86232,
+          33.674982
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "MacArthur Boulevard",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 10am-12pm",
+        "full_address": "7631 MacArthur Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.862025,
+          33.675368
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Dominguez Crossroad",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7612 Dominguez Crossroad",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.860485,
+          33.677835
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "MacArthur Boulevard",
+        "rules": "No Parking \u2014 Street Cleaning South side Tue or Wed 10am-12pm",
+        "full_address": "1421 MacArthur Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.86049,
+          33.677827
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "MacArthur Boulevard",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "6015 MacArthur Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.852604,
+          33.664887
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Campus Drive",
+        "rules": "4 Parking Fri 9am-11am Except by Permit",
+        "full_address": "7294 Campus Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.853742,
+          33.66954
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Teller Avenue",
+        "rules": "No Parking \u2014 Street Cleaning South side Mon or Tue 10am-12pm",
+        "full_address": "6343 Teller Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.853653,
+          33.669628
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Teller Avenue",
+        "rules": "1 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "9719 Teller Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.855558,
+          33.667746
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Teller Avenue",
+        "rules": "2 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "5347 Teller Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.855339,
+          33.667959
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Teller Avenue",
+        "rules": "2 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "6668 Teller Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.855473,
+          33.66872
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Elements Wy",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 8am-10am",
+        "full_address": "6031 Elements Wy",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.857129,
+          33.66333
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Jamboree Road",
+        "rules": "No Parking \u2014 Street Cleaning West side Wed or Thu 10am-12pm",
+        "full_address": "8852 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.855946,
+          33.664522
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Jamboree Road",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "6665 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.855977,
+          33.664491
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Jamboree Road",
+        "rules": "No Parking \u2014 Street Cleaning North side Wed or Thu 10am-12pm",
+        "full_address": "6686 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.84955,
+          33.670622
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Jamboree Road",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "820 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.849558,
+          33.670614
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Jamboree Road",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "200 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.84939,
+          33.670399
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Palatine",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6491 Palatine",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.849297,
+          33.670344
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Palatine",
+        "rules": "1 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "1785 Palatine",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.855104,
+          33.665361
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Jamboree Road",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8298 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.85546,
+          33.665006
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Jamboree Road",
+        "rules": "1 Parking Fri 8am-10am Except by Permit",
+        "full_address": "4272 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850408,
+          33.668204
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Via Ricasol",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "8221 Via Ricasol",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850071,
+          33.668307
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Via Ricasol",
+        "rules": "No Parking \u2014 Street Cleaning West side Thu or Fri 8am-10am",
+        "full_address": "6374 Via Ricasol",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850699,
+          33.66858
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Dupont Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "8375 Dupont Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.849222,
+          33.6705
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Palatine",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6322 Palatine",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.849193,
+          33.670479
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Palatine",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "2036 Palatine",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.852519,
+          33.664979
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Campus Drive",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 8am-10am",
+        "full_address": "6274 Campus Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.852529,
+          33.664986
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Campus Drive",
+        "rules": "No Parking \u2014 Street Cleaning North side Wed or Thu 8am-10am",
+        "full_address": "3337 Campus Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.852543,
+          33.664938
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "John Isle",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "6767 John Isle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.852452,
+          33.665397
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Graduate",
+        "rules": "4 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "6526 Graduate",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.853442,
+          33.665621
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Campus Drive",
+        "rules": "2 Parking Thu 9am-11am Except by Permit",
+        "full_address": "8818 Campus Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.854323,
+          33.666139
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Jamboree Road",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "9023 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.854828,
+          33.6666
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Campus Drive",
+        "rules": "1 Parking Fri 7am-9am Except by Permit",
+        "full_address": "1928 Campus Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.854155,
+          33.666034
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Jamboree Road",
+        "rules": "2 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "6063 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.853383,
+          33.665428
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Campus Drive",
+        "rules": "4 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "415 Campus Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.853469,
+          33.665484
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Campus Drive",
+        "rules": "2 Parking Wed 8am-10am Except by Permit",
+        "full_address": "1632 Campus Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.853663,
+          33.676335
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Michelson Drive",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "7238 Michelson Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.85463,
+          33.67679
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Michelson Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "6061 Michelson Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.854837,
+          33.676848
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Michelson Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "3864 Michelson Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.858804,
+          33.661647
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Jamboree Road",
+        "rules": "1 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "978 Jamboree Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850819,
+          33.675438
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Obsidian Street",
+        "rules": "4 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "8477 Obsidian Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.8508,
+          33.675458
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Obsidian Street",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "8898 Obsidian Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850954,
+          33.675295
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Obsidian Street",
+        "rules": "1 Parking Tue 9am-11am Except by Permit",
+        "full_address": "9505 Obsidian Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850978,
+          33.67527
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Obsidian Street",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7014 Obsidian Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.851268,
+          33.675286
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Ryan Track",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "2529 Ryan Track",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.851187,
+          33.675286
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Ryan Track",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4434 Ryan Track",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.863156,
+          33.673479
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "MacArthur Boulevard",
+        "rules": "4 Parking Thu 9am-11am Except by Permit",
+        "full_address": "4622 MacArthur Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.848904,
+          33.674434
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Teller",
+        "rules": "1 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "5375 Teller",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.849259,
+          33.674125
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Teller",
+        "rules": "1 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "4513 Teller",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.855617,
+          33.670354
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Bardeen Avenue",
+        "rules": "4 Parking Mon 9am-11am Except by Permit",
+        "full_address": "2071 Bardeen Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.855909,
+          33.66893
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Elements Wy",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "8271 Elements Wy",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.855418,
+          33.667881
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Teller Avenue",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "7233 Teller Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.847853,
+          33.67296
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Jennifer Villages",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "9977 Jennifer Villages",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.847681,
+          33.672968
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Jennifer Villages",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "8779 Jennifer Villages",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850496,
+          33.667526
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Scholarship",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4574 Scholarship",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850509,
+          33.667534
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Scholarship",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "2021 Scholarship",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.85115,
+          33.667814
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Scholarship",
+        "rules": "No Parking \u2014 Street Cleaning East side Wed or Thu 8am-10am",
+        "full_address": "1792 Scholarship",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.85117,
+          33.66781
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Scholarship",
+        "rules": "2 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "573 Scholarship",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    }
+  ]
+}

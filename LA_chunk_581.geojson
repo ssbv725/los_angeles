@@ -1,0 +1,5009 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.616115,
+          33.417227
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Esplanade",
+        "rules": "4 Parking Fri 7am-9am Except by Permit",
+        "full_address": "1178 Esplanade",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.616077,
+          33.417279
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Esplanade",
+        "rules": "No Parking \u2014 Street Cleaning East side Wed or Thu 8am-10am",
+        "full_address": "9835 Esplanade",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.616048,
+          33.417566
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Calle Conchita",
+        "rules": "2 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "1505 Calle Conchita",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.616116,
+          33.417647
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Calle Conchita",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4450 Calle Conchita",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.615664,
+          33.417856
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Esplanade",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "1081 Esplanade",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.616109,
+          33.417639
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Calle Conchita",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "7053 Calle Conchita",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.607276,
+          33.416455
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Avenida Princesa",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "8316 Avenida Princesa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.607011,
+          33.41668
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Avenida Princesa",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9600 Avenida Princesa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608355,
+          33.416083
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Avenida Princesa",
+        "rules": "4 Parking Thu 9am-11am Except by Permit",
+        "full_address": "539 Avenida Princesa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.606704,
+          33.417141
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Avenida Princesa",
+        "rules": "4 Parking Tue 8am-10am Except by Permit",
+        "full_address": "4203 Avenida Princesa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.606613,
+          33.417309
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Avenida Princesa",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "6178 Avenida Princesa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608278,
+          33.416433
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "South Ola Vista",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4552 South Ola Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608382,
+          33.415678
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Avenida Princesa",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4083 Avenida Princesa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608367,
+          33.415678
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Avenida Princesa",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "8312 Avenida Princesa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608322,
+          33.415815
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "South Ola Vista",
+        "rules": "4 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "9132 South Ola Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.610092,
+          33.414703
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Avenida Princesa",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 10am-12pm",
+        "full_address": "1863 Avenida Princesa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.611215,
+          33.41487
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "West Avenida Valencia",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "3541 West Avenida Valencia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.610156,
+          33.415528
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West Avenida Valencia",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7292 West Avenida Valencia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.610163,
+          33.415523
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West Avenida Valencia",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "3551 West Avenida Valencia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.611243,
+          33.415427
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Calle Toledo",
+        "rules": "2 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "2851 Calle Toledo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.609006,
+          33.412907
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West Avenida de Los Lobos Marinos",
+        "rules": "4 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "2737 West Avenida de Los Lobos Marinos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.609045,
+          33.412809
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Avenida de Los Lobos Marinos",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "7463 West Avenida de Los Lobos Marinos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.609889,
+          33.412596
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Calle Roca Vista",
+        "rules": "4 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "926 Calle Roca Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.610106,
+          33.412526
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Calle Roca Vista",
+        "rules": "4 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "3939 Calle Roca Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.609315,
+          33.412172
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "West Avenida de Los Lobos Marinos",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "5772 West Avenida de Los Lobos Marinos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.611108,
+          33.412159
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Calle Roca Vista",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "3028 Calle Roca Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.611038,
+          33.412198
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Calle Roca Vista",
+        "rules": "1 Parking Mon 9am-11am Except by Permit",
+        "full_address": "6772 Calle Roca Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.609749,
+          33.412624
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Calle Roca Vista",
+        "rules": "4 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "7288 Calle Roca Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.609989,
+          33.412566
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Calle Roca Vista",
+        "rules": "2 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "8666 Calle Roca Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.611536,
+          33.412669
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Calle Primavera",
+        "rules": "No Parking \u2014 Street Cleaning South side Fri or Mon 8am-10am",
+        "full_address": "7310 Calle Primavera",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.610877,
+          33.412261
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Calle Roca Vista",
+        "rules": "4 Parking Fri 8am-10am Except by Permit",
+        "full_address": "2124 Calle Roca Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.610846,
+          33.41177
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Calle de Los Alamos",
+        "rules": "4 Parking Fri 7am-9am Except by Permit",
+        "full_address": "8300 Calle de Los Alamos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.610782,
+          33.411741
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Calle de Los Alamos",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7683 Calle de Los Alamos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.611696,
+          33.41209
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Calle de Los Alamos",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "8182 Calle de Los Alamos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.611124,
+          33.41262
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Calle Primavera",
+        "rules": "No Parking \u2014 Street Cleaning West side Wed or Thu 8am-10am",
+        "full_address": "6083 Calle Primavera",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.611508,
+          33.412666
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Calle Primavera",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "2548 Calle Primavera",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.611712,
+          33.412103
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Calle de Los Alamos",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9518 Calle de Los Alamos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.611846,
+          33.41293
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Calle de Los Alamos",
+        "rules": "No Parking \u2014 Street Cleaning East side Mon or Tue 10am-12pm",
+        "full_address": "1048 Calle de Los Alamos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.607983,
+          33.409148
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Avenida la Costa",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9312 Avenida la Costa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.614594,
+          33.419346
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Trafalgar Lane",
+        "rules": "No Parking \u2014 Street Cleaning South side Tue or Wed 8am-10am",
+        "full_address": "3299 Trafalgar Lane",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.613955,
+          33.41984
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Trafalgar Lane",
+        "rules": "4 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "9986 Trafalgar Lane",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.615229,
+          33.418119
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Esplanade",
+        "rules": "2 Parking Fri 9am-11am Except by Permit",
+        "full_address": "6482 Esplanade",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.61565,
+          33.417875
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Esplanade",
+        "rules": "4 Parking Fri 7am-9am Except by Permit",
+        "full_address": "636 Esplanade",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.615756,
+          33.41773
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Esplanade",
+        "rules": "1 Parking Wed 9am-11am Except by Permit",
+        "full_address": "2710 Esplanade",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.614364,
+          33.419543
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Trafalgar Lane",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "5947 Trafalgar Lane",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.614366,
+          33.419542
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Trafalgar Lane",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "2796 Trafalgar Lane",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608248,
+          33.419128
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "West Avenida Cordoba",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6633 West Avenida Cordoba",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.610905,
+          33.417358
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Avenida Cordoba",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "1238 West Avenida Cordoba",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.610647,
+          33.417572
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West Avenida Cordoba",
+        "rules": "No Parking \u2014 Street Cleaning North side Wed or Thu 10am-12pm",
+        "full_address": "3566 West Avenida Cordoba",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608378,
+          33.419025
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West Avenida Cordoba",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7611 West Avenida Cordoba",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.60822,
+          33.41915
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Avenida Cordoba",
+        "rules": "2 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "2883 West Avenida Cordoba",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.609633,
+          33.417711
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "South Ola Vista",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9658 South Ola Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.60969,
+          33.417794
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "South Ola Vista",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "9511 South Ola Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.61031,
+          33.418475
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "South Ola Vista",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 8am-10am",
+        "full_address": "8876 South Ola Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.612093,
+          33.416116
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Calle Toledo",
+        "rules": "2 Parking Tue 9am-11am Except by Permit",
+        "full_address": "5270 Calle Toledo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.611914,
+          33.415976
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Calle Toledo",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1004 Calle Toledo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.610812,
+          33.417435
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "West Avenida Cordoba",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1959 West Avenida Cordoba",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.612717,
+          33.41684
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Calle Toledo",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "4104 Calle Toledo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.612664,
+          33.416745
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Calle Toledo",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "7677 Calle Toledo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.607395,
+          33.411173
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Avenida San Antonio",
+        "rules": "2 Parking Mon 9am-11am Except by Permit",
+        "full_address": "3221 West Avenida San Antonio",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.607583,
+          33.411022
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Avenida San Antonio",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "3449 West Avenida San Antonio",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608009,
+          33.418241
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West Avenida Gaviota",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "8359 West Avenida Gaviota",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608037,
+          33.418212
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West Avenida Gaviota",
+        "rules": "4 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "3404 West Avenida Gaviota",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.607486,
+          33.418703
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West Avenida Gaviota",
+        "rules": "4 Parking Mon 7am-9am Except by Permit",
+        "full_address": "4480 West Avenida Gaviota",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608356,
+          33.417318
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "South Ola Vista",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "9391 South Ola Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608345,
+          33.417309
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "South Ola Vista",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 10am-12pm",
+        "full_address": "2282 South Ola Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608954,
+          33.417384
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "South Ola Vista",
+        "rules": "2 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "545 South Ola Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608969,
+          33.417383
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "South Ola Vista",
+        "rules": "1 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "3198 South Ola Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.60976,
+          33.417896
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "South Ola Vista",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "6196 South Ola Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.609736,
+          33.417861
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "South Ola Vista",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "4149 South Ola Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608851,
+          33.417394
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "South Ola Vista",
+        "rules": "No Parking \u2014 Street Cleaning East side Mon or Tue 8am-10am",
+        "full_address": "5415 South Ola Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.610048,
+          33.416853
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West Avenida Gaviota",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "1958 West Avenida Gaviota",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.610982,
+          33.416326
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Avenida Gaviota",
+        "rules": "2 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "3425 West Avenida Gaviota",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.611898,
+          33.415964
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Calle Toledo",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "3660 Calle Toledo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.612066,
+          33.416095
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Calle Toledo",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1536 Calle Toledo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.61264,
+          33.414186
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West Avenida Valencia",
+        "rules": "4 Parking Wed 7am-9am Except by Permit",
+        "full_address": "4939 West Avenida Valencia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.610813,
+          33.416399
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "West Avenida Gaviota",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4799 West Avenida Gaviota",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.611299,
+          33.415474
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Calle Toledo",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6867 Calle Toledo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.61145,
+          33.415599
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Calle Toledo",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 8am-10am",
+        "full_address": "2917 Calle Toledo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.613439,
+          33.417477
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Calle Toledo",
+        "rules": "1 Parking Wed 9am-11am Except by Permit",
+        "full_address": "9679 Calle Toledo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.613392,
+          33.417432
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Calle Toledo",
+        "rules": "4 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "140 Calle Toledo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.612467,
+          33.418808
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Esplanade",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "7779 Esplanade",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.612587,
+          33.4187
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Esplanade",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7646 Esplanade",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.613879,
+          33.417652
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Esplanade",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "7752 Esplanade",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.613924,
+          33.417639
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Esplanade",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9451 Esplanade",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.613121,
+          33.417246
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Calle Toledo",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "2456 Calle Toledo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.6127,
+          33.416808
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Calle Toledo",
+        "rules": "4 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "1417 Calle Toledo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.611692,
+          33.41786
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West Paseo de Cristobal",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "2821 West Paseo de Cristobal",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.61191,
+          33.41765
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West Paseo de Cristobal",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "1116 West Paseo de Cristobal",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.610179,
+          33.418368
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "South Ola Vista",
+        "rules": "No Parking \u2014 Street Cleaning North side Wed or Thu 8am-10am",
+        "full_address": "2479 South Ola Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.6102,
+          33.418385
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "South Ola Vista",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "3347 South Ola Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.614716,
+          33.416603
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "La Rambla",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "5309 La Rambla",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.61462,
+          33.416508
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "La Rambla",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "6226 La Rambla",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.614439,
+          33.415691
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "La Rambla",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "231 La Rambla",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.614297,
+          33.415753
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "La Rambla",
+        "rules": "1 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "7584 La Rambla",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.614898,
+          33.416197
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West Paseo de Cristobal",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "182 West Paseo de Cristobal",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.613606,
+          33.416779
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West Paseo de Cristobal",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7926 West Paseo de Cristobal",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.615777,
+          33.416562
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Vista Marina",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "1997 Vista Marina",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.615774,
+          33.416559
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Vista Marina",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 10am-12pm",
+        "full_address": "7192 Vista Marina",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.614674,
+          33.416254
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "West Paseo de Cristobal",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "3487 West Paseo de Cristobal",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.61485,
+          33.416217
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West Paseo de Cristobal",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5646 West Paseo de Cristobal",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.616193,
+          33.415963
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Paseo de Cristobal",
+        "rules": "2 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "2701 West Paseo de Cristobal",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.617172,
+          33.416882
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West Paseo de Cristobal",
+        "rules": "4 Parking Wed 9am-11am Except by Permit",
+        "full_address": "8079 West Paseo de Cristobal",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.616222,
+          33.415978
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Paseo de Cristobal",
+        "rules": "2 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "5461 West Paseo de Cristobal",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.615863,
+          33.415869
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West Paseo de Cristobal",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "6746 West Paseo de Cristobal",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.61651,
+          33.416858
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Esplanade",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5171 Esplanade",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608664,
+          33.408537
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Plaza a la Playa",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "1541 Plaza a la Playa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608668,
+          33.408542
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Plaza a la Playa",
+        "rules": "2 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "5067 Plaza a la Playa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608471,
+          33.408323
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Plaza a la Playa",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "7349 Plaza a la Playa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608759,
+          33.408642
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Plaza a la Playa",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "2001 Plaza a la Playa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608742,
+          33.408623
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Plaza a la Playa",
+        "rules": "No Parking \u2014 Street Cleaning South side Fri or Mon 10am-12pm",
+        "full_address": "8421 Plaza a la Playa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.607912,
+          33.40932
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Avenida la Costa",
+        "rules": "No Parking \u2014 Street Cleaning South side Fri or Mon 10am-12pm",
+        "full_address": "2797 Avenida la Costa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.607903,
+          33.409407
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Avenida la Costa",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "8671 Avenida la Costa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608342,
+          33.40818
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Plaza a la Playa",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "2961 Plaza a la Playa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608433,
+          33.408281
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Plaza a la Playa",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "4833 Plaza a la Playa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.616813,
+          33.417621
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Vista Marina",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "2991 Vista Marina",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.616808,
+          33.417615
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Vista Marina",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4109 Vista Marina",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.616077,
+          33.417278
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Esplanade",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1706 Esplanade",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.615869,
+          33.416657
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Vista Marina",
+        "rules": "4 Parking Tue 7am-9am Except by Permit",
+        "full_address": "8128 Vista Marina",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.61578,
+          33.416565
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Vista Marina",
+        "rules": "4 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "8796 Vista Marina",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.616783,
+          33.417583
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Vista Marina",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "2165 Vista Marina",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.61687,
+          33.417691
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Vista Marina",
+        "rules": "No Parking \u2014 Street Cleaning West side Mon or Tue 8am-10am",
+        "full_address": "6386 Vista Marina",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.616611,
+          33.416798
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Esplanade",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6476 Esplanade",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.616568,
+          33.416824
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Esplanade",
+        "rules": "2 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "9684 Esplanade",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608297,
+          33.416934
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "South Ola Vista",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "2959 South Ola Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608364,
+          33.416546
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "South Ola Vista",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "1272 South Ola Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608364,
+          33.416545
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "South Ola Vista",
+        "rules": "No Parking \u2014 Street Cleaning South side Fri or Mon 8am-10am",
+        "full_address": "7442 South Ola Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.607847,
+          33.417048
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West Avenida Valencia",
+        "rules": "4 Parking Mon 8am-10am Except by Permit",
+        "full_address": "3289 West Avenida Valencia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.607844,
+          33.417052
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "West Avenida Valencia",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "6246 West Avenida Valencia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.609059,
+          33.416585
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West Avenida Valencia",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 10am-12pm",
+        "full_address": "7817 West Avenida Valencia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608906,
+          33.41664
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West Avenida Valencia",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "8927 West Avenida Valencia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608422,
+          33.414406
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Calle Marina",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "6155 Calle Marina",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608379,
+          33.414362
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West Avenida de Los Lobos Marinos",
+        "rules": "4 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "2620 West Avenida de Los Lobos Marinos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.606214,
+          33.416301
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Avenida de Los Lobos Marinos",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "5836 West Avenida de Los Lobos Marinos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.606974,
+          33.415759
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West Avenida de Los Lobos Marinos",
+        "rules": "4 Parking Mon 8am-10am Except by Permit",
+        "full_address": "6622 West Avenida de Los Lobos Marinos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608364,
+          33.414993
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "South Ola Vista",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9310 South Ola Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608353,
+          33.415243
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "South Ola Vista",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "6075 South Ola Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.613533,
+          33.419144
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Avenida Barcelona",
+        "rules": "4 Parking Mon 7am-9am Except by Permit",
+        "full_address": "1912 Avenida Barcelona",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.615017,
+          33.418122
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Esplanade",
+        "rules": "4 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "3131 Esplanade",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.61502,
+          33.418122
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Esplanade",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "6401 Esplanade",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.614572,
+          33.417906
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Esplanade",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "8942 Esplanade",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.613419,
+          33.419246
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Avenida Barcelona",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "2537 Avenida Barcelona",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.607018,
+          33.415703
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Avenida de Los Lobos Marinos",
+        "rules": "2 Parking Fri 9am-11am Except by Permit",
+        "full_address": "1094 West Avenida de Los Lobos Marinos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.606241,
+          33.416288
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West Avenida de Los Lobos Marinos",
+        "rules": "4 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "3675 West Avenida de Los Lobos Marinos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.612833,
+          33.414466
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West Avenida Valencia",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "3758 West Avenida Valencia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.611275,
+          33.414777
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Avenida Valencia",
+        "rules": "2 Parking Tue 8am-10am Except by Permit",
+        "full_address": "7246 West Avenida Valencia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.611249,
+          33.414817
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "West Avenida Valencia",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8817 West Avenida Valencia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.611428,
+          33.414273
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Calle de Los Alamos",
+        "rules": "2 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "2248 Calle de Los Alamos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.611719,
+          33.413689
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Calle de Los Alamos",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 8am-10am",
+        "full_address": "1402 Calle de Los Alamos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.61142,
+          33.41438
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Calle de Los Alamos",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "4724 Calle de Los Alamos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.609973,
+          33.414047
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Calle Marina",
+        "rules": "4 Parking Wed 7am-9am Except by Permit",
+        "full_address": "1020 Calle Marina",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.610124,
+          33.414018
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Calle Marina",
+        "rules": "2 Parking Mon 9am-11am Except by Permit",
+        "full_address": "5093 Calle Marina",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.611781,
+          33.413055
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Calle de Los Alamos",
+        "rules": "4 Parking Thu 8am-10am Except by Permit",
+        "full_address": "2315 Calle de Los Alamos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.611713,
+          33.413697
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Calle de Los Alamos",
+        "rules": "4 Parking Wed 7am-9am Except by Permit",
+        "full_address": "3776 Calle de Los Alamos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.609759,
+          33.413357
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Calle Serena",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "754 Calle Serena",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.610994,
+          33.411827
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Calle de Los Alamos",
+        "rules": "4 Parking Mon 8am-10am Except by Permit",
+        "full_address": "1953 Calle de Los Alamos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608676,
+          33.410412
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Avenida de Los Lobos Marinos",
+        "rules": "2 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "8611 West Avenida de Los Lobos Marinos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.609005,
+          33.410099
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Avenida de Los Lobos Marinos",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "1549 West Avenida de Los Lobos Marinos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.609888,
+          33.411783
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Calle Lasuen",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4705 Calle Lasuen",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.614485,
+          33.417204
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Poco Paseo",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "477 Poco Paseo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.614443,
+          33.417795
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Esplanade",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "8467 Esplanade",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.614411,
+          33.417767
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Esplanade",
+        "rules": "4 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "7352 Esplanade",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.613909,
+          33.417642
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Esplanade",
+        "rules": "1 Parking Tue 7am-9am Except by Permit",
+        "full_address": "3239 Esplanade",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.613867,
+          33.417656
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Esplanade",
+        "rules": "4 Parking Mon 7am-9am Except by Permit",
+        "full_address": "167 Esplanade",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.61465,
+          33.416538
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "La Rambla",
+        "rules": "1 Parking Fri 7am-9am Except by Permit",
+        "full_address": "9194 La Rambla",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.614558,
+          33.417129
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Poco Paseo",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "8553 Poco Paseo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.61449,
+          33.417196
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Poco Paseo",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4523 Poco Paseo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.615174,
+          33.417693
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "La Rambla",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9260 La Rambla",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.615172,
+          33.4177
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "La Rambla",
+        "rules": "2 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "5495 La Rambla",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.610041,
+          33.411732
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Calle Lasuen",
+        "rules": "4 Parking Thu 7am-9am Except by Permit",
+        "full_address": "3060 Calle Lasuen",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.610073,
+          33.411721
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Calle Lasuen",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "1815 Calle Lasuen",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.60863,
+          33.410519
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Avenida de Los Lobos Marinos",
+        "rules": "2 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "6165 West Avenida de Los Lobos Marinos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.609316,
+          33.412169
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Avenida de Los Lobos Marinos",
+        "rules": "2 Parking Mon 7am-9am Except by Permit",
+        "full_address": "1879 West Avenida de Los Lobos Marinos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.609309,
+          33.412185
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West Avenida de Los Lobos Marinos",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 10am-12pm",
+        "full_address": "2687 West Avenida de Los Lobos Marinos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608913,
+          33.41314
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West Avenida de Los Lobos Marinos",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7273 West Avenida de Los Lobos Marinos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608678,
+          33.413758
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Avenida de Los Lobos Marinos",
+        "rules": "2 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "2381 West Avenida de Los Lobos Marinos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.60974,
+          33.413361
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Calle Serena",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "1859 Calle Serena",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.60986,
+          33.413338
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Calle Serena",
+        "rules": "4 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "3179 Calle Serena",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.607408,
+          33.411158
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West Avenida San Antonio",
+        "rules": "4 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "3961 West Avenida San Antonio",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.614326,
+          33.415739
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "La Rambla",
+        "rules": "1 Parking Wed 9am-11am Except by Permit",
+        "full_address": "1905 La Rambla",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.614193,
+          33.415831
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "La Rambla",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "5568 La Rambla",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.615231,
+          33.418119
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Esplanade",
+        "rules": "1 Parking Wed 9am-11am Except by Permit",
+        "full_address": "4840 Esplanade",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.615185,
+          33.417654
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "La Rambla",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "6451 La Rambla",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.614894,
+          33.418099
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Esplanade",
+        "rules": "4 Parking Thu 8am-10am Except by Permit",
+        "full_address": "8500 Esplanade",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.612992,
+          33.418481
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Esplanade",
+        "rules": "2 Parking Tue 9am-11am Except by Permit",
+        "full_address": "8585 Esplanade",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608376,
+          33.415678
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Avenida Princesa",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7836 Avenida Princesa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608381,
+          33.415678
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Avenida Princesa",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "2914 Avenida Princesa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.609342,
+          33.415169
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Avenida Princesa",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "5780 Avenida Princesa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.609322,
+          33.415186
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Avenida Princesa",
+        "rules": "4 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "7953 Avenida Princesa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.60845,
+          33.415286
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "South Ola Vista",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "4865 South Ola Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608469,
+          33.414992
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "South Ola Vista",
+        "rules": "1 Parking Fri 8am-10am Except by Permit",
+        "full_address": "8161 South Ola Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608345,
+          33.416083
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Avenida Princesa",
+        "rules": "4 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "8484 Avenida Princesa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608333,
+          33.416082
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Avenida Princesa",
+        "rules": "2 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "4158 Avenida Princesa",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608411,
+          33.41587
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "South Ola Vista",
+        "rules": "No Parking \u2014 Street Cleaning South side Mon or Tue 8am-10am",
+        "full_address": "1270 South Ola Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608409,
+          33.415892
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "South Ola Vista",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "4759 South Ola Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.607603,
+          33.413941
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "South Ola Vista",
+        "rules": "2 Parking Mon 9am-11am Except by Permit",
+        "full_address": "4825 South Ola Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608714,
+          33.413655
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "West Avenida de Los Lobos Marinos",
+        "rules": "1 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "4503 West Avenida de Los Lobos Marinos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608494,
+          33.414223
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West Avenida de Los Lobos Marinos",
+        "rules": "No Parking \u2014 Street Cleaning East side Mon or Tue 10am-12pm",
+        "full_address": "7152 West Avenida de Los Lobos Marinos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608348,
+          33.41419
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Morales Shoal",
+        "rules": "4 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "8457 Morales Shoal",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.60838,
+          33.414183
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Morales Shoal",
+        "rules": "No Parking \u2014 Street Cleaning West side Thu or Fri 10am-12pm",
+        "full_address": "5651 Morales Shoal",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.607734,
+          33.413935
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "South Ola Vista",
+        "rules": "4 Parking Tue 7am-9am Except by Permit",
+        "full_address": "9426 South Ola Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.609722,
+          33.416011
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West Avenida Valencia",
+        "rules": "4 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "1365 West Avenida Valencia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.609722,
+          33.416011
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West Avenida Valencia",
+        "rules": "No Parking \u2014 Street Cleaning East side Wed or Thu 8am-10am",
+        "full_address": "2175 West Avenida Valencia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.609084,
+          33.416469
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "West Avenida Valencia",
+        "rules": "1 Parking Wed 8am-10am Except by Permit",
+        "full_address": "2453 West Avenida Valencia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608865,
+          33.416572
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "West Avenida Valencia",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "603 West Avenida Valencia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.60971,
+          33.416003
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West Avenida Valencia",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 8am-10am",
+        "full_address": "6717 West Avenida Valencia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.610411,
+          33.415469
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West Avenida Valencia",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5240 West Avenida Valencia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608205,
+          33.416857
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "West Avenida Valencia",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "2808 West Avenida Valencia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608104,
+          33.417005
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Avenida Valencia",
+        "rules": "2 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "406 West Avenida Valencia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.613107,
+          33.417243
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Calle Toledo",
+        "rules": "4 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "3649 Calle Toledo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.613103,
+          33.417241
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Calle Toledo",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5249 Calle Toledo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.613376,
+          33.417417
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Calle Toledo",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "9961 Calle Toledo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.61345,
+          33.417489
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Calle Toledo",
+        "rules": "No Parking \u2014 Street Cleaning West side Wed or Thu 10am-12pm",
+        "full_address": "7656 Calle Toledo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.613269,
+          33.41722
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "West Paseo de Cristobal",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "3954 West Paseo de Cristobal",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.607642,
+          33.417437
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Avenida Valencia",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "3918 West Avenida Valencia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.607811,
+          33.417242
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West Avenida Valencia",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7619 West Avenida Valencia",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.609863,
+          33.414076
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Calle Marina",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "2833 Calle Marina",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608606,
+          33.414404
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Calle Marina",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "681 Calle Marina",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608598,
+          33.414405
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Calle Marina",
+        "rules": "1 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "4172 Calle Marina",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608565,
+          33.414225
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Calle Marina",
+        "rules": "4 Parking Tue 7am-9am Except by Permit",
+        "full_address": "8870 Calle Marina",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608565,
+          33.414206
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Calle Marina",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "2136 Calle Marina",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.617177,
+          33.416888
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "West Paseo de Cristobal",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "5242 West Paseo de Cristobal",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.617199,
+          33.416917
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West Paseo de Cristobal",
+        "rules": "No Parking \u2014 Street Cleaning East side Tue or Wed 10am-12pm",
+        "full_address": "9073 West Paseo de Cristobal",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.617497,
+          33.417387
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Calderon Park",
+        "rules": "2 Parking Tue 8am-10am Except by Permit",
+        "full_address": "1394 Calderon Park",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.617451,
+          33.417386
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Calderon Park",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4697 Calderon Park",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.617425,
+          33.417357
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Baldwin Mill",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "3197 Baldwin Mill",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.617433,
+          33.417367
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Baldwin Mill",
+        "rules": "4 Parking Mon 8am-10am Except by Permit",
+        "full_address": "4912 Baldwin Mill",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.613302,
+          33.417188
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "West Paseo de Cristobal",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5726 West Paseo de Cristobal",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.613306,
+          33.417183
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Paseo de Cristobal",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "5677 West Paseo de Cristobal",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.613852,
+          33.416609
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Paseo de Cristobal",
+        "rules": "2 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "4766 West Paseo de Cristobal",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608369,
+          33.41437
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "West Avenida de Los Lobos Marinos",
+        "rules": "No Parking \u2014 Street Cleaning West side Wed or Thu 8am-10am",
+        "full_address": "621 West Avenida de Los Lobos Marinos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608377,
+          33.414364
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Avenida de Los Lobos Marinos",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "6612 West Avenida de Los Lobos Marinos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608532,
+          33.414165
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "West Avenida de Los Lobos Marinos",
+        "rules": "2 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "614 West Avenida de Los Lobos Marinos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608481,
+          33.414242
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "West Avenida de Los Lobos Marinos",
+        "rules": "4 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "4513 West Avenida de Los Lobos Marinos",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608357,
+          33.41428
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "South Ola Vista",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "9982 South Ola Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608418,
+          33.414406
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Calle Marina",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "7925 Calle Marina",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608425,
+          33.414406
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Calle Marina",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5286 Calle Marina",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608448,
+          33.414381
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "South Ola Vista",
+        "rules": "No Parking \u2014 Street Cleaning North side Mon or Tue 10am-12pm",
+        "full_address": "3544 South Ola Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608447,
+          33.414381
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "South Ola Vista",
+        "rules": "4 Parking Tue 8am-10am Except by Permit",
+        "full_address": "492 South Ola Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608623,
+          33.4144
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Calle Marina",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "9044 Calle Marina",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608554,
+          33.414412
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Calle Marina",
+        "rules": "4 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "4715 Calle Marina",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608299,
+          33.416915
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "South Ola Vista",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "1851 South Ola Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608449,
+          33.417379
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "South Ola Vista",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5735 South Ola Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.608465,
+          33.417385
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "South Ola Vista",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4594 South Ola Vista",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    }
+  ]
+}

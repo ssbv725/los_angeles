@@ -1,0 +1,43 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.812146,
+          33.61034
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "San Joaquin Hills Transportation Corridor",
+        "rules": "2 Parking Tue 8am-10am Except by Permit",
+        "full_address": "5247 San Joaquin Hills Transportation Corridor",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.815854,
+          33.612121
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "San Joaquin Hills Transportation Corridor",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4660 San Joaquin Hills Transportation Corridor",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    }
+  ]
+}

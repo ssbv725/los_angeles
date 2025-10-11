@@ -1,0 +1,81 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.792477,
+          33.604753
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Paul Mills",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 10am-12pm",
+        "full_address": "7511 Paul Mills",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.793848,
+          33.605303
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Paul Mills",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "2597 Paul Mills",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.794571,
+          33.605181
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "San Joaquin Hills Transportation Corridor",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 8am-10am",
+        "full_address": "9217 San Joaquin Hills Transportation Corridor",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.791935,
+          33.604177
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "San Joaquin Hills Transportation Corridor",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "3777 San Joaquin Hills Transportation Corridor",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    }
+  ]
+}

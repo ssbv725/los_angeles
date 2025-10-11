@@ -1,0 +1,740 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.64777,
+          33.573387
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Bridgeton",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "5209 Bridgeton",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.646005,
+          33.575543
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Corsica Road",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "9746 Corsica Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.647346,
+          33.574768
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Ridgemark",
+        "rules": "No Parking \u2014 Street Cleaning East side Wed or Thu 8am-10am",
+        "full_address": "1063 Ridgemark",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.6474,
+          33.574805
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Ridgemark",
+        "rules": "4 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "8277 Ridgemark",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.648113,
+          33.573185
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Bridgeton",
+        "rules": "1 Parking Fri 9am-11am Except by Permit",
+        "full_address": "6813 Bridgeton",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.645025,
+          33.578538
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "San Ramon Way",
+        "rules": "4 Parking Fri 9am-11am Except by Permit",
+        "full_address": "2801 San Ramon Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.647352,
+          33.575477
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Milano Way",
+        "rules": "No Parking \u2014 Street Cleaning West side Thu or Fri 10am-12pm",
+        "full_address": "6185 Milano Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.646365,
+          33.576208
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Via Mondelo",
+        "rules": "2 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "1124 Via Mondelo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.646334,
+          33.576231
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Via Mondelo",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "3887 Via Mondelo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.64777,
+          33.575322
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Via Mondelo",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "6505 Via Mondelo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.64736,
+          33.575488
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Milano Way",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 8am-10am",
+        "full_address": "2813 Milano Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.647346,
+          33.57547
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Milano Way",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "1398 Milano Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.642664,
+          33.579443
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Marsala Way",
+        "rules": "No Parking \u2014 Street Cleaning East side Mon or Tue 10am-12pm",
+        "full_address": "3085 Marsala Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.647492,
+          33.576145
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Domingo Drive",
+        "rules": "No Parking \u2014 Street Cleaning East side Mon or Tue 8am-10am",
+        "full_address": "3815 Domingo Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.647265,
+          33.576282
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Domingo Drive",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 8am-10am",
+        "full_address": "9425 Domingo Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.647636,
+          33.576059
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Domingo Drive",
+        "rules": "4 Parking Fri 9am-11am Except by Permit",
+        "full_address": "905 Domingo Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.647245,
+          33.577471
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "San Torini Road",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "8726 San Torini Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.647724,
+          33.576942
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "San Torini Road",
+        "rules": "2 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "488 San Torini Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.647451,
+          33.577157
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "San Torini Road",
+        "rules": "2 Parking Wed 8am-10am Except by Permit",
+        "full_address": "8010 San Torini Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.647926,
+          33.576807
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "San Torini Road",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9518 San Torini Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.646414,
+          33.577988
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Napoli Way",
+        "rules": "No Parking \u2014 Street Cleaning East side Wed or Thu 10am-12pm",
+        "full_address": "1518 Napoli Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.646444,
+          33.578023
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Napoli Way",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "8890 Napoli Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.645131,
+          33.578472
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "San Ramon Way",
+        "rules": "No Parking \u2014 Street Cleaning West side Thu or Fri 8am-10am",
+        "full_address": "5463 San Ramon Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.645213,
+          33.578422
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "San Ramon Way",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4746 San Ramon Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.646542,
+          33.578166
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Napoli Way",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "5659 Napoli Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.645614,
+          33.577346
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Napoli Way",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "5946 Napoli Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.645242,
+          33.576077
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Corsica Road",
+        "rules": "4 Parking Tue 7am-9am Except by Permit",
+        "full_address": "2025 Corsica Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.645719,
+          33.575714
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Corsica Road",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "2642 Corsica Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.643188,
+          33.578816
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Marsala Way",
+        "rules": "No Parking \u2014 Street Cleaning East side Tue or Wed 8am-10am",
+        "full_address": "5377 Marsala Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.645882,
+          33.577508
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Napoli Way",
+        "rules": "2 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "8526 Napoli Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.645713,
+          33.577403
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Napoli Way",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 10am-12pm",
+        "full_address": "8177 Napoli Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.647451,
+          33.57484
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Ridgemark",
+        "rules": "4 Parking Tue 7am-9am Except by Permit",
+        "full_address": "6361 Ridgemark",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.647252,
+          33.574707
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Ridgemark",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5719 Ridgemark",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.647739,
+          33.575346
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Via Mondelo",
+        "rules": "1 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "6213 Via Mondelo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.647609,
+          33.57543
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Via Mondelo",
+        "rules": "2 Parking Fri 9am-11am Except by Permit",
+        "full_address": "9455 Via Mondelo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.64677,
+          33.575937
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Via Mondelo",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "9387 Via Mondelo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.646694,
+          33.575988
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Via Mondelo",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 10am-12pm",
+        "full_address": "5150 Via Mondelo",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    }
+  ]
+}

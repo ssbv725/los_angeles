@@ -1,0 +1,214 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.623381,
+          33.478139
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Haverhill Drive",
+        "rules": "4 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "6635 Haverhill Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.622864,
+          33.478379
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Diamante",
+        "rules": "4 Parking Mon 7am-9am Except by Permit",
+        "full_address": "239 Diamante",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.622302,
+          33.478245
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Diamante",
+        "rules": "4 Parking Fri 7am-9am Except by Permit",
+        "full_address": "1595 Diamante",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.623858,
+          33.478369
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Diamante",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5011 Diamante",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.623927,
+          33.478349
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Diamante",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "9449 Diamante",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.623382,
+          33.478202
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Haverhill Drive",
+        "rules": "4 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "8373 Haverhill Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.623384,
+          33.478264
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Haverhill Drive",
+        "rules": "No Parking \u2014 Street Cleaning West side Fri or Mon 8am-10am",
+        "full_address": "1358 Haverhill Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.62272,
+          33.478357
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Diamante",
+        "rules": "2 Parking Tue 8am-10am Except by Permit",
+        "full_address": "218 Diamante",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.622539,
+          33.47833
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Diamante",
+        "rules": "4 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "9781 Diamante",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.623914,
+          33.478353
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Diamante",
+        "rules": "2 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "7344 Diamante",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.623849,
+          33.478371
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Diamante",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5371 Diamante",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    }
+  ]
+}

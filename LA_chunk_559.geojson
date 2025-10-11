@@ -1,0 +1,2746 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.673118,
+          33.55997
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "San Diego Freeway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "530 San Diego Freeway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.673116,
+          33.558013
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "San Diego Freeway",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "3506 San Diego Freeway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.673136,
+          33.549906
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Cynthia Wells",
+        "rules": "1 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "5541 Cynthia Wells",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.672947,
+          33.547102
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "San Diego Freeway",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "2484 San Diego Freeway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.672923,
+          33.547428
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "San Diego Freeway",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 10am-12pm",
+        "full_address": "7671 San Diego Freeway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.672618,
+          33.547448
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "San Diego Freeway",
+        "rules": "2 Parking Mon 7am-9am Except by Permit",
+        "full_address": "8818 San Diego Freeway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.672598,
+          33.548728
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "San Diego Freeway",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 8am-10am",
+        "full_address": "1395 San Diego Freeway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.672742,
+          33.54556
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "James Manor",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "7124 James Manor",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.672872,
+          33.545128
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "James Manor",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "9244 James Manor",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.672396,
+          33.547173
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Price Well",
+        "rules": "1 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "4809 Price Well",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.672394,
+          33.547195
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Price Well",
+        "rules": "4 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "9997 Price Well",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.671999,
+          33.547083
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Avery Parkway",
+        "rules": "2 Parking Mon 8am-10am Except by Permit",
+        "full_address": "2462 Avery Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.671763,
+          33.547089
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Avery Parkway",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "9096 Avery Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.673433,
+          33.545803
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Alvarez Crescent",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "8399 Alvarez Crescent",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.672935,
+          33.547079
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Avery Parkway",
+        "rules": "4 Parking Mon 9am-11am Except by Permit",
+        "full_address": "1327 Avery Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668346,
+          33.545942
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Avery Parkway",
+        "rules": "2 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "5733 Avery Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668398,
+          33.545937
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Avery Parkway",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "1032 Avery Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.669592,
+          33.546739
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Avery Parkway",
+        "rules": "1 Parking Tue 8am-10am Except by Permit",
+        "full_address": "3480 Avery Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668498,
+          33.545798
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Plata Place",
+        "rules": "No Parking \u2014 Street Cleaning East side Mon or Tue 8am-10am",
+        "full_address": "4135 Plata Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.667225,
+          33.544546
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Mirar Vista Drive",
+        "rules": "2 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "5785 Mirar Vista Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668307,
+          33.544407
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Mirar Vista Drive",
+        "rules": "4 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "6261 Mirar Vista Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.669486,
+          33.545165
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Mirar Vista Drive",
+        "rules": "4 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "9173 Mirar Vista Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.667816,
+          33.541178
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "La Quilla Lane",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4911 La Quilla Lane",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.667504,
+          33.541706
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "La Quilla Lane",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "2328 La Quilla Lane",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.665913,
+          33.540961
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "La Quilla Lane",
+        "rules": "1 Parking Wed 9am-11am Except by Permit",
+        "full_address": "6133 La Quilla Lane",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.667874,
+          33.544999
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Mirar Vista Drive",
+        "rules": "1 Parking Mon 12pm-2pm Except by Permit",
+        "full_address": "8303 Mirar Vista Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668549,
+          33.544563
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Mirar Vista Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1078 Mirar Vista Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668337,
+          33.544426
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Mirar Vista Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "3085 Mirar Vista Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.667715,
+          33.546624
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "College Drive East",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "4083 College Drive East",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668148,
+          33.546257
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Avery Parkway",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4560 Avery Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668038,
+          33.546378
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Avery Parkway",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "1364 Avery Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668146,
+          33.550333
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "College Drive West",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "4854 College Drive West",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668237,
+          33.548426
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "College Drive West",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "2698 College Drive West",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668853,
+          33.553487
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "College Drive West",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "7831 College Drive West",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.667787,
+          33.554394
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "College Drive West",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "3440 College Drive West",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668088,
+          33.554136
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "College Drive West",
+        "rules": "4 Parking Tue 8am-10am Except by Permit",
+        "full_address": "4855 College Drive West",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.669808,
+          33.553615
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "College Drive West",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "2544 College Drive West",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668399,
+          33.552617
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Theater Circle",
+        "rules": "2 Parking Mon 9am-11am Except by Permit",
+        "full_address": "9129 Theater Circle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668405,
+          33.552617
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Theater Circle",
+        "rules": "4 Parking Tue 8am-10am Except by Permit",
+        "full_address": "2404 Theater Circle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.667683,
+          33.552688
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Theater Circle",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "9247 Theater Circle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668463,
+          33.55321
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "College Drive West",
+        "rules": "2 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "7171 College Drive West",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.667561,
+          33.554587
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "College Drive West",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "7309 College Drive West",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.667553,
+          33.554594
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "College Drive West",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8954 College Drive West",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.667626,
+          33.545473
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Avery Parkway",
+        "rules": "2 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "8822 Avery Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.667079,
+          33.545093
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Avery Parkway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "533 Avery Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.667847,
+          33.557158
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "The Shops Boulevard",
+        "rules": "No Parking \u2014 Street Cleaning West side Thu or Fri 8am-10am",
+        "full_address": "8143 The Shops Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.66835,
+          33.55668
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "The Shops Boulevard",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "6363 The Shops Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.667814,
+          33.557189
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "The Shops Boulevard",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "3136 The Shops Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.670927,
+          33.558355
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Shops Boulevard",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "3097 Shops Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.671439,
+          33.557115
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Shops Boulevard",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "3799 Shops Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.670159,
+          33.555486
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Shops Boulevard",
+        "rules": "4 Parking Thu 9am-11am Except by Permit",
+        "full_address": "170 Shops Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.672586,
+          33.556911
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Angela Drives",
+        "rules": "2 Parking Fri 9am-11am Except by Permit",
+        "full_address": "3300 Angela Drives",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.672589,
+          33.556872
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Angela Drives",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9493 Angela Drives",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.672845,
+          33.557356
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "San Diego Freeway",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "9316 San Diego Freeway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.672734,
+          33.553518
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "San Diego Freeway",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5692 San Diego Freeway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.67303,
+          33.552503
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "San Diego Freeway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "301 San Diego Freeway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.671184,
+          33.546174
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Marguerite Parkway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "9532 Marguerite Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.67105,
+          33.54645
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Marguerite Parkway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7061 Marguerite Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.667791,
+          33.552652
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Theater Circle",
+        "rules": "No Parking \u2014 Street Cleaning North side Tue or Wed 10am-12pm",
+        "full_address": "4567 Theater Circle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.667834,
+          33.55264
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Theater Circle",
+        "rules": "2 Parking Mon 7am-9am Except by Permit",
+        "full_address": "7977 Theater Circle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.671059,
+          33.547188
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Avery Parkway",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 8am-10am",
+        "full_address": "8440 Avery Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.671042,
+          33.547186
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Avery Parkway",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 10am-12pm",
+        "full_address": "5274 Avery Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.671775,
+          33.547273
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Avery Parkway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7416 Avery Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.672687,
+          33.559483
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Randy Field",
+        "rules": "2 Parking Thu 9am-11am Except by Permit",
+        "full_address": "6859 Randy Field",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.672607,
+          33.558691
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Randy Field",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "4132 Randy Field",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.673251,
+          33.556494
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Meyer Road",
+        "rules": "2 Parking Mon 7am-9am Except by Permit",
+        "full_address": "5324 Meyer Road",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668309,
+          33.556255
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "South Deck Drive",
+        "rules": "1 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "8024 South Deck Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668315,
+          33.55626
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "South Deck Drive",
+        "rules": "2 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "6235 South Deck Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668485,
+          33.556404
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "South Deck Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "8414 South Deck Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668433,
+          33.556364
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "South Deck Drive",
+        "rules": "No Parking \u2014 Street Cleaning South side Mon or Tue 8am-10am",
+        "full_address": "8679 South Deck Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668948,
+          33.555713
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Marguerite Parkway",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "3840 Marguerite Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.669168,
+          33.555479
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Marguerite Parkway",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8023 Marguerite Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.66846,
+          33.556387
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "South Deck Drive",
+        "rules": "4 Parking Tue 9am-11am Except by Permit",
+        "full_address": "3682 South Deck Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668463,
+          33.55639
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "South Deck Drive",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "4771 South Deck Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.666874,
+          33.557363
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Marguerite Parkway",
+        "rules": "No Parking \u2014 Street Cleaning East side Wed or Thu 8am-10am",
+        "full_address": "8360 Marguerite Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.666981,
+          33.557309
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Marguerite Parkway",
+        "rules": "No Parking \u2014 Street Cleaning West side Fri or Mon 10am-12pm",
+        "full_address": "640 Marguerite Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668311,
+          33.556257
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "South Deck Drive",
+        "rules": "1 Parking Wed 7am-9am Except by Permit",
+        "full_address": "5264 South Deck Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.667392,
+          33.556946
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Marguerite Parkway",
+        "rules": "1 Parking Wed 8am-10am Except by Permit",
+        "full_address": "1960 Marguerite Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.667065,
+          33.557133
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Marguerite Parkway",
+        "rules": "No Parking \u2014 Street Cleaning West side Wed or Thu 10am-12pm",
+        "full_address": "203 Marguerite Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668098,
+          33.556058
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Lauren Springs",
+        "rules": "4 Parking Fri 8am-10am Except by Permit",
+        "full_address": "3236 Lauren Springs",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.669494,
+          33.555043
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Shops Boulevard",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5681 Shops Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.670177,
+          33.554343
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Marguerite Parkway",
+        "rules": "1 Parking Thu 8am-10am Except by Permit",
+        "full_address": "425 Marguerite Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.670089,
+          33.555439
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Shops Boulevard",
+        "rules": "4 Parking Tue 8am-10am Except by Permit",
+        "full_address": "2630 Shops Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.669505,
+          33.55505
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Shops Boulevard",
+        "rules": "2 Parking Mon 7am-9am Except by Permit",
+        "full_address": "3956 Shops Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.669489,
+          33.555039
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Shops Boulevard",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "7907 Shops Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.669035,
+          33.555446
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Marguerite Parkway",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "5329 Marguerite Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668893,
+          33.555596
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Marguerite Parkway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "1770 Marguerite Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.670463,
+          33.553738
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "College Drive West",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "9740 College Drive West",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.670742,
+          33.550206
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Marguerite Parkway",
+        "rules": "4 Parking Wed 8am-10am Except by Permit",
+        "full_address": "6451 Marguerite Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.67092,
+          33.551597
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Marguerite Parkway",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 8am-10am",
+        "full_address": "4832 Marguerite Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.670958,
+          33.547175
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Avery Parkway",
+        "rules": "4 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "5314 Avery Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.670944,
+          33.547173
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Avery Parkway",
+        "rules": "4 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "2436 Avery Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.671031,
+          33.547185
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Avery Parkway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7800 Avery Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.671161,
+          33.546563
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Marguerite Parkway",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "4930 Marguerite Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.670944,
+          33.547173
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Avery Parkway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "3419 Avery Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.670587,
+          33.550054
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Marguerite Parkway",
+        "rules": "4 Parking Fri 7am-9am Except by Permit",
+        "full_address": "6596 Marguerite Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.670801,
+          33.551719
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Marguerite Parkway",
+        "rules": "No Parking \u2014 Street Cleaning East side Mon or Tue 10am-12pm",
+        "full_address": "6454 Marguerite Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.669557,
+          33.546721
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Avery Parkway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "2618 Avery Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.670488,
+          33.553745
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "College Drive West",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7048 College Drive West",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.670145,
+          33.55419
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Marguerite Parkway",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "4551 Marguerite Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.669935,
+          33.554472
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Marguerite Parkway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "8566 Marguerite Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.669954,
+          33.553528
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "College Drive West",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6508 College Drive West",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.669756,
+          33.553499
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "College Drive West",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4053 College Drive West",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668855,
+          33.553485
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "College Drive West",
+        "rules": "No Parking \u2014 Street Cleaning South side Tue or Wed 10am-12pm",
+        "full_address": "9057 College Drive West",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668869,
+          33.553465
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "College Drive West",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7207 College Drive West",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668513,
+          33.553027
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "College Drive West",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "3106 College Drive West",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668386,
+          33.552615
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Theater Circle",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "7471 Theater Circle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668501,
+          33.552488
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "College Drive West",
+        "rules": "2 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "9218 College Drive West",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668539,
+          33.552327
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "College Drive West",
+        "rules": "2 Parking Wed 8am-10am Except by Permit",
+        "full_address": "3610 College Drive West",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668144,
+          33.550355
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "College Drive West",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4641 College Drive West",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668154,
+          33.550431
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "College Drive West",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6924 College Drive West",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668418,
+          33.552406
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "College Drive West",
+        "rules": "2 Parking Thu 9am-11am Except by Permit",
+        "full_address": "8488 College Drive West",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668445,
+          33.55235
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "College Drive West",
+        "rules": "No Parking \u2014 Street Cleaning North side Thu or Fri 8am-10am",
+        "full_address": "5997 College Drive West",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668369,
+          33.545957
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Avery Parkway",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "552 Avery Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668349,
+          33.545944
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Avery Parkway",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "4311 Avery Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.667876,
+          33.546353
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Avery Parkway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "2424 Avery Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.667292,
+          33.545245
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Avery Parkway",
+        "rules": "4 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "9081 Avery Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.667351,
+          33.545287
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Avery Parkway",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "5042 Avery Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.667728,
+          33.546632
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "College Drive East",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "2162 College Drive East",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.667731,
+          33.546634
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "College Drive East",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "4675 College Drive East",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668505,
+          33.54579
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Plata Place",
+        "rules": "4 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "8602 Plata Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.668555,
+          33.545738
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Plata Place",
+        "rules": "2 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "4914 Plata Place",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.66835,
+          33.545911
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Avery Parkway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "1650 Avery Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.667856,
+          33.555971
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Johnson Flat",
+        "rules": "2 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "9591 Johnson Flat",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.667859,
+          33.555968
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Johnson Flat",
+        "rules": "No Parking \u2014 Street Cleaning West side Thu or Fri 8am-10am",
+        "full_address": "4752 Johnson Flat",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.667809,
+          33.555899
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Snyder Row",
+        "rules": "2 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "3080 Snyder Row",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.667812,
+          33.555901
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Snyder Row",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "1765 Snyder Row",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.672345,
+          33.548814
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Shaw Heights",
+        "rules": "1 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "8290 Shaw Heights",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.672339,
+          33.548708
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Shaw Heights",
+        "rules": "No Parking \u2014 Street Cleaning East side Tue or Wed 10am-12pm",
+        "full_address": "6673 Shaw Heights",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.672762,
+          33.547273
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Avery Parkway",
+        "rules": "2 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "8518 Avery Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.672855,
+          33.547273
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Avery Parkway",
+        "rules": "No Parking \u2014 Street Cleaning West side Fri or Mon 10am-12pm",
+        "full_address": "7800 Avery Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.673257,
+          33.547193
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Summers Key",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8943 Summers Key",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.673257,
+          33.547165
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Summers Key",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "3943 Summers Key",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.67095,
+          33.558303
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Shops Boulevard",
+        "rules": "1 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "388 Shops Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.671477,
+          33.557
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Shops Boulevard",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "8934 Shops Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    }
+  ]
+}

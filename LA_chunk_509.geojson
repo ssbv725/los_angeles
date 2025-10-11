@@ -1,0 +1,889 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.859866,
+          33.699424
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Pullman Street",
+        "rules": "2 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "2599 Pullman Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.857312,
+          33.701257
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "McGaw Avenue",
+        "rules": "1 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "4843 McGaw Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.857047,
+          33.701074
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "McGaw Avenue",
+        "rules": "2 Parking Wed 8am-10am Except by Permit",
+        "full_address": "3014 McGaw Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.856006,
+          33.70375
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Pullman Street",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "229 Pullman Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.85678,
+          33.702988
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Pullman Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "6246 Pullman Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.847382,
+          33.698704
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Gillette Avenue",
+        "rules": "1 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "6961 Gillette Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.847856,
+          33.699476
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Alton Parkway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5072 Alton Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.848189,
+          33.699709
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Alton Parkway",
+        "rules": "2 Parking Mon 7am-9am Except by Permit",
+        "full_address": "5933 Alton Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.847671,
+          33.698427
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Gillette Avenue",
+        "rules": "No Parking \u2014 Street Cleaning South side Wed or Thu 8am-10am",
+        "full_address": "2935 Gillette Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.847628,
+          33.698468
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Gillette Avenue",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "9419 Gillette Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.85654,
+          33.703235
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Duryea Avenue",
+        "rules": "2 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "5414 Duryea Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.855373,
+          33.703353
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Duryea Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "2240 Duryea Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.854947,
+          33.701413
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Daimler Street",
+        "rules": "No Parking \u2014 Street Cleaning North side Mon or Tue 10am-12pm",
+        "full_address": "2180 Daimler Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.855351,
+          33.701012
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Daimler Street",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "8104 Daimler Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.853656,
+          33.70264
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Daimler Street",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "3970 Daimler Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.853594,
+          33.702672
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Daimler Street",
+        "rules": "4 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "8609 Daimler Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850965,
+          33.701608
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Alton Parkway",
+        "rules": "4 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "3629 Alton Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.854978,
+          33.701382
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Daimler Street",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "8772 Daimler Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.856693,
+          33.700828
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "McGaw Avenue",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "1921 McGaw Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.856695,
+          33.700829
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "McGaw Avenue",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "6351 McGaw Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.859342,
+          33.697725
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Pullman Street",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "1042 Pullman Street",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.854652,
+          33.699402
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "McGaw Avenue",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "3986 McGaw Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.847419,
+          33.701499
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Red Hill Avenue",
+        "rules": "4 Parking Fri 9am-11am Except by Permit",
+        "full_address": "9834 Red Hill Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.848699,
+          33.700067
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Alton Parkway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "1939 Alton Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.848706,
+          33.700072
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Alton Parkway",
+        "rules": "2 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "3402 Alton Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.85041,
+          33.698514
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Red Hill Avenue",
+        "rules": "2 Parking Mon 9am-11am Except by Permit",
+        "full_address": "8442 Red Hill Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.849698,
+          33.699222
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Red Hill Avenue",
+        "rules": "4 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "2207 Red Hill Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850462,
+          33.701267
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Alton Parkway",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "3899 Alton Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.852956,
+          33.698223
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "McGaw Avenue",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7542 McGaw Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.853017,
+          33.698266
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "McGaw Avenue",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "7806 McGaw Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.855384,
+          33.697106
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Reynolds Avenue",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "285 Reynolds Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.854666,
+          33.699412
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "McGaw Avenue",
+        "rules": "4 Parking Mon 9am-11am Except by Permit",
+        "full_address": "1835 McGaw Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.852452,
+          33.697872
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "McGaw Avenue",
+        "rules": "4 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "5618 McGaw Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.853068,
+          33.698301
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "McGaw Avenue",
+        "rules": "2 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "159 McGaw Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.860854,
+          33.698102
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "MacArthur Boulevard",
+        "rules": "2 Parking Tue 9am-11am Except by Permit",
+        "full_address": "4153 MacArthur Boulevard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850487,
+          33.698201
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Red Hill Avenue",
+        "rules": "4 Parking Tue 7am-9am Except by Permit",
+        "full_address": "279 Red Hill Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.850443,
+          33.698245
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Red Hill Avenue",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "3489 Red Hill Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.848692,
+          33.700062
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Alton Parkway",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "8748 Alton Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.847029,
+          33.701702
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Red Hill Avenue",
+        "rules": "4 Parking Tue 7am-9am Except by Permit",
+        "full_address": "4173 Red Hill Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.847256,
+          33.701469
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Red Hill Avenue",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5610 Red Hill Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.847615,
+          33.699306
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Alton Parkway",
+        "rules": "2 Parking Tue 10am-12pm Except by Permit",
+        "full_address": "7187 Alton Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.847654,
+          33.699334
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Alton Parkway",
+        "rules": "2 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "1846 Alton Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.855544,
+          33.696945
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Reynolds Avenue",
+        "rules": "No Parking \u2014 Street Cleaning North side Fri or Mon 10am-12pm",
+        "full_address": "5430 Reynolds Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.855039,
+          33.697451
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Reynolds Avenue",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "6501 Reynolds Avenue",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    }
+  ]
+}

@@ -1,0 +1,2676 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.728028,
+          33.636114
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "San Diego Freeway",
+        "rules": "No Parking \u2014 Street Cleaning South side Mon or Tue 10am-12pm",
+        "full_address": "2846 San Diego Freeway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.737461,
+          33.64529
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Lowe Fields",
+        "rules": "No Parking \u2014 Street Cleaning North side Wed or Thu 10am-12pm",
+        "full_address": "8265 Lowe Fields",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.733152,
+          33.642265
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Lowe Fields",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "829 Lowe Fields",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.736375,
+          33.638607
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Research Drive",
+        "rules": "2 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "8812 Research Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.736092,
+          33.638137
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Research Drive",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "6250 Research Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.736079,
+          33.638394
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Research Drive",
+        "rules": "4 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "747 Research Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.735926,
+          33.638152
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Research Drive",
+        "rules": "1 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "6480 Research Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.734054,
+          33.636157
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Research Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "8464 Research Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.73099,
+          33.634319
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Research Drive",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "9706 Research Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.729377,
+          33.633355
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Research Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "9204 Research Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.728508,
+          33.632806
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Research Drive",
+        "rules": "2 Parking Tue 7am-9am Except by Permit",
+        "full_address": "8777 Research Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.730644,
+          33.634618
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Scientific Way",
+        "rules": "No Parking \u2014 Street Cleaning East side Fri or Mon 10am-12pm",
+        "full_address": "2563 Scientific Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.740512,
+          33.637584
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Irvine Center Drive",
+        "rules": "No Parking \u2014 Street Cleaning West side Wed or Thu 10am-12pm",
+        "full_address": "4432 Irvine Center Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.740535,
+          33.63761
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Irvine Center Drive",
+        "rules": "1 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "7823 Irvine Center Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.738043,
+          33.638752
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Bake Parkway",
+        "rules": "No Parking \u2014 Street Cleaning South side Fri or Mon 8am-10am",
+        "full_address": "5179 Bake Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.730537,
+          33.637786
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Rodney Bypass",
+        "rules": "4 Parking Thu 4pm-6pm Except by Permit",
+        "full_address": "1169 Rodney Bypass",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.730534,
+          33.638104
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Maxwell Skyway",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6155 Maxwell Skyway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.73087,
+          33.638528
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Maxwell Skyway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "8552 Maxwell Skyway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.726973,
+          33.633692
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Philip Neck",
+        "rules": "2 Parking Fri 7am-9am Except by Permit",
+        "full_address": "768 Philip Neck",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.730311,
+          33.638201
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "San Diego Freeway",
+        "rules": "4 Parking Tue 8am-10am Except by Permit",
+        "full_address": "9471 San Diego Freeway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.730784,
+          33.638787
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "San Diego Freeway",
+        "rules": "2 Parking Wed 4pm-6pm Except by Permit",
+        "full_address": "769 San Diego Freeway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.728162,
+          33.632552
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Research Drive",
+        "rules": "2 Parking Mon 7am-9am Except by Permit",
+        "full_address": "6605 Research Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.729059,
+          33.633164
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Research Drive",
+        "rules": "2 Parking Fri 10am-12pm Except by Permit",
+        "full_address": "6699 Research Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.736132,
+          33.632348
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Maxwell",
+        "rules": "1 Parking Tue 7am-9am Except by Permit",
+        "full_address": "5006 Maxwell",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.736309,
+          33.632152
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Maxwell",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4668 Maxwell",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.7346,
+          33.632614
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Wald",
+        "rules": "1 Parking Fri 9am-11am Except by Permit",
+        "full_address": "6842 Wald",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.736398,
+          33.632881
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Wald",
+        "rules": "No Parking \u2014 Street Cleaning North side Wed or Thu 8am-10am",
+        "full_address": "5392 Wald",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.736506,
+          33.632976
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Wald",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "997 Wald",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.73026,
+          33.634992
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Scientific Way",
+        "rules": "4 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "5772 Scientific Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.730177,
+          33.635033
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Scientific Way",
+        "rules": "No Parking \u2014 Street Cleaning East side Tue or Wed 8am-10am",
+        "full_address": "5558 Scientific Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.733376,
+          33.63172
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Wald",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "630 Wald",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.733346,
+          33.631685
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Wald",
+        "rules": "No Parking \u2014 Street Cleaning South side Wed or Thu 10am-12pm",
+        "full_address": "4312 Wald",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.73278,
+          33.63215
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Scientific Way",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "2508 Scientific Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.732924,
+          33.632038
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Scientific Way",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "378 Scientific Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.734442,
+          33.632571
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Wald",
+        "rules": "2 Parking Thu 9am-11am Except by Permit",
+        "full_address": "2355 Wald",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.734802,
+          33.632645
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Wald",
+        "rules": "2 Parking Thu 10am-12pm Except by Permit",
+        "full_address": "3133 Wald",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.740613,
+          33.632588
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Goddard",
+        "rules": "4 Parking Fri 8am-10am Except by Permit",
+        "full_address": "8600 Goddard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.737829,
+          33.632861
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Tesla",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "9998 Tesla",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.737745,
+          33.632893
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Tesla",
+        "rules": "2 Parking Wed 9am-11am Except by Permit",
+        "full_address": "2358 Tesla",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.736268,
+          33.632179
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Maxwell",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "4597 Maxwell",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.736152,
+          33.63231
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Maxwell",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "700 Maxwell",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.736877,
+          33.633535
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Wald",
+        "rules": "4 Parking Thu 8am-10am Except by Permit",
+        "full_address": "273 Wald",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.740902,
+          33.63263
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Goddard",
+        "rules": "No Parking \u2014 Street Cleaning West side Wed or Thu 8am-10am",
+        "full_address": "4922 Goddard",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.735335,
+          33.634566
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Tesla",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 10am-12pm",
+        "full_address": "9583 Tesla",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.738053,
+          33.636025
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Irvine Center Drive",
+        "rules": "2 Parking Wed 12pm-2pm Except by Permit",
+        "full_address": "903 Irvine Center Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.737255,
+          33.635622
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Irvine Center Drive",
+        "rules": "No Parking \u2014 Street Cleaning West side Mon or Tue 10am-12pm",
+        "full_address": "8896 Irvine Center Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.742685,
+          33.636043
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Bake Parkway",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "1381 Bake Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.742667,
+          33.636054
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Bake Parkway",
+        "rules": "No Parking \u2014 Street Cleaning East side Thu or Fri 8am-10am",
+        "full_address": "7386 Bake Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.732058,
+          33.633011
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Irvine Center Drive",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "6785 Irvine Center Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.73136,
+          33.633752
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Scientific Way",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "8009 Scientific Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.736818,
+          33.633423
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Wald",
+        "rules": "2 Parking Fri 8am-10am Except by Permit",
+        "full_address": "5562 Wald",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.736858,
+          33.633492
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Wald",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "2579 Wald",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.735917,
+          33.633804
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Tesla",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "2190 Tesla",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.736141,
+          33.633636
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Tesla",
+        "rules": "2 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "8891 Tesla",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.736277,
+          33.632801
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Wald",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "2191 Wald",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.738244,
+          33.632717
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Tesla",
+        "rules": "4 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "2546 Tesla",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.738332,
+          33.632688
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Tesla",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "4288 Tesla",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.733356,
+          33.631697
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Wald",
+        "rules": "4 Parking Wed 9am-11am Except by Permit",
+        "full_address": "1429 Wald",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.733352,
+          33.631692
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Wald",
+        "rules": "2 Parking Thu 9am-11am Except by Permit",
+        "full_address": "7740 Wald",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.730304,
+          33.634968
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Scientific Way",
+        "rules": "1 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "7629 Scientific Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.730842,
+          33.634572
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Scientific Way",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "1258 Scientific Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.73069,
+          33.634744
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Scientific Way",
+        "rules": "No Parking \u2014 Street Cleaning South side Tue or Wed 8am-10am",
+        "full_address": "7702 Scientific Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.728252,
+          33.636823
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Rebecca Circle",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "5867 Rebecca Circle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.728448,
+          33.637074
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Rebecca Circle",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6769 Rebecca Circle",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.72793,
+          33.637219
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Nicole Cliff",
+        "rules": "4 Parking Mon 7am-9am Except by Permit",
+        "full_address": "5906 Nicole Cliff",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.742437,
+          33.636416
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Bake Parkway",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "4302 Bake Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.738275,
+          33.63887
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Bake Parkway",
+        "rules": "4 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "5437 Bake Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.738817,
+          33.638672
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Bake Parkway",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "2009 Bake Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.73027,
+          33.631422
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Irvine Center Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "1203 Irvine Center Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.732046,
+          33.632942
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Scientific Way",
+        "rules": "2 Parking Mon 7am-9am Except by Permit",
+        "full_address": "1579 Scientific Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.732932,
+          33.632031
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Scientific Way",
+        "rules": "4 Parking Tue 7am-9am Except by Permit",
+        "full_address": "6469 Scientific Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.732584,
+          33.632323
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Scientific Way",
+        "rules": "1 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "6195 Scientific Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.735326,
+          33.634579
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Tesla",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "2853 Tesla",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.736,
+          33.633733
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Tesla",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "6006 Tesla",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.734384,
+          33.634016
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Irvine Center Drive",
+        "rules": "2 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "8163 Irvine Center Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.740658,
+          33.637638
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Bake Parkway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5577 Bake Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.7407,
+          33.63761
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Bake Parkway",
+        "rules": "4 Parking Fri 7am-9am Except by Permit",
+        "full_address": "2813 Bake Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.741523,
+          33.638939
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Irvine Center Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "754 Irvine Center Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.740517,
+          33.637491
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Bake Parkway",
+        "rules": "2 Parking Thu 8am-10am Except by Permit",
+        "full_address": "846 Bake Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.740552,
+          33.637469
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Bake Parkway",
+        "rules": "No Parking \u2014 Street Cleaning North side Mon or Tue 10am-12pm",
+        "full_address": "133 Bake Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.737841,
+          33.635763
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Irvine Center Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "6874 Irvine Center Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.740694,
+          33.637519
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Irvine Center Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "3298 Irvine Center Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.740682,
+          33.637507
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Irvine Center Drive",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "4196 Irvine Center Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.74157,
+          33.637012
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Bake Parkway",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "1406 Bake Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.741243,
+          33.637237
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Bake Parkway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "8282 Bake Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.741171,
+          33.638049
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Irvine Center Drive",
+        "rules": "2 Parking Thu 9am-11am Except by Permit",
+        "full_address": "2728 Irvine Center Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.741023,
+          33.637887
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Irvine Center Drive",
+        "rules": "No Parking \u2014 Street Cleaning West side Fri or Mon 8am-10am",
+        "full_address": "7228 Irvine Center Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.741076,
+          33.637786
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Fleming Burg",
+        "rules": "4 Parking Tue 7am-9am Except by Permit",
+        "full_address": "293 Fleming Burg",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.746587,
+          33.632954
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Lake Forest Drive",
+        "rules": "4 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "5421 Lake Forest Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.750482,
+          33.635074
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Lake Forest Drive",
+        "rules": "4 Parking Mon 4pm-6pm Except by Permit",
+        "full_address": "6556 Lake Forest Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.752314,
+          33.635615
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Lake Forest Drive",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "9155 Lake Forest Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.728301,
+          33.637767
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "David Crest",
+        "rules": "2 Parking Wed 10am-12pm Except by Permit",
+        "full_address": "6464 David Crest",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.728261,
+          33.637784
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "David Crest",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "6223 David Crest",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.732148,
+          33.633001
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Scientific Way",
+        "rules": "1 Parking Wed 7am-9am Except by Permit",
+        "full_address": "5643 Scientific Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.734166,
+          33.634066
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Irvine Center Drive",
+        "rules": "2 Parking Tue 12pm-2pm Except by Permit",
+        "full_address": "3535 Irvine Center Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.73329,
+          33.63363
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Irvine Center Drive",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "8268 Irvine Center Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.730998,
+          33.634324
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Research Drive",
+        "rules": "No Parking \u2014 Street Cleaning East side Wed or Thu 8am-10am",
+        "full_address": "3831 Research Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.730975,
+          33.63431
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Research Drive",
+        "rules": "No Parking \u2014 Street Cleaning West side Wed or Thu 10am-12pm",
+        "full_address": "2682 Research Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.733599,
+          33.635871
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Research Drive",
+        "rules": "4 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "7724 Research Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.731643,
+          33.633673
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Scientific Way",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "8700 Scientific Way",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.746698,
+          33.636001
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Alfonso",
+        "rules": "No Parking \u2014 Street Cleaning East side Mon or Tue 8am-10am",
+        "full_address": "7697 Alfonso",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.745141,
+          33.634489
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Bake Parkway",
+        "rules": "1 Parking Fri 9am-11am Except by Permit",
+        "full_address": "3762 Bake Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.745141,
+          33.63449
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Bake Parkway",
+        "rules": "4 Parking Tue 8am-10am Except by Permit",
+        "full_address": "4824 Bake Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.746871,
+          33.636041
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Alfonso",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1554 Alfonso",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.747594,
+          33.636583
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Alfonso",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "157 Alfonso",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.744569,
+          33.637701
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Gitano",
+        "rules": "2 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "5506 Gitano",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.743697,
+          33.637003
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Gitano",
+        "rules": "4 Parking Thu 9am-11am Except by Permit",
+        "full_address": "4028 Gitano",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.742793,
+          33.636167
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Bake Parkway",
+        "rules": "2 Parking Thu 7am-9am Except by Permit",
+        "full_address": "4777 Bake Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.742788,
+          33.636171
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Bake Parkway",
+        "rules": "4 Parking Fri 12pm-2pm Except by Permit",
+        "full_address": "6905 Bake Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.742812,
+          33.636123
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Gitano",
+        "rules": "No Parking \u2014 Street Cleaning South side Mon or Tue 8am-10am",
+        "full_address": "4187 Gitano",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.743815,
+          33.635503
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Bake Parkway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "3230 Bake Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.744209,
+          33.63716
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Gitano",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "7601 Gitano",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.743958,
+          33.636989
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Gitano",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9503 Gitano",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.736103,
+          33.644806
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Chan River",
+        "rules": "No Parking \u2014 Street Cleaning South side Thu or Fri 10am-12pm",
+        "full_address": "3810 Chan River",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.74348,
+          33.646972
+        ]
+      },
+      "properties": {
+        "sign_type": "2_hour_parking",
+        "street_name": "Chan River",
+        "rules": "2 Parking Wed 7am-9am Except by Permit",
+        "full_address": "1023 Chan River",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.743016,
+          33.635831
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Bake Parkway",
+        "rules": "4 Parking Mon 10am-12pm Except by Permit",
+        "full_address": "8221 Bake Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.742883,
+          33.635916
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Bake Parkway",
+        "rules": "4 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "1727 Bake Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.743041,
+          33.635889
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Wright Locks",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "6596 Wright Locks",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.742931,
+          33.635968
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Wright Locks",
+        "rules": "4 Parking Thu 7am-9am Except by Permit",
+        "full_address": "6768 Wright Locks",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.746606,
+          33.633074
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Bake Parkway",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9874 Bake Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.746623,
+          33.633059
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Bake Parkway",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "9690 Bake Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.752588,
+          33.635819
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Lake Forest Drive",
+        "rules": "4 Parking Tue 4pm-6pm Except by Permit",
+        "full_address": "9259 Lake Forest Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.746456,
+          33.633075
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Lake Forest Drive",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "9525 Lake Forest Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.74645,
+          33.63307
+        ]
+      },
+      "properties": {
+        "sign_type": "1_hour_parking",
+        "street_name": "Lake Forest Drive",
+        "rules": "1 Parking Tue 8am-10am Except by Permit",
+        "full_address": "6573 Lake Forest Drive",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.744354,
+          33.634953
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Bake Parkway",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "2898 Bake Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.744615,
+          33.634759
+        ]
+      },
+      "properties": {
+        "sign_type": "loading_zone",
+        "street_name": "Bake Parkway",
+        "rules": "Loading Only Mon\u2013Fri 9am\u20135pm",
+        "full_address": "6682 Bake Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.746438,
+          33.63298
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Bake Parkway",
+        "rules": "4 Parking Thu 12pm-2pm Except by Permit",
+        "full_address": "8691 Bake Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.746431,
+          33.632989
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Bake Parkway",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "4939 Bake Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.74267,
+          33.636131
+        ]
+      },
+      "properties": {
+        "sign_type": "permit_only",
+        "street_name": "Gitano",
+        "rules": "Permit Parking Only (6pm\u20138am)",
+        "full_address": "5606 Gitano",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.741501,
+          33.636845
+        ]
+      },
+      "properties": {
+        "sign_type": "street_cleaning",
+        "street_name": "Bake Parkway",
+        "rules": "No Parking \u2014 Street Cleaning West side Tue or Wed 10am-12pm",
+        "full_address": "4575 Bake Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.741629,
+          33.63676
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Bake Parkway",
+        "rules": "4 Parking Fri 4pm-6pm Except by Permit",
+        "full_address": "1420 Bake Parkway",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.115022,
+          33.934652
+        ]
+      },
+      "properties": {
+        "sign_type": "red_zone",
+        "rules": "No Stopping Anytime \u2014 Red Curb",
+        "color": "red",
+        "range_m": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.742754,
+          33.636067
+        ]
+      },
+      "properties": {
+        "sign_type": "tow_away_zone",
+        "street_name": "Gitano",
+        "rules": "Tow-Away Zone \u2014 No Standing Anytime",
+        "full_address": "1383 Gitano",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.742762,
+          33.636166
+        ]
+      },
+      "properties": {
+        "sign_type": "4_hour_parking",
+        "street_name": "Collins Mission",
+        "rules": "4 Parking Fri 7am-9am Except by Permit",
+        "full_address": "2055 Collins Mission",
+        "permit_zone": null,
+        "permit_number": null,
+        "range_m": 100
+      }
+    }
+  ]
+}
